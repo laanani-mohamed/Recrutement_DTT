@@ -1,0 +1,3 @@
+# Les CV contiennent des données personnelles : ne jamais les versionner.
+Storage/
+__pycache__/

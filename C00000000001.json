@@ -1,0 +1,104 @@
+{
+  "nom_complet": "Yasmine ZAHIR",
+  "email": "yasminezahir20@gmail.com",
+  "telephone": "+33745680384",
+  "localisation": "Metz, France",
+  "titre_poste": "Data & IA Engineer",
+  "synthèse": "Data & AI Engineer with experience in Digital Twin systems, enterprise AI enablement, and cloud-based data solutions on AWS. Skilled in machine learning, AI integration, workflow automation, and data visualization. Strong interest in data engineering, data governance, and business-oriented analytics, with the ability to bridge technical implementation and business needs.",
+  "competences": [
+    "Digital Twin systems",
+    "enterprise AI enablement",
+    "cloud-based data solutions on AWS",
+    "machine learning",
+    "AI integration",
+    "workflow automation",
+    "data visualization",
+    "data engineering",
+    "data governance",
+    "business-oriented analytics"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Professional Working Proficiency"
+    },
+    {
+      "langue": "French",
+      "niveau": "Professional Working Proficiency"
+    },
+    {
+      "langue": "Arabic",
+      "niveau": "Native Proficiency"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Data & AI Engineer",
+      "entreprise": "NTT DATA, Inc",
+      "secteur_activite": "Aerospace",
+      "date_debut_YYYY-MM": "11/2025",
+      "date_fin_YYYY-MM_ou_present": "Present",
+      "synthèse": "Took ownership of the pilot Digital Twin solution after the internship phase, focusing on production readiness, maintainability, and end-to-end reliability.",
+      "citation_poste": "AVATAR Digital Twin (Aerospace)"
+    },
+    {
+      "poste": "Digital Twin Engineer Intern",
+      "entreprise": "NTT DATA, Inc",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "04/2025",
+      "date_fin_YYYY-MM_ou_present": "09/2025",
+      "synthèse": "Built the first iteration of the Digital Twin pilot dashboards using Amazon Managed Grafana on AWS to visualize aircraft/IoT data for monitoring and analysis.",
+      "citation_poste": null
+    },
+    {
+      "poste": "Decision Support Engineer Intern",
+      "entreprise": "Laboratory of System Design, Optimization, and Modeling, Lorraine University",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "06/2024",
+      "date_fin_YYYY-MM_ou_present": "09/2024",
+      "synthèse": "Studied task scheduling under constraints on hybrid computing platforms combining CPUs and GPUs.",
+      "citation_poste": null
+    },
+    {
+      "poste": "Data Scientist Intern",
+      "entreprise": "Cegelec-VINCI Energies Afrique de L’Ouest",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "02/2023",
+      "date_fin_YYYY-MM_ou_present": "06/2023",
+      "synthèse": "Automated AutoCAD functionalities and communicated with Revit via the API (.NET Framework) (VBA Script).",
+      "citation_poste": null
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master’s Degree in Decision Informatics, specialization in “Data Intelligence, Decision, Machine Learning, Algorithmics (IDÉAL)”,",
+      "etablissement": "Lorraine University",
+      "date_debut_YYYY-MM": "2024",
+      "date_fin_YYYY-MM_ou_present": "2025",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Master’s Degree in Numerical and Applied Statistical Methods, specialization in “Statistical Methods for Discrimination and Scoring”",
+      "etablissement": "Hassan II University",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    }
+  ],
+  "training": [
+    {
+      "diplome": "SAP BI / SAP BusinessObjects Web Intelligence 4.3",
+      "etablissement": "Udemy",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Professional Scrum Product Owner I (PSPO I)",
+      "etablissement": "Scrum.org",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "en cours"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+llama-cpp-python
+pymupdf
+jinja2
+huggingface_hub

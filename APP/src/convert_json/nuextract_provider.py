@@ -43,22 +43,18 @@ SCHEMA = {
     "experience": [{
         "poste": "verbatim-string",
         "entreprise": "verbatim-string",
-        "debut": "date",
-        "fin": "date",
+        "date_debut": "string",
+        "date_fin": "string",
         "resume": "string",
         "description": "verbatim-string",
     }],
     "formation": [{
         "diplome": "verbatim-string",
         "etablissement": "verbatim-string",
-        "annee": "string",
-    }],
-    "certifications": ["verbatim-string"],
-    "liens": {
-        "linkedin": "verbatim-string",
-        "github": "verbatim-string",
-        "portfolio": "verbatim-string",
-    },
+        "date_debut": "string",
+        "date_fin": "string",
+        "status_realisation": ["en cours", "termine", "abandonne", "autre"]
+    }]
 }
 
 _TYPES = {"verbatim-string", "string", "integer", "number", "date", "date-time",
