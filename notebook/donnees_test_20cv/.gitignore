@@ -1,0 +1,4 @@
+# Les CV (dérivés d'exemples de CV de livecareer.com, jeu public « Resume Dataset ») ne sont pas versionnés.
+# Pour les régénérer : voir sources.json (identifiants du jeu d'origine).
+cv_*.json
+*.csv

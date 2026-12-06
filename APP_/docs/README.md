@@ -1,8 +1,8 @@
 # APP_ — Pipeline de recrutement local (parties 1 et 2)
 
-> **Statut :** parties 1 (CV → JSON) et 2 (demandes de poste) en place, suite en construction.
+> **Statut :** parties 1 (CV → JSON) et 2 (demandes de poste) en place ; partie 3 (matching) **conçue et testée en notebook, pas encore implémentée**.
 > Ce document est mis à jour à chaque nouvelle partie
-> (voir [Historique](#historique-des-modifications) et [Suite prévue](#suite-prévue)).
+> (voir [Historique](#historique-des-modifications) et [Suite prévue](#11-suite-prévue)).
 
 ## 1. Contexte
 
@@ -36,14 +36,18 @@ Deux scripts indépendants, à lancer l'un après l'autre (à terme par une tâc
 
 | Étape | Script | Rôle |
 |---|---|---|
-| 1 | [consume_inbox.py](consume_inbox.py) | Déplace les PDF de `inbox` vers `queue/<date du jour>/`. |
-| 2 | [process_queue.py](process_queue.py) | Traite la queue dans l'ordre : PDF → texte → modèle → JSON. |
+| 1 | [consume_inbox.py](../consume_inbox.py) | Déplace les PDF de `inbox` vers `queue/<date du jour>/`. |
+| 2 | [process_queue.py](../process_queue.py) | Traite la queue dans l'ordre : PDF → texte → modèle → JSON. |
 
 ## 3. Structure du dossier
 
 ```
 APP_/
-├── README.md            ce document
+├── docs/
+│   ├── README.md              ce document
+│   ├── extraction_cv.md       partie 1 : extraction des CV, exemple pas à pas
+│   ├── extraction_demande.md  partie 2 : demandes de poste, exemple pas à pas
+│   └── MATCHING.md            partie 3 : conception du matching, exemple pas à pas, résultats des tests
 ├── config.py            chemins et paramètres (modèle, contexte, pages, ...)
 ├── schemas.py           SCHEMA_CV : le gabarit du JSON produit
 ├── consume_inbox.py     étape 1 : inbox -> queue
@@ -68,6 +72,8 @@ APP_/
 > (`.gitignore`) et ne doit jamais être commité ni partagé.
 
 ## 4. Fonctionnement détaillé
+
+> Exemple complet pas à pas, avec les sorties réelles du code : **[extraction_cv.md](extraction_cv.md)**.
 
 ### Étape 1 — `consume_inbox.py` (inbox → queue)
 
@@ -204,6 +210,8 @@ Résultat attendu dans la console, par exemple :
 
 ## 9. Partie 2 — Demandes de poste (`consume_demandes.py`)
 
+> Exemple complet pas à pas, avec les sorties réelles du code : **[extraction_demande.md](extraction_demande.md)**.
+
 Une **demande de poste** est une offre à pourvoir (un identifiant, un poste, une description, un statut).
 Cette partie les reçoit et tient à jour, pour chacune, un fichier d'état dans `Storage/job_desc/`.
 Elle prépare la matière du futur matching avec les CV.
@@ -280,13 +288,64 @@ python consume_demandes.py
 *(Le statut `cloture` servira aux parties suivantes : une demande clôturée ne sera plus proposée de
 nouveaux candidats. Cela n'est pas encore implémenté.)*
 
-## 10. Suite prévue
+## 10. Partie 3 — Matching CV / demande (conception, non implémenté)
+
+> **Rien de cette section n'existe encore en code dans `APP_`.** Le détail complet (principe des modèles,
+> exemple pas à pas avec un JSON de demande et un JSON de CV, résultats des tests) est dans
+> **[MATCHING.md](MATCHING.md)**.
+
+### But
+
+Pour chaque demande `ouvert` de `Storage/job_desc/`, sélectionner parmi les CV de `Storage/candidats/` les
+environ **15 meilleurs**, chacun avec un score de 0 à 100, un statut par exigence (*satisfait*, *partiel*, *absent*)
+et une **preuve** (l'extrait du CV qui justifie le statut). Tout en local, sur CPU.
+
+### Principe en bref
+
+1. La description de la demande est transformée **une seule fois** en exigences (*indispensable* / *souhaitable*).
+2. Chaque CV est **assaini** (nom, email, téléphone et lieu retirés), **découpé en passages typés**
+   (expérience, compétence, formation, profil) et chaque passage est transformé en **vecteur** par un modèle
+   d'embeddings (une liste de nombres qui représente le sens du texte). Les vecteurs sont calculés **une seule
+   fois par CV** puis conservés.
+3. Pour chaque exigence, on mesure la **ressemblance** (similarité cosinus) avec chaque passage, on garde le meilleur
+   passage **démontré** (expérience ou formation) et le meilleur passage **listé** (compétences).
+4. On situe chaque CV **par rapport aux autres CV** pour la même exigence (décision relative, pas de seuil absolu).
+5. Le **statut** dépend du type de passage : une preuve dans une expérience donne *satisfait*, une simple mention dans
+   la liste de compétences donne *partiel*. Les outils nommés dans l'exigence (dbt, Airflow…) sont **vérifiés par
+   mots-clés** dans le texte du CV.
+6. Le **score** est calculé en Python avec la formule du scoring actuel (indispensable ×3, souhaitable ×1 ;
+   satisfait 1, partiel 0,5, absent 0).
+7. Résultats attendus dans `Storage/matching/<id_demande>/` : copie du PDF, copie du JSON enrichi (`id_demande`,
+   score, rang, verdicts avec preuves) et `_resume.json`. Le JSON d'origine reste inchangé.
+
+### Modèle retenu après les tests
+
+**multilingual-e5-small, avec un découpage des CV en groupes de 2 phrases** (variante « B » : expériences coupées,
+compétences en une seule liste). Sur CPU, il coûte environ 1,6 s par CV (bge-m3 : 16 s ; gte-multilingual-base :
+37 s) pour une qualité équivalente tant que la décision est **relative** aux autres CV. Voir
+[MATCHING.md §6](MATCHING.md#6-choix-du-modèle--ce-que-les-tests-ont-montré) pour les chiffres et les réserves.
+
+### Ce qui est testé et ce qui ne l'est pas
+
+| Testé (notebooks `notebook/Matching_*.ipynb`) | Pas encore testé |
+|---|---|
+| Temps de chargement, temps par CV, RAM de trois modèles | Structuration des exigences d'une demande |
+| Classement de 5 CV (3 réels, 2 hors domaine) face à une offre réelle | Seuils de décision (calibration sur des CV annotés) |
+| Séparation CV data / hors domaine, précision par paires | Vérification par mots-clés intégrée au score |
+| | Évaluation par un recruteur sur de vrais CV annotés |
+
+Les statuts de référence du test ont été **annotés par l'assistant** et doivent être relus par un recruteur ;
+le test porte sur 5 CV et une offre, ses résultats **orientent** le choix sans le démontrer.
+
+## 11. Suite prévue
 
 À réaliser partie par partie (l'ordre peut évoluer) :
 
 1. Tâche planifiée qui enchaîne l'étape 1, l'étape 2 et la consommation des demandes.
-2. Script de matching : pour chaque demande **ouverte**, sélectionner environ 15 CV parmi les candidats et les
-   copier dans un sous-dossier par demande, avec `id_demande` ajouté au JSON.
+2. **Matching** (conception en §10 et dans [MATCHING.md](MATCHING.md)) : adapter l'assainissement et
+   le score aux champs du JSON `APP_` (3.0), structurer les exigences d'une demande (3.1), présélection par
+   embeddings avec statuts, score et dossier `matching/<id_demande>/` (3.2), évaluation sur CV annotés et calibration
+   des seuils (3.3).
 3. Codification des champs selon le système RH et injection en base.
 
 ## Historique des modifications
@@ -296,3 +355,5 @@ nouveaux candidats. Cela n'est pas encore implémenté.)*
 | 2026-12-02 | Création de `APP_` : étape 1 (inbox → queue datée), étape 2 (queue → JSON avec NuExtract3 sur CPU). |
 | 2026-12-02 | Identifiants séquentiels `C` + 11 chiffres ; rangement de `candidats/` et `quarantaine/` par date ; détection de doublons par hash retirée. |
 | 2026-12-03 | Partie 2 : `consume_demandes.py` (demandes de poste JSON → `Storage/job_desc/<id>.json`, mise à jour du statut par id, archive et quarantaine par date). `USE_GRAMMAR` passé à `True` (valeur de `config.py`). |
+| 2026-12-04 | Documentation des parties 1 et 2 (`extraction_cv.md`, `extraction_demande.md`) et déplacement du README dans `docs/`. |
+| 2026-12-04 | Documentation de la partie 3 (matching) : conception, exemple pas à pas et résultats des tests (`docs/MATCHING.md`, §10). Aucun code de matching dans `APP_`. |
