@@ -1,0 +1,86 @@
+{
+  "nom_complet": "Mathilde Roussel",
+  "email": "mathilde.roussel@example.com",
+  "telephone": "06 39 98 04 41",
+  "localisation": "Paris (75009)",
+  "titre_poste": "Analyste financier actions small & mid caps",
+  "synthèse": "Analyste actions small & mid caps européennes en société de gestion. Candidate CFA Level III. Expérience de modélisation, de rencontre avec le management des sociétés et de rédaction de notes d'investissement.",
+  "competences": [
+    "Analyse fondamentale",
+    "Modélisation financière (DCF, multiples)",
+    "Rédaction de notes d'investissement",
+    "Valorisation d'entreprises",
+    "Small & mid caps européennes",
+    "Bloomberg",
+    "FactSet",
+    "Excel / VBA",
+    "Python (pandas)",
+    "Présentation en comité d'investissement"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Allemand",
+      "niveau": "Scolaire"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Analyste actions small & mid caps",
+      "entreprise": "Argos Gestion",
+      "secteur_activite": "Gestion d'actifs",
+      "date_debut_YYYY-MM": "2020-01",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Suivi de 35 valeurs (industrie, services aux entreprises) pour un fonds de 650 M€. Construction des modèles financiers, rencontres avec les directions, rédaction de notes et présentation en comité d'investissement. 3 idées à l'origine de 4 % de la surperformance du fonds en 2023.",
+      "citation_poste": "Analyste actions small & mid caps"
+    },
+    {
+      "poste": "Analyste sell-side junior",
+      "entreprise": "Cauvin Securities",
+      "secteur_activite": "Courtage / Recherche actions",
+      "date_debut_YYYY-MM": "2017-09",
+      "date_fin_YYYY-MM_ou_present": "2019-12",
+      "synthèse": "Contribution à la couverture de 15 valeurs, mise à jour des modèles après publications, rédaction de notes de résultats et de comptes rendus de rencontres.",
+      "citation_poste": "Analyste sell-side junior"
+    },
+    {
+      "poste": "Stagiaire Fusions-Acquisitions",
+      "entreprise": "Banque d'affaires Lemoine & Cie",
+      "secteur_activite": "Banque d'investissement",
+      "date_debut_YYYY-MM": "2017-01",
+      "date_fin_YYYY-MM_ou_present": "2017-06",
+      "synthèse": "Analyse de sociétés comparables, préparation de présentations clients et de teasers.",
+      "citation_poste": "Stagiaire Fusions-Acquisitions"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "CFA Program – Level III",
+      "etablissement": "CFA Institute",
+      "date_debut_YYYY-MM": "2024-02",
+      "date_fin_YYYY-MM_ou_present": "2027-02",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Master Finance de marché",
+      "etablissement": "Université Paris-Dauphine – PSL",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2017-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence Économie-Gestion",
+      "etablissement": "Université Paris-Dauphine – PSL",
+      "date_debut_YYYY-MM": "2012-09",
+      "date_fin_YYYY-MM_ou_present": "2015-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

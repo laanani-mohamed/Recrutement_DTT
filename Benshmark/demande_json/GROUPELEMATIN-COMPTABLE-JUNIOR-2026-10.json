@@ -1,0 +1,55 @@
+{
+  "id": "GROUPELEMATIN-COMPTABLE-JUNIOR-2026-10",
+  "poste": "Comptable Junior",
+  "source": "Annonce Indeed, Groupe Le Matin, Casablanca (publiée le 30 octobre 2026) : https://to.indeed.com/aa4ptngcdjkm",
+  "statut": "ouvert",
+  "langue": "français",
+  "description": "Compétences techniques : Bonne maîtrise des principes et des mécanismes de la comptabilité générale et analytique. Bonne connaissance des normes et obligations comptables et fiscales en vigueur. Maîtrise des processus comptables liés à la gestion des clients et des fournisseurs. Capacité à assurer le suivi des opérations comptables : saisie des pièces comptables, contrôle et rapprochement des comptes, suivi des règlements et des encaissements. Connaissance des procédures de facturation, de recouvrement et de gestion des comptes tiers. Bonne maîtrise des outils bureautiques, notamment Excel. La connaissance d'un ERP ou d'un logiciel comptable constitue un atout.\nQualités personnelles et comportementales : Faire preuve d'agilité, de proactivité et d'adaptabilité face aux différentes situations. Être rigoureux(se), organisé(e) et attentif(ve) aux détails. Avoir un bon sens de l'analyse et de la synthèse. Être doté(e) d'un bon relationnel et d'une réelle orientation client. Avoir un fort esprit d'équipe et une bonne capacité à collaborer avec différents interlocuteurs. Faire preuve de discrétion et respecter la confidentialité des informations financières et comptables.\nFormation et expérience : Titulaire d'un Bac+5, diplôme universitaire ou grande école en Sciences Économiques, avec une spécialisation en Comptabilité, Finance ou Gestion. Justifier d'une expérience professionnelle de 1 à 3 ans dans un poste similaire, idéalement au sein d'une entreprise ou d'un cabinet comptable.\nLieu du poste : en présentiel.",
+  "exigences": [
+    {
+      "id": "E1",
+      "categorie": "must_have",
+      "texte": "Titulaire d'un Bac+5 (diplôme universitaire ou grande école) en sciences économiques, avec une spécialisation en comptabilité, finance ou gestion."
+    },
+    {
+      "id": "E2",
+      "categorie": "must_have",
+      "texte": "Expérience professionnelle de 1 à 3 ans dans un poste similaire, idéalement en entreprise ou en cabinet comptable."
+    },
+    {
+      "id": "E3",
+      "categorie": "must_have",
+      "texte": "Bonne maîtrise de la comptabilité générale et analytique."
+    },
+    {
+      "id": "E4",
+      "categorie": "must_have",
+      "texte": "Bonne connaissance des normes et obligations comptables et fiscales en vigueur."
+    },
+    {
+      "id": "E5",
+      "categorie": "must_have",
+      "texte": "Maîtrise des processus comptables clients et fournisseurs : facturation, recouvrement et gestion des comptes tiers."
+    },
+    {
+      "id": "E6",
+      "categorie": "must_have",
+      "texte": "Suivi des opérations comptables : saisie des pièces, contrôle et rapprochement des comptes, suivi des règlements et des encaissements."
+    },
+    {
+      "id": "E7",
+      "categorie": "must_have",
+      "texte": "Bonne maîtrise des outils bureautiques, notamment Excel."
+    },
+    {
+      "id": "E8",
+      "categorie": "must_have",
+      "texte": "Rigueur, sens de l'analyse, discrétion et respect de la confidentialité des informations financières et comptables."
+    },
+    {
+      "id": "E9",
+      "categorie": "nice_to_have",
+      "texte": "La connaissance d'un ERP ou d'un logiciel comptable constitue un atout."
+    }
+  ]
+}

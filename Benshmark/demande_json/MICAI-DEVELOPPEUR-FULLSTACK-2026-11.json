@@ -1,0 +1,60 @@
+{
+  "id": "MICAI-DEVELOPPEUR-FULLSTACK-2026-11",
+  "poste": "Développeur Full Stack – projet digital innovant",
+  "source": "Annonce Indeed, MiCai, Casablanca (publiée le 19 novembre 2026) : https://to.indeed.com/aa8ztbbztfcn",
+  "statut": "ouvert",
+  "langue": "français",
+  "description": "Développeur Full Stack (H/F) – Projet Digital Innovant. Localisation : Casablanca, Maroc. Type de contrat : CDI – Temps plein. Expérience : 3 à 5 ans minimum.\nDescription du poste : Dans le cadre du développement d'un projet digital innovant et confidentiel, nous recherchons un(e) Développeur(se) Full Stack expérimenté(e), autonome et rigoureux(se), capable de participer activement à la conception, au développement et à l'évolution d'une plateforme web. Vous interviendrez sur un projet ambitieux nécessitant une architecture technique fiable, sécurisée, performante et évolutive.\nMissions principales : Participer à la conception et au développement de la plateforme web. Développer les fonctionnalités front-end et back-end. Concevoir et intégrer des API et des services tiers. Développer et optimiser les bases de données. Garantir la sécurité, la performance et la stabilité de la plateforme. Identifier et corriger les anomalies techniques. Participer aux choix technologiques et à l'amélioration de l'architecture. Assurer la maintenance et l'évolution continue de la solution. Collaborer directement avec la direction pour transformer les besoins fonctionnels en solutions techniques.\nProfil recherché : Formation Bac+3 à Bac+5 en informatique ou développement logiciel. Expérience confirmée en développement Full Stack. Bonne maîtrise des technologies front-end modernes : React, Next.js, JavaScript ou TypeScript. Maîtrise d'un environnement back-end : Node.js, Python ou équivalent. Bonne connaissance des bases de données SQL et/ou NoSQL. Expérience dans la conception et l'intégration d'API REST. Maîtrise de Git et des bonnes pratiques de développement. Connaissances en sécurité applicative, optimisation et déploiement. Capacité à travailler sur un projet en phase de développement et à proposer des solutions techniques adaptées.\nQualités recherchées : Autonomie et esprit d'initiative. Rigueur et sens de l'organisation. Excellentes capacités d'analyse et de résolution de problèmes. Force de proposition et curiosité technique. Capacité à travailler dans un environnement dynamique. Respect de la confidentialité.\nCandidature : transmettre votre CV ainsi que, si disponible, un portfolio ou un lien GitHub présentant vos réalisations. Lieu du poste : en présentiel.",
+  "exigences": [
+    {
+      "id": "E1",
+      "categorie": "must_have",
+      "texte": "Formation Bac+3 à Bac+5 en informatique ou développement logiciel."
+    },
+    {
+      "id": "E2",
+      "categorie": "must_have",
+      "texte": "Expérience confirmée en développement Full Stack (3 à 5 ans minimum)."
+    },
+    {
+      "id": "E3",
+      "categorie": "must_have",
+      "texte": "Bonne maîtrise des technologies front-end modernes : React, Next.js, JavaScript ou TypeScript."
+    },
+    {
+      "id": "E4",
+      "categorie": "must_have",
+      "texte": "Maîtrise d'un environnement back-end : Node.js, Python ou équivalent."
+    },
+    {
+      "id": "E5",
+      "categorie": "must_have",
+      "texte": "Bonne connaissance des bases de données SQL et/ou NoSQL."
+    },
+    {
+      "id": "E6",
+      "categorie": "must_have",
+      "texte": "Expérience dans la conception et l'intégration d'API REST."
+    },
+    {
+      "id": "E7",
+      "categorie": "must_have",
+      "texte": "Maîtrise de Git et des bonnes pratiques de développement."
+    },
+    {
+      "id": "E8",
+      "categorie": "must_have",
+      "texte": "Connaissances en sécurité applicative, optimisation et déploiement."
+    },
+    {
+      "id": "E9",
+      "categorie": "must_have",
+      "texte": "Autonomie, rigueur, esprit d'initiative et excellentes capacités d'analyse et de résolution de problèmes."
+    },
+    {
+      "id": "E10",
+      "categorie": "nice_to_have",
+      "texte": "Portfolio ou lien GitHub présentant des réalisations (si disponible)."
+    }
+  ]
+}

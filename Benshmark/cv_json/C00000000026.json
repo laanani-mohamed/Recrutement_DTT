@@ -1,0 +1,64 @@
+{
+  "nom_complet": "Toby Stanton",
+  "email": "tobystanton@internet.com",
+  "telephone": "+447987789627",
+  "localisation": "Newquay",
+  "titre_poste": "Accounting BSc",
+  "synthèse": null,
+  "competences": [
+    "BSc Accounting",
+    "F1 & F2 ACCA Qualifications",
+    "Bank Account Reconciliations",
+    "Tenant & Purchase Ledger Management",
+    "Buildium",
+    "Odoo",
+    "QuickBooks",
+    "SageX3",
+    "Variance & Sales Margin Analysis",
+    "Payment Tracking & Chasing",
+    "Payroll Processing & Calculations",
+    "F1 & F2 ACCA qualified"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Accounting Intern",
+      "entreprise": "The Property Management Firm",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020",
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "synthèse": "The Property Management firm are a national property management company. As an Accounting Intern I provided essential accounting support as a part of the internal Accounts department. Key Responsibilities: Liaising with property managers and managing queries in-person, via email and on the phone; Reconciling client bank accounts on a monthly, quarterly and yearly basis; Producing annual account statements to ensure compliance to ACCA and ICEAW guidelines; Invoicing clients and handling any finance queries related to projects completed and invoiced; Processing, uploading, checking and paying utility bills on behalf of clients; Reviewing tenant ledger charges, posting and reconciling receipts, and resolving discrepancies; Processing credit and debit card payments for tenants, landlords and internal teams; Chasing client fees arrears and tracking payment due dates to ensure timely payment; Resolving general client, tenant and office queries on a daily basis; Tracking accounting records and databases via property management software Buildium",
+      "citation_poste": "Accounting Intern"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "BSc Accounting",
+      "etablissement": "The University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "F2 – Management Accountant",
+      "etablissement": "ACCA",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "F1 – Accountant in Business",
+      "etablissement": "ACCA",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "A Levels: Maths, English, Physics",
+      "etablissement": "The School",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2017",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+    "nom_complet": "SALIHA LAMMARI",
+    "email": "salihalammari2020@gmail.com",
+    "telephone": "+212664990829",
+    "localisation": "Av El massira db 22 hay riad , meknes",
+    "titre_poste": "SOFTWARE ENGINEER",
+    "competences": [
+        "C",
+        "C++",
+        "javascript",
+        "NestJS",
+        "NextJS",
+        "Socket.io",
+        "Tailwind CSS",
+        "Typescript",
+        "PostgreSQL",
+        "C#",
+        "python",
+        "GO",
+        "ASP.Net",
+        "MVC",
+        "Web API",
+        "LINQ",
+        "SQL Server",
+        "PL-SQL",
+        "My SQL",
+        "MongoDB",
+        "Postgres",
+        "data modeling",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Nextjs",
+        "Nestjs",
+        "React",
+        "Visual Studio",
+        "Team Foundation Server (TFS)",
+        "Git",
+        "Agile",
+        "Scrum",
+        "Debugging",
+        "performance optimization",
+        "unit testing"
+    ],
+    "langues": [
+        {
+            "langue": "French",
+            "niveau": "Bilingue"
+        },
+        {
+            "langue": "English",
+            "niveau": "pre-intermediate level"
+        },
+        {
+            "langue": "Arabe",
+            "niveau": "Native language"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "FT_TRANSCENDENCE",
+            "entreprise": "1337 | 42 networks project",
+            "debut": "2021",
+            "fin": "present",
+            "description": "This project consists of creating a website for the mighty Pong contest including the user accounts, chatting in channels, and playing the game pong features. technologies used: NestJS, NextJS, Socket.io, Tailwind CSS, Typescript, PostgreSQL -MINI SHELL: + 21SH + 42SH ( réalisation d'un shell langage C )."
+        },
+        {
+            "poste": "Assistante RH",
+            "entreprise": "TRIGO Group",
+            "debut": "2020",
+            "fin": "2021",
+            "description": "-Manage medical visits (monitoring periodic visits, making appointments), - Monitor staff absences (illness, recovery, unjustified absences) and report information to the line manager, -Perform various administrative tasks (standard, filing, expense report, follow-up of mail, etc.)."
+        },
+        {
+            "poste": "contrôleuse qualité réception",
+            "entreprise": "TRIGO Group",
+            "debut": "2018",
+            "fin": "2020",
+            "description": "O2C project (AMI): Quality control of pre-series parts of the entire project supplier panel (76 suppliers) in relation to customer standards and requirements P21 project start (208): Archive management (monitoring of quality verdicts) reception quality, manage returns to suppliers"
+        },
+        {
+            "poste": "Cash management and reception",
+            "entreprise": "LABEL VIE",
+            "debut": "2015",
+            "fin": "2017",
+            "description": "reception efficiently handling and safeguarding cash transactions and maintaining a welcoming and organized environment for customers and visitors."
+        },
+        {
+            "poste": "assistante de direction",
+            "entreprise": "ESGCNT- MEKNES",
+            "debut": "2014",
+            "fin": "2015",
+            "description": "Creation of student registration files, Teacher payroll management - Advertising animation and forum animations."
+        },
+        {
+            "poste": "opératrice de production",
+            "entreprise": "LEAR CORPORATION - kenitra",
+            "debut": "2013",
+            "fin": "2014",
+            "description": "-the assembly/wiring operations of electronic components on multilayer boards in accordance with the rules and processes in force."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "software engineer | full-stack",
+            "etablissement": "1337 - 42 Network -UM6P",
+            "annee": "2021 - Present"
+        },
+        {
+            "diplome": "Bachelor's Degree in Database Engineering",
+            "etablissement": "National School of Applied Sciences",
+            "annee": "2020 - 2021"
+        },
+        {
+            "diplome": "human resource management",
+            "etablissement": "Special school of professional education techniques",
+            "annee": "2014 - 2015"
+        },
+        {
+            "diplome": "IT Development Technician Diploma",
+            "etablissement": "the specialized Institute of Applied Management Technology BAB TIZIMI MEKNES",
+            "annee": "2011 - 2013"
+        },
+        {
+            "diplome": "(SVT) Bachelor's degree in Life and Earth Sciences.",
+            "etablissement": "Lycée Oued el Makhazen.",
+            "annee": "2010 - 2011"
+        }
+    ],
+    "certifications": [
+        "le système de management de la qualité PSA en Learn",
+        "formation d’entreposage et la gestion des plateformes logistique",
+        "ormation contrôle à la réception et plan d’échantillonnage"
+    ]
+}

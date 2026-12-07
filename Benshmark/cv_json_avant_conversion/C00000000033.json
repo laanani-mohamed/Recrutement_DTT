@@ -1,0 +1,85 @@
+{
+    "nom_complet": "BARIGOU IMANE",
+    "email": "imane.barigou@ump.ac.ma",
+    "telephone": "+212762737110",
+    "localisation": "HAY BERAMDANE, 60000 Oujda",
+    "titre_poste": "ÉLÈVE INGÉNIEURE EN GÉNIE INFORMATIQUE",
+    "competences": [
+        "Organisée, Sens de l’écoute et ponctuelle",
+        "Sens de travail en équipe",
+        "Capacité d’adaptation",
+        "Java",
+        "SQL/PLSQL",
+        "Spring Boot",
+        "Bootstrap",
+        "Angular",
+        "MySQL",
+        "Firebase",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Android Studio",
+        "XML",
+        "UML",
+        "Merise",
+        "Scrum",
+        "Trello",
+        "React"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "Maternelle"
+        },
+        {
+            "langue": "Français",
+            "niveau": "Bonne maîtrise"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Bon niveau"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage d’application",
+            "entreprise": "Opensnz Technology, Oujda",
+            "debut": "Juillet 2023",
+            "fin": "Aout 2023",
+            "description": "Application web de Merchandising pharmaceutique. Conception et développement pour un client réel. Optimiser la gestion des stocks, des commandes et des ventes pour les pharmacies, les drogueries et les laboratoires. Gestion globale de l'entreprise: ERP Dolibarr. Logique de l'application: Spring Boot, Docker, JWT. Interface utilisateur: Angular"
+        },
+        {
+            "poste": "Stage d’initiation",
+            "entreprise": "FCPO, Oujda",
+            "debut": "Juillet 2022",
+            "fin": "Aout 2022",
+            "description": "Application web. Afficher le nombre de clics et le positionnement d'une page web dans les résultats de recherche de Google (SERP) en entrant un mot-clé. Technologies utilisées: Python, HTML/CSS"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "3ème années du Cycle Ingénieur en Génie informatique",
+            "etablissement": "ÉCOLE NATIONALE DES SCIENCES APPLIQUÉES, OUJDA",
+            "annee": "Octobre 2022-présent"
+        },
+        {
+            "diplome": "Cycle préparatoire",
+            "etablissement": "ÉCOLE NATIONALE DES SCIENCES APPLIQUÉES, OUJDA",
+            "annee": "Septembre 2019 - Octobre 2021"
+        },
+        {
+            "diplome": "Baccalauréat Sciences mathématiques A -Français-",
+            "etablissement": "LYCÉE ALI BEN BERRI, TAZA",
+            "annee": "Septembre 2018 - Juin 2019"
+        }
+    ],
+    "certifications": [
+        "Créez une application Java avec Spring Boot.",
+        "Utilisez Spring Data pour interagir avec vos bases de données",
+        "Sécurisez votre application web avec Spring Security",
+        "Apprenez à programmer en Java.",
+        "Installez votre environnement de développement Java avec Eclipse.",
+        "Apprenez à utiliser la ligne de commande dans un terminal.",
+        "Débutez avec Angular."
+    ]
+}

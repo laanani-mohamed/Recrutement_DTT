@@ -1,0 +1,56 @@
+{
+    "nom_complet": "Prénom NOM",
+    "email": "prenom.nom@mail.com",
+    "telephone": "06 06 06 06 06",
+    "localisation": "Lyon, France",
+    "titre_poste": null,
+    "competences": [
+        "Word",
+        "Photoshop",
+        "Excel",
+        "PowerPoint"
+    ],
+    "langues": [
+        {
+            "langue": "Anglais",
+            "niveau": "Courant"
+        },
+        {
+            "langue": "Allemand",
+            "niveau": "Intermédiaire"
+        },
+        {
+            "langue": "Espagnol",
+            "niveau": "Débutant"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Bénévolat",
+            "entreprise": "Banque Alimentaire",
+            "debut": "Sept. 2022",
+            "fin": null,
+            "description": "Accompagnement des personnes en situation précaire, soutien moral, conseil et aide alimentaire. Participation à des rencontres en milieu scolaire pour sensibiliser à la précarité, à la solidarité et au monde associatif. Réalisation du suivi des bénéficiaires, inventaire des stocks de denrées alimentaires et distribution auprès des personnes demandeuses."
+        },
+        {
+            "poste": "Serveur",
+            "entreprise": "Pizzeria",
+            "debut": "Juil. 2021",
+            "fin": "Août 2021",
+            "description": "Préparation des salles et mise en place des tables. Accueil des clients, prise des commande, service à table et encaissement. Débarrassage et nettoyage des tables. Travail en équipe et gestion du stress pendant les rushs."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Licence de philosophie",
+            "etablissement": "Université Lyon II",
+            "annee": "2021 - 2022"
+        },
+        {
+            "diplome": "Baccalauréat littéraire",
+            "etablissement": "Lycée Edouard Herriot",
+            "annee": "2020"
+        }
+    ],
+    "certifications": []
+}

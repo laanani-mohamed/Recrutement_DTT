@@ -1,0 +1,66 @@
+{
+  "nom_complet": "Fatima Zahra Benali",
+  "email": "fatima.zahra.benali@example.net",
+  "telephone": "+212 6 00 00 71 94",
+  "localisation": "Rabat, Maroc",
+  "titre_poste": "Gestionnaire de paie et administration du personnel",
+  "synthèse": "Gestionnaire de paie avec 9 ans d'expérience dans l'hôtellerie et l'industrie. Maîtrise de la législation sociale marocaine (CNSS, AMO, CIMR, IR) et des déclarations Damancom.",
+  "competences": [
+    "Paie",
+    "CNSS / AMO / CIMR",
+    "Impôt sur le revenu (IR)",
+    "Damancom",
+    "Contrats de travail",
+    "Congés et absences",
+    "Solde de tout compte",
+    "Sage Paie",
+    "Excel (tableaux croisés dynamiques)",
+    "Rigueur et confidentialité"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Gestionnaire de paie",
+      "entreprise": "Groupe Hôtelier Al Andalous",
+      "secteur_activite": "Hôtellerie",
+      "date_debut_YYYY-MM": "2017-04",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Établissement mensuel de la paie de 800 salariés répartis sur 3 établissements (variables, heures supplémentaires, primes de saisonnalité). Déclarations CNSS et AMO via Damancom, états de paie et virements. Régularisations d'IR et gestion des soldes de tout compte. Interlocutrice des délégués du personnel.",
+      "citation_poste": "Gestionnaire de paie"
+    },
+    {
+      "poste": "Assistante RH",
+      "entreprise": "Imprimerie Moderne du Nord",
+      "secteur_activite": "Industrie / Imprimerie",
+      "date_debut_YYYY-MM": "2014-10",
+      "date_fin_YYYY-MM_ou_present": "2017-03",
+      "synthèse": "Tenue des dossiers du personnel (250 salariés), suivi des absences, déclaration des accidents du travail, préparation des éléments variables de paie.",
+      "citation_poste": "Assistante RH"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Technicien Spécialisé en Gestion – option Ressources Humaines",
+      "etablissement": "ISTA Rabat – OFPPT",
+      "date_debut_YYYY-MM": "2012-09",
+      "date_fin_YYYY-MM_ou_present": "2014-07",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat Sciences Économiques",
+      "etablissement": "Lycée Moulay Youssef, Rabat",
+      "date_debut_YYYY-MM": "2011-09",
+      "date_fin_YYYY-MM_ou_present": "2012-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

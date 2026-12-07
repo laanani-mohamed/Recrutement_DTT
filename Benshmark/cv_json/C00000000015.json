@@ -1,0 +1,86 @@
+{
+  "nom_complet": "Omar El BOUAISSI",
+  "email": "elbouaissioo@gmail.com",
+  "telephone": "+212618144238",
+  "localisation": "Rue Cherif Idrissi, MAARIF Casablanca",
+  "titre_poste": null,
+  "synthèse": null,
+  "competences": [
+    "ANALYSE ET CONCEPTION: UML, MERISE",
+    "LANGAGES DE DEVELOPEMENT: JAVA, JEE, C, C++, PYTHON",
+    "SYSTEM D'EXPLOITATION: WINDOWS, LINUX",
+    "LANGAGES BASE DE DONNÉES: SQL SERVER, SQL, ORACLE",
+    "LANGAGES DEVELOPEMENT WEB: HTML, CSS3, JAVASCRIPT",
+    "FRAMEWORKS ET OUTILS DEV: SPRINGBOOT, REACTJS, NODEJS",
+    "Data Collection and Processing with Python/ University of Michigan/ Coursera",
+    "Developing Back-End Apps with Node.js and Express/ IBM",
+    "Advanced React/ META",
+    "Java For Android/ Vanderbilt University",
+    "Introduction to Agile Development and Scrum/ IBM",
+    "DevOps, Cloud and Agile Foundations/ IBM"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Courant (B2)"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Intermédiaire"
+    },
+    {
+      "langue": "Arabe",
+      "niveau": "Maternelle"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stagiaire Développeur Full Stack",
+      "entreprise": "6SOLUTIONS",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-10",
+      "synthèse": "Développement d'INSTAGRAM CLONE : HTML, CSS, JAVASCRIPT, MySQL\nFramework: REACT JS, Spring Boot, NODEJS, TAILWIND",
+      "citation_poste": "Stagiaire Développeur Full Stack"
+    },
+    {
+      "poste": "Stagiaire Développeur WEB",
+      "entreprise": "Project Up",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-08",
+      "date_fin_YYYY-MM_ou_present": "2022-09",
+      "synthèse": "Développement de la partie RFID Morocco offrant des services permettant une mise en œuvre optimale de l'identification intelligente dans vos mécanismes opérationnels.\nRéférence: https://rfidmorocco.com/",
+      "citation_poste": "Stagiaire Développeur WEB"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Diplôme Ingénieur d'état en Informatique et réseaux option MIAGE",
+      "etablissement": "École Marocaine des Sciences de l'Ingénieur, EMSI",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "1ère et 2ème Années Préparatoires",
+      "etablissement": "École Marocaine des Sciences de l'Ingénieur, EMSI",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "BACCALaurÉAT INTERNATIONAL OPTION SCIENCE PHYSIQUE",
+      "etablissement": "LYCÉE MOHAMMED V / ESSAOUIRA",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Diplôme en Langue Français niveau B2",
+      "etablissement": "l'Institut Français d' Essaouira",
+      "date_debut_YYYY-MM": "2015",
+      "date_fin_YYYY-MM_ou_present": "2016",
+      "status_realisation": "termine"
+    }
+  ]
+}

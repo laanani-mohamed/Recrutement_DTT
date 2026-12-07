@@ -1,0 +1,67 @@
+{
+  "nom_complet": "Léa Fontaine",
+  "email": "lea.fontaine@example.org",
+  "telephone": "+33 6 39 98 85 20",
+  "localisation": "Nantes (44000)",
+  "titre_poste": "Chargée de formation et développement des compétences",
+  "synthèse": "Chargée de formation avec 7 ans d'expérience en entreprise et en organisme de formation. Conception de parcours de montée en compétences, suivi réglementaire (Qualiopi, OPCO) et pilotage du plan de formation.",
+  "competences": [
+    "Ingénierie de formation",
+    "Plan de développement des compétences",
+    "Qualiopi",
+    "Financements OPCO / CPF",
+    "Cartographie des compétences",
+    "LMS Cornerstone",
+    "Moodle",
+    "Animation de formations",
+    "Évaluation à froid",
+    "Excel",
+    "PowerPoint"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B1"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Chargée de formation",
+      "entreprise": "Clinique Océane (groupe de santé privé)",
+      "secteur_activite": "Santé",
+      "date_debut_YYYY-MM": "2021-01",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Construction et suivi du plan de formation de 650 salariés (budget 380 k€). Recueil des besoins auprès de 25 managers, achat de formation, relation avec l'OPCO et dépôts de demandes de prise en charge. Déploiement d'un parcours d'intégration de 3 jours pour les infirmiers.",
+      "citation_poste": "Chargée de formation"
+    },
+    {
+      "poste": "Chargée de projets de formation",
+      "entreprise": "Institut Ligérien de Formation",
+      "secteur_activite": "Organisme de formation",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "2020-12",
+      "synthèse": "Conception de 12 parcours de formation en gestion et management, montage des dossiers de certification Qualiopi, planification des sessions, suivi des taux de satisfaction (4,6/5).",
+      "citation_poste": "Chargée de projets de formation"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master Ingénierie de la Formation et Développement des Compétences",
+      "etablissement": "Université de Nantes",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2018-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence Sciences de l'Éducation",
+      "etablissement": "Université de Nantes",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2016-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

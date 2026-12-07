@@ -1,0 +1,890 @@
+[
+ {
+  "offre": "RH",
+  "cv": "C00000000026",
+  "titre_cv": "Accounting BSc",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000052",
+  "titre_cv": "Chargé de recrutement IT",
+  "score_final": 42.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000057",
+  "titre_cv": "HR Business Partner – Tech",
+  "score_final": 66.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000058",
+  "titre_cv": "Talent Acquisition Partner",
+  "score_final": 42.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000059",
+  "titre_cv": "Compensation & Benefits Analyst",
+  "score_final": 42.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000060",
+  "titre_cv": "Responsable des relations sociales",
+  "score_final": 60.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000061",
+  "titre_cv": "Comptable général",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000063",
+  "titre_cv": "Chef comptable",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000064",
+  "titre_cv": "Collaboratrice comptable confirmée – stagiaire expert-comptable",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000068",
+  "titre_cv": "Comptable en cabinet d'expertise comptable",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000069",
+  "titre_cv": "Senior Accountant (ACCA)",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "RH",
+  "cv": "C00000000073",
+  "titre_cv": "Directeur Administratif et Financier",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000002",
+  "titre_cv": "Data Scientist spécialisé en NLP & LLM",
+  "score_final": 6.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000013",
+  "titre_cv": "ÉLÈVE INGÉNIEUR EN INFORMATIQUE",
+  "score_final": 6.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000035",
+  "titre_cv": "Ingénieur en informatique et Réseaux",
+  "score_final": 6.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000053",
+  "titre_cv": "Gestionnaire de paie et administration du personnel",
+  "score_final": 6.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000059",
+  "titre_cv": "Compensation & Benefits Analyst",
+  "score_final": 6.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000061",
+  "titre_cv": "Comptable général",
+  "score_final": 29.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000063",
+  "titre_cv": "Chef comptable",
+  "score_final": 63.6,
+  "verdict": "B",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000065",
+  "titre_cv": "Comptable clients – chargé de recouvrement",
+  "score_final": 29.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000067",
+  "titre_cv": "Comptable trésorerie",
+  "score_final": 22.7,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000069",
+  "titre_cv": "Senior Accountant (ACCA)",
+  "score_final": 56.8,
+  "verdict": "B",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000070",
+  "titre_cv": "Staff Accountant – Accounts Payable",
+  "score_final": 29.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000073",
+  "titre_cv": "Directeur Administratif et Financier",
+  "score_final": 86.4,
+  "verdict": "B",
+  "pourquoi_a_relire": "question de niveau (surqualification)"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000077",
+  "titre_cv": "Auditeur financier junior",
+  "score_final": 40.9,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000091",
+  "titre_cv": "Consultant",
+  "score_final": 68.2,
+  "verdict": "B",
+  "pourquoi_a_relire": "question de niveau (surqualification)"
+ },
+ {
+  "offre": "CDG",
+  "cv": "C00000000100",
+  "titre_cv": "Investment Accountant",
+  "score_final": 40.9,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000001",
+  "titre_cv": "Data & IA Engineer",
+  "score_final": 12.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000002",
+  "titre_cv": "Data Scientist spécialisé en NLP & LLM",
+  "score_final": 14.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000004",
+  "titre_cv": "INGÉNIEUR EN HYDRAULIQUE ET AMÉNAGEMENT RURAL",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000005",
+  "titre_cv": "Ingénieur Énergétique",
+  "score_final": 12.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000010",
+  "titre_cv": "ÉLÈVE INGÉNIEUR EN GÉNIE INFORMATIQUE",
+  "score_final": 2.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000013",
+  "titre_cv": "ÉLÈVE INGÉNIEUR EN INFORMATIQUE",
+  "score_final": 12.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000014",
+  "titre_cv": "Futur ingénieur en informatique et réseau",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000016",
+  "titre_cv": "étudiant ingénieur",
+  "score_final": 8.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000017",
+  "titre_cv": "Data and computer science student",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000019",
+  "titre_cv": "Titre du poste recherché",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000026",
+  "titre_cv": "Accounting BSc",
+  "score_final": 58.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000027",
+  "titre_cv": "Head of marketing",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000028",
+  "titre_cv": null,
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000032",
+  "titre_cv": "Élève ingénieur en Informatique et ingénierie des données",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000033",
+  "titre_cv": "ÉLÈVE INGÉNIEURE EN GÉNIE INFORMATIQUE",
+  "score_final": 2.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000035",
+  "titre_cv": "Ingénieur en informatique et Réseaux",
+  "score_final": 12.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000046",
+  "titre_cv": "Software Engineering Student (Looking for PFE Internship)",
+  "score_final": 2.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000047",
+  "titre_cv": "Développeur Full Stack",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000051",
+  "titre_cv": "Responsable Ressources Humaines",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000052",
+  "titre_cv": "Chargé de recrutement IT",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000053",
+  "titre_cv": "Gestionnaire de paie et administration du personnel",
+  "score_final": 8.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000055",
+  "titre_cv": "Chargée de formation et développement des compétences",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000056",
+  "titre_cv": "Assistante RH en alternance",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000057",
+  "titre_cv": "HR Business Partner – Tech",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000058",
+  "titre_cv": "Talent Acquisition Partner",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000059",
+  "titre_cv": "Compensation & Benefits Analyst",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000061",
+  "titre_cv": "Comptable général",
+  "score_final": 94.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "question de niveau (surqualification)"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000062",
+  "titre_cv": "Aide-comptable – comptabilité fournisseurs",
+  "score_final": 76.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000063",
+  "titre_cv": "Chef comptable",
+  "score_final": 100.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "question de niveau (surqualification)"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000065",
+  "titre_cv": "Comptable clients – chargé de recouvrement",
+  "score_final": 82.0,
+  "verdict": "A",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000066",
+  "titre_cv": "Responsable consolidation et normes IFRS",
+  "score_final": 76.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000070",
+  "titre_cv": "Staff Accountant – Accounts Payable",
+  "score_final": 82.0,
+  "verdict": "A",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000073",
+  "titre_cv": "Directeur Administratif et Financier",
+  "score_final": 88.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "question de niveau (surqualification)"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000075",
+  "titre_cv": "Chargé d'affaires Entreprises",
+  "score_final": 30.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000077",
+  "titre_cv": "Auditeur financier junior",
+  "score_final": 66.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000085",
+  "titre_cv": "Data Analyst",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000087",
+  "titre_cv": "Consultant",
+  "score_final": 18.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000089",
+  "titre_cv": "IT Technology Specialist",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000091",
+  "titre_cv": "Consultant",
+  "score_final": 94.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "question de niveau (surqualification)"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000092",
+  "titre_cv": "IT Consultant",
+  "score_final": 8.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000095",
+  "titre_cv": "HR Employee Relations Specialist",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000097",
+  "titre_cv": "Teacher",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000098",
+  "titre_cv": "Healthcare Associate",
+  "score_final": 6.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "COMPTA",
+  "cv": "C00000000100",
+  "titre_cv": "Investment Accountant",
+  "score_final": 76.0,
+  "verdict": "B",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000001",
+  "titre_cv": "Data & IA Engineer",
+  "score_final": 32.1,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000002",
+  "titre_cv": "Data Scientist spécialisé en NLP & LLM",
+  "score_final": 48.2,
+  "verdict": "B",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000003",
+  "titre_cv": "Data Scientist",
+  "score_final": 37.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000016",
+  "titre_cv": "étudiant ingénieur",
+  "score_final": 37.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000020",
+  "titre_cv": "Ingénieur informatique",
+  "score_final": 37.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000033",
+  "titre_cv": "ÉLÈVE INGÉNIEURE EN GÉNIE INFORMATIQUE",
+  "score_final": 42.9,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000034",
+  "titre_cv": "Ingénieur en Développement Web et Mobile",
+  "score_final": 53.6,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000035",
+  "titre_cv": "Ingénieur en informatique et Réseaux",
+  "score_final": 42.9,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000037",
+  "titre_cv": "Ingénieur DevOps | Ingénieur Full Stack | Ingénieur Mobile",
+  "score_final": 69.6,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000040",
+  "titre_cv": "Software Engineer",
+  "score_final": 53.6,
+  "verdict": "B",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000043",
+  "titre_cv": "SOFTWARE ENGINEER",
+  "score_final": 71.4,
+  "verdict": "B",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000044",
+  "titre_cv": "Étudiante en Deuxième Année de Master en Ingénierie Informatique à la recherche d’un Stage en Informatique",
+  "score_final": 37.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000045",
+  "titre_cv": "Élève ingénieur - Ingénierie des réseaux intelligents et Cybersécurité.",
+  "score_final": 32.1,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000046",
+  "titre_cv": "Software Engineering Student (Looking for PFE Internship)",
+  "score_final": 89.3,
+  "verdict": "A",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000047",
+  "titre_cv": "Développeur Full Stack",
+  "score_final": 37.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000048",
+  "titre_cv": "Software Developer",
+  "score_final": 37.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000050",
+  "titre_cv": "Ingénieur informatique d'État Full Stack",
+  "score_final": 64.3,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000082",
+  "titre_cv": "Engineering Manager",
+  "score_final": 32.1,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000083",
+  "titre_cv": "Software Developer",
+  "score_final": 71.4,
+  "verdict": "A",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000084",
+  "titre_cv": "R&D Product Development Engineer",
+  "score_final": 16.1,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000090",
+  "titre_cv": "Information Technology and AWS Admin Intern",
+  "score_final": 21.4,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000091",
+  "titre_cv": "Consultant",
+  "score_final": 37.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000092",
+  "titre_cv": "IT Consultant",
+  "score_final": 64.3,
+  "verdict": "B",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DEV",
+  "cv": "C00000000094",
+  "titre_cv": "Information Technology Specialist III (Drupal Developer)",
+  "score_final": 69.6,
+  "verdict": "A",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000001",
+  "titre_cv": "Data & IA Engineer",
+  "score_final": 29.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000002",
+  "titre_cv": "Data Scientist spécialisé en NLP & LLM",
+  "score_final": 9.7,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000006",
+  "titre_cv": "Stage de fin d'études recherché",
+  "score_final": 4.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000009",
+  "titre_cv": "SOFTWARE ENGINEER",
+  "score_final": 24.2,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000014",
+  "titre_cv": "Futur ingénieur en informatique et réseau",
+  "score_final": 4.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000015",
+  "titre_cv": null,
+  "score_final": 14.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000031",
+  "titre_cv": "Élève Ingénieur En Génie Informatique",
+  "score_final": 4.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000033",
+  "titre_cv": "ÉLÈVE INGÉNIEURE EN GÉNIE INFORMATIQUE",
+  "score_final": 4.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000035",
+  "titre_cv": "Ingénieur en informatique et Réseaux",
+  "score_final": 29.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000042",
+  "titre_cv": "Future Ingénieure en Informatique",
+  "score_final": 14.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000043",
+  "titre_cv": "SOFTWARE ENGINEER",
+  "score_final": 4.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000047",
+  "titre_cv": "Développeur Full Stack",
+  "score_final": 4.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000048",
+  "titre_cv": "Software Developer",
+  "score_final": 4.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000076",
+  "titre_cv": "Analyste risque de crédit – Corporate",
+  "score_final": 14.5,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000082",
+  "titre_cv": "Engineering Manager",
+  "score_final": 4.8,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2"
+ },
+ {
+  "offre": "DATA",
+  "cv": "C00000000086",
+  "titre_cv": "Principal Consultant",
+  "score_final": 29.0,
+  "verdict": "C",
+  "pourquoi_a_relire": "corrigé en passe 2 ; proche d'un seuil de verdict"
+ }
+]

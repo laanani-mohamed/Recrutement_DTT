@@ -1,0 +1,75 @@
+{
+  "nom_complet": "Julien Moreau",
+  "email": "julien.moreau@example.org",
+  "telephone": "+33 6 39 98 27 98",
+  "localisation": "Toulouse (31000)",
+  "titre_poste": "Comptable général",
+  "synthèse": "Comptable général avec 9 ans d'expérience en PME et en cabinet. Autonome sur la tenue comptable complète jusqu'au bilan, les déclarations de TVA et la liasse fiscale.",
+  "competences": [
+    "Comptabilité générale",
+    "Clôture mensuelle et annuelle",
+    "Déclarations de TVA (CA3)",
+    "Liasse fiscale",
+    "Rapprochements bancaires",
+    "Immobilisations et amortissements",
+    "Sage 100",
+    "Cegid",
+    "Excel (TCD, RECHERCHEV)",
+    "Contrôle des comptes fournisseurs"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Notions"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Comptable général",
+      "entreprise": "Laboratoires Pyrénéa SAS",
+      "secteur_activite": "Industrie pharmaceutique",
+      "date_debut_YYYY-MM": "2020-02",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Tenue de la comptabilité d'une société de 85 salariés (CA 22 M€) : fournisseurs, clients, banque, immobilisations, paie en OD. Établissement des situations mensuelles, de la TVA et de la liasse fiscale avec l'expert-comptable. Réduction du délai de clôture mensuelle de 12 à 7 jours ouvrés.",
+      "citation_poste": "Comptable général"
+    },
+    {
+      "poste": "Collaborateur comptable",
+      "entreprise": "Cazaux Expertise Comptable",
+      "secteur_activite": "Expertise comptable",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2020-01",
+      "synthèse": "Portefeuille de 60 dossiers TPE/PME (commerce, artisanat, professions libérales) : saisie, révision, bilan, déclarations fiscales et sociales simples, relation directe avec les dirigeants.",
+      "citation_poste": "Collaborateur comptable"
+    },
+    {
+      "poste": "Aide-comptable",
+      "entreprise": "Garage Auto Occitanie",
+      "secteur_activite": "Automobile / Réparation",
+      "date_debut_YYYY-MM": "2014-09",
+      "date_fin_YYYY-MM_ou_present": "2016-08",
+      "synthèse": "Saisie des factures d'achat et de vente, suivi de la trésorerie, relances clients, préparation des éléments pour l'expert-comptable.",
+      "citation_poste": "Aide-comptable"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "DCG – Diplôme de comptabilité et de gestion (non finalisé : UE 4 et UE 7 manquantes)",
+      "etablissement": "Lycée Déodat de Séverac, Toulouse",
+      "date_debut_YYYY-MM": "2014-09",
+      "date_fin_YYYY-MM_ou_present": "2017-06",
+      "status_realisation": "autre"
+    },
+    {
+      "diplome": "BTS Comptabilité et Gestion",
+      "etablissement": "Lycée Déodat de Séverac, Toulouse",
+      "date_debut_YYYY-MM": "2012-09",
+      "date_fin_YYYY-MM_ou_present": "2014-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "nom_complet": "Nadia MOSTAYSSER",
+  "email": "mess.nadia2016@gmail",
+  "telephone": "+2169031327",
+  "localisation": "Bab Suika - Tunis- Tunisie",
+  "titre_poste": "Ingénieur Énergétique",
+  "synthèse": null,
+  "competences": [
+    "Microsoft office (Word -Excel -PowerPoint)",
+    "MATLAB",
+    "VB-FLUENT",
+    "AUTOCAD",
+    "AUTOFLOUID",
+    "Pvsyst",
+    "Formation certificat en photovoltaïque par l’association AEE Tunisia ENIM Student chapter"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "couramment parlé, lu, écrit"
+    },
+    {
+      "langue": "Français",
+      "niveau": "couramment parlé, lu, écrit"
+    },
+    {
+      "langue": "Allemand",
+      "niveau": "Débutant"
+    },
+    {
+      "langue": "Chinois",
+      "niveau": null
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stagiaire - Stage d'Ingénieur",
+      "entreprise": "Hik Consulting",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-03",
+      "date_fin_YYYY-MM_ou_present": "2021-07",
+      "synthèse": "Etude technique de la discipline fluide des lots CVC_D PLB d’une résidence de 21 logements à saint Cyr l'Ecole en France. Dimensionnement des systèmes de chauffage, de systèmes de ventilation et système de désenfumage. Calcul aérulique du réseau des gaines de distribution Del’air par les logiciels Thermexcel ou Excel. Etude et Dimensionnement de l’installation plomberie sanitaire (selon la norme DTU 60.11). Conception sur AutoCAD AutoBuild",
+      "citation_poste": "Stagiaire - Stage d'Ingénieur"
+    },
+    {
+      "poste": "Stagiaire - Stage Technicien",
+      "entreprise": "ARBE",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020-08",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Participé à projet : Centrale photovoltaïque 10 MW à Tataouine pour le compte de la Société Energie Renouvelable ETAP ENII (SERIE). Dimensionnement d’une centrale photovoltaïque raccordée au réseaux de 1 MW avec logiciel Pvsyst.",
+      "citation_poste": "Stagiaire - Stage Technicien"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Cycle Ingénieur",
+      "etablissement": "Ecole Nationale d'Ingénieurs à Monistir-Tunis",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Classes Préparatoires",
+      "etablissement": "Institut Supérieur des Sciences Appliquées et Technologies ISBAT Gabes",
+      "date_debut_YYYY-MM": "2016",
+      "date_fin_YYYY-MM_ou_present": "2018",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat scientifique",
+      "etablissement": "Lycée Remada -Tataouine",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2016-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

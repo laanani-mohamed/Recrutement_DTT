@@ -1,0 +1,70 @@
+{
+  "nom_complet": "Anna Kowalska",
+  "email": "anna.kowalska@example.net",
+  "telephone": null,
+  "localisation": "Luxembourg",
+  "titre_poste": "Fund Accountant",
+  "synthèse": "Fund accountant with 6 years of experience in a Luxembourg fund administrator. NAV calculation for UCITS and alternative funds, investor reporting and regulatory filings.",
+  "competences": [
+    "NAV calculation",
+    "UCITS and AIF accounting",
+    "Lux GAAP",
+    "Corporate actions",
+    "Investor reporting",
+    "CSSF reporting",
+    "Fund expense accruals",
+    "Advent Geneva",
+    "Excel",
+    "Bloomberg"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Fluent"
+    },
+    {
+      "langue": "Polish",
+      "niveau": "Native"
+    },
+    {
+      "langue": "French",
+      "niveau": "Intermediate"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Fund Accountant",
+      "entreprise": "Meridian Fund Services Luxembourg",
+      "secteur_activite": "Fund administration",
+      "date_debut_YYYY-MM": "2020-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Calculate daily and weekly NAVs for 14 funds (UCITS and Part II funds, EUR 3.2bn AuM), review pricing and corporate actions, reconcile positions with custodians, and prepare semi-annual and annual financial statements with the auditors. Lead the migration of 5 funds to a new accounting platform.",
+      "citation_poste": "Fund Accountant"
+    },
+    {
+      "poste": "Junior Fund Accountant",
+      "entreprise": "Meridian Fund Services Luxembourg",
+      "secteur_activite": "Fund administration",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "2020-08",
+      "synthèse": "Processed trades and cash movements, accrued fees, produced NAV packs and supported CSSF monthly reporting.",
+      "citation_poste": "Junior Fund Accountant"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master in Finance and Accounting",
+      "etablissement": "Warsaw School of Economics",
+      "date_debut_YYYY-MM": "2015-10",
+      "date_fin_YYYY-MM_ou_present": "2017-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor in Finance",
+      "etablissement": "Warsaw School of Economics",
+      "date_debut_YYYY-MM": "2012-10",
+      "date_fin_YYYY-MM_ou_present": "2015-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

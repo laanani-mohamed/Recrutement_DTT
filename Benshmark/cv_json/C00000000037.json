@@ -1,0 +1,109 @@
+{
+  "nom_complet": "HAMDACH Ismail",
+  "email": "hamdach.ensa@uhp.ac.ma",
+  "telephone": "+212689265170",
+  "localisation": "Casablanca, Maroc",
+  "titre_poste": "Ingénieur DevOps | Ingénieur Full Stack | Ingénieur Mobile",
+  "synthèse": null,
+  "competences": [
+    "Communication",
+    "Adaptabilité",
+    "Esprit critique",
+    "Résolution de problèmes",
+    "Motivation personnelle",
+    "Agilité d'apprentissage",
+    "Gestion du temps",
+    "Ouverture d'esprit",
+    "Motivé",
+    "Proactif",
+    "Linux",
+    "GIT",
+    "GitHub",
+    "Docker",
+    "Jenkins",
+    "Kubernetes",
+    "Ansible",
+    "Python",
+    "Shell",
+    "AWS",
+    "React.js",
+    "Next.js",
+    "Tailwind CSS",
+    "Jest",
+    "Node.js",
+    "Express.js",
+    "React Native",
+    "JAVA Android",
+    "SQL",
+    "MySQL",
+    "PostgreSQL",
+    "Firebase",
+    "MongoDB"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Arabe",
+      "niveau": "Courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Full stack Ingénieur",
+      "entreprise": "Capgemini Engineering",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-09",
+      "synthèse": "Conception et design de la plateforme Welcome-in pour simplifier l'intégration pour les nouveaux arrivants. Outils : Next.js, MySQL, Docker, Docker-compose, AWS EC2.",
+      "citation_poste": "Full stack Ingénieur"
+    },
+    {
+      "poste": "MERN Stack Développeur",
+      "entreprise": "DevSoltech",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2022-08",
+      "synthèse": "Conception et développement d'une application de la gestion des confirmations des commandes C.O.D. pour l'entreprise. Outils : React.js, Express.js, Node.js, MongoDB et PostmanAPI.",
+      "citation_poste": "MERN Stack Développeur"
+    },
+    {
+      "poste": "Développeur Mobile",
+      "entreprise": "ESS Communication",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-05",
+      "date_fin_YYYY-MM_ou_present": "2021-06",
+      "synthèse": "Conception et développement d'une application mobile du commerce électronique. Outils : React Native et Firebase.",
+      "citation_poste": "Développeur Mobile"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Futur ingénieur en Génie Informatique",
+      "etablissement": "École Nationale Des Sciences Appliquées Berrechid",
+      "date_debut_YYYY-MM": "2021-10",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "DUT en Génie Informatique",
+      "etablissement": "École Supérieure De Technologie Essaouira",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bac Sciences Physiques et Chimiques",
+      "etablissement": "Lycée Nawras Mogador",
+      "date_debut_YYYY-MM": "2016",
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    }
+  ]
+}

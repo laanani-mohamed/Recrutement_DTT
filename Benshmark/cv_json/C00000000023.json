@@ -1,0 +1,68 @@
+{
+  "nom_complet": "ANTOINE DOUBIS",
+  "email": "exemple@gmail.com",
+  "telephone": "+33601020304",
+  "localisation": "Doubs",
+  "titre_poste": "AGRICULTEUR",
+  "synthèse": null,
+  "competences": [
+    "Adapte des diverses procédures d'inspection agricole",
+    "Connaissances approfondies sur les réglementations agricoles",
+    "Maîtrise de l'utilisation de logiciels pour suivre les étapes de l'inspection",
+    "Bonne connaissance des différentes pratiques des techniques de culture et autres procédures agricoles",
+    "Permis B"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "INSPECTEUR AGRICOLE",
+      "entreprise": "SOCIÉTÉ XXXX À BESANÇON",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2016",
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "synthèse": "Effectuer des inspections périodiques des exploitations agricoles locales, des exploitations laitières, des centres de conditionnement de la volaille et de la viande\n– Préparer les documents d'inspection conformément aux directives fournies par les réglementations municipales",
+      "citation_poste": "INSPECTEUR AGRICOLE"
+    },
+    {
+      "poste": "ASSISTANT AGRICULTURE",
+      "entreprise": "SOCIÉTÉ D'EXPLOITATION AGRICOLE DES XXX À DOUBS",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2013",
+      "date_fin_YYYY-MM_ou_present": "2016",
+      "synthèse": "– Gérer la santé et l'entretien du bétail dans diverses exploitations agricoles et assurer la production de masse de produits laitiers\n– Programmer des contrôles vétérinaires de routine pour le bétail et veiller à l'entretien adéquat de leurs hangars, de leurs vailières et des clôtures autour des exploitations",
+      "citation_poste": "ASSISTANT AGRICULTURE"
+    },
+    {
+      "poste": "EXPERT EN AGRICULTURE",
+      "entreprise": "LA FERME XXX À MORRE",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2011",
+      "date_fin_YYYY-MM_ou_present": "2013",
+      "synthèse": "– Rejoindre à temps partiel pour s'occuper du bétail, puis être confirmé pour un poste à temps plein afin d'exercer diverses activités agricoles\n– Garantir l'utilisation correcte et opportune des médicaments afin de préserver les cultures et le bétail des maladies",
+      "citation_poste": "EXPERT EN AGRICULTURE"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "CERTIFICAT D'APTITUDE PROFESSIONNELLE – GESTION D'EXPLOITATION AGRICOLE",
+      "etablissement": "CENTRE XXXX DOUBS",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2010",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "LICENCE EN INSPECTION AGRICOLE",
+      "etablissement": "L'INSTITUT PROFESSIONNEL AGRICOLES XXXX DE DOUBS",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2009",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "BAC PROFESSIONNEL EN AGRICULTURE",
+      "etablissement": "LYCÉE XXXX À MORRE",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2006",
+      "status_realisation": "termine"
+    }
+  ]
+}

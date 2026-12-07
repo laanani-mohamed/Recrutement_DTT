@@ -1,0 +1,75 @@
+{
+  "nom_complet": "Pauline Marchand",
+  "email": "pauline.marchand@example.org",
+  "telephone": "06 39 98 32 93",
+  "localisation": "Paris (75013)",
+  "titre_poste": "Analyste risque de crédit – Corporate",
+  "synthèse": "Analyste risque de crédit en banque de financement avec 5 ans d'expérience. Notation interne de contreparties corporate, suivi de portefeuille et contribution aux travaux IFRS 9.",
+  "competences": [
+    "Analyse du risque de crédit",
+    "Notation interne (PD / LGD)",
+    "Analyse financière de contreparties",
+    "IFRS 9 – provisionnement",
+    "Bâle III",
+    "SAS",
+    "SQL",
+    "Excel / VBA",
+    "Rédaction de dossiers pour comité de crédit",
+    "Python (notions)"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Analyste risque de crédit",
+      "entreprise": "Banque Générale de Financement",
+      "secteur_activite": "Banque de financement et d'investissement",
+      "date_debut_YYYY-MM": "2021-10",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Analyse et notation de 120 contreparties corporate (Europe, secteurs industrie et énergie), rédaction des avis risque pour les comités de crédit. Suivi des alertes précoces et des déclassements, contribution aux calculs de provisions IFRS 9 (stage 2). Automatisation de la collecte des données financières avec SQL.",
+      "citation_poste": "Analyste risque de crédit"
+    },
+    {
+      "poste": "Analyste crédit junior",
+      "entreprise": "Banque Générale de Financement",
+      "secteur_activite": "Banque de financement et d'investissement",
+      "date_debut_YYYY-MM": "2019-09",
+      "date_fin_YYYY-MM_ou_present": "2021-09",
+      "synthèse": "Traitement des demandes de crédit de PME et ETI : analyse des comptes, calcul de ratios, notation et proposition de limites.",
+      "citation_poste": "Analyste crédit junior"
+    },
+    {
+      "poste": "Stagiaire risques de marché",
+      "entreprise": "Compagnie Mutuelle d'Assurance Vie",
+      "secteur_activite": "Assurance",
+      "date_debut_YYYY-MM": "2019-02",
+      "date_fin_YYYY-MM_ou_present": "2019-08",
+      "synthèse": "Reporting de VaR et contrôle des limites sur le portefeuille obligataire.",
+      "citation_poste": "Stagiaire risques de marché"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master Ingénierie économique et financière – parcours Risques",
+      "etablissement": "Université Paris 1 Panthéon-Sorbonne",
+      "date_debut_YYYY-MM": "2017-09",
+      "date_fin_YYYY-MM_ou_present": "2019-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence Économie et Gestion",
+      "etablissement": "Université Paris 1 Panthéon-Sorbonne",
+      "date_debut_YYYY-MM": "2014-09",
+      "date_fin_YYYY-MM_ou_present": "2017-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

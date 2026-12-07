@@ -1,0 +1,79 @@
+{
+  "nom_complet": "Mohammed Amine Tazi",
+  "email": "mohammed.amine.tazi@example.org",
+  "telephone": "+212 6 00 00 11 54",
+  "localisation": "Casablanca, Maroc",
+  "titre_poste": "Directeur Administratif et Financier",
+  "synthèse": "DAF avec 16 ans d'expérience en PME industrielle et en groupe. Pilotage de la trésorerie, des financements bancaires, du budget, du reporting aux actionnaires et de la fiscalité.",
+  "competences": [
+    "Pilotage financier",
+    "Trésorerie et financements bancaires",
+    "Budget et reporting actionnaires",
+    "Fiscalité (IS, TVA, retenues)",
+    "Contrôle interne",
+    "Audit",
+    "Négociation avec les banques",
+    "Management d'équipe (12 personnes)",
+    "ERP Sage X3",
+    "Excel avancé"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Directeur Administratif et Financier",
+      "entreprise": "Sofitex Industries",
+      "secteur_activite": "Textile / Industrie",
+      "date_debut_YYYY-MM": "2018-02",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Membre du comité de direction (CA 420 MDH, 650 salariés). Encadrement de la comptabilité, du contrôle de gestion, de la trésorerie et de la paie (12 personnes). Renégociation de 180 MDH de lignes bancaires, mise en place d'un financement de l'export et d'une couverture de change. Production du reporting mensuel et du budget présentés au conseil d'administration.",
+      "citation_poste": "Directeur Administratif et Financier"
+    },
+    {
+      "poste": "Responsable Administratif et Financier",
+      "entreprise": "Groupe Atlas Plastiques",
+      "secteur_activite": "Industrie plastique",
+      "date_debut_YYYY-MM": "2012-06",
+      "date_fin_YYYY-MM_ou_present": "2018-01",
+      "synthèse": "Responsable de la comptabilité, de la trésorerie et du contrôle de gestion de 3 filiales. Mise en place d'un ERP, d'un reporting consolidé et de procédures de contrôle interne.",
+      "citation_poste": "Responsable Administratif et Financier"
+    },
+    {
+      "poste": "Auditeur",
+      "entreprise": "Cabinet d'audit Benhima & Associés",
+      "secteur_activite": "Audit",
+      "date_debut_YYYY-MM": "2010-09",
+      "date_fin_YYYY-MM_ou_present": "2012-05",
+      "synthèse": "Missions d'audit légal (industrie, distribution) : revue du contrôle interne, tests de substance, établissement des rapports.",
+      "citation_poste": "Auditeur"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master Finance et Comptabilité",
+      "etablissement": "ISCAE Casablanca",
+      "date_debut_YYYY-MM": "2008-09",
+      "date_fin_YYYY-MM_ou_present": "2010-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence en Sciences Économiques",
+      "etablissement": "Faculté Aïn Chock, Casablanca",
+      "date_debut_YYYY-MM": "2005-09",
+      "date_fin_YYYY-MM_ou_present": "2008-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

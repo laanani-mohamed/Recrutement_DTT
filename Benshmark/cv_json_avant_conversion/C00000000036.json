@@ -1,0 +1,97 @@
+{
+    "nom_complet": "Ghizlane GHAYA",
+    "email": "ghayaghizlane2@gmail.com",
+    "telephone": "+212629177260",
+    "localisation": "Khouribga, Morocco",
+    "titre_poste": "Étudiante ambitieuse en 3ème année du cycle d'ingénieur en Génie Logiciel",
+    "competences": [
+        "Merise",
+        "UML",
+        "Python",
+        "Java",
+        "JEE",
+        "JavaScript",
+        "C",
+        "C++",
+        "C#",
+        "Html",
+        "Css",
+        "PHP",
+        "ReactJS",
+        "Angular",
+        "Spring boot",
+        "Node.JS",
+        "Bootstrap",
+        "ElectronJs",
+        "Express",
+        "React native",
+        "Swift",
+        "Bases de données relationnelles",
+        "Oracle",
+        "Mysql",
+        "Postgresql",
+        "Mongodb",
+        "Hbase",
+        "Neo4j",
+        "Github",
+        "Docker",
+        "Jenkins",
+        "Kubernetes"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "8/8"
+        },
+        {
+            "langue": "Français",
+            "niveau": "6/8"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "5/8"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Developeur full-stack",
+            "entreprise": "UM6P BENGUERIR",
+            "debut": "juillet 2023",
+            "fin": "août 2023",
+            "description": "conception et développement d'une application web innovante axée sur la détection en temps réel des équipements de protection individuelle (EPI). Technologies : Python (Flask) , Java script (React) , Deep learning (Yolo-nas)"
+        },
+        {
+            "poste": "Développeur full stack",
+            "entreprise": "pôle mines groupe OCP khouribga",
+            "debut": "Août 2022",
+            "fin": null,
+            "description": "Développement d'une application desktop pour la gestion des Conventions de stage. Technologies : Javascript , Electron js"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Cycle d'Ingénieur :Génie Logiciel",
+            "etablissement": "École nationale des sciences appliquées de Khouribga",
+            "annee": "2021"
+        },
+        {
+            "diplome": "1337 Future is Loading | 42 Network",
+            "etablissement": "1337 Khouribga, Morocco",
+            "annee": "2022"
+        },
+        {
+            "diplome": "Cycle Préparatoire",
+            "etablissement": "École nationale des sciences appliquées de Khouribga",
+            "annee": "2019-2021"
+        },
+        {
+            "diplome": "Baccalauréat scientifique",
+            "etablissement": "Anas Bno Malik El Kelaa des Srarhna, Morocco",
+            "annee": "2017-2018"
+        }
+    ],
+    "certifications": [
+        "IBM Introduction to DevOps Coursera",
+        "Complete your knowledge of Angular openclassrooms"
+    ]
+}

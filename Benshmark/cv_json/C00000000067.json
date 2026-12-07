@@ -1,0 +1,74 @@
+{
+  "nom_complet": "Hugo Perrin",
+  "email": "hugo.perrin@example.org",
+  "telephone": "+33 6 39 98 69 76",
+  "localisation": "Montpellier (34000)",
+  "titre_poste": "Comptable trésorerie",
+  "synthèse": "Après 8 ans dans la grande distribution, reconversion en comptabilité (titre professionnel). Depuis 3 ans comptable trésorerie dans une PME agroalimentaire.",
+  "competences": [
+    "Rapprochements bancaires",
+    "Prévisions de trésorerie",
+    "Paiements fournisseurs (SEPA)",
+    "Suivi des encaissements",
+    "Relations bancaires",
+    "Comptabilité générale",
+    "Sage 100",
+    "Excel",
+    "Reporting hebdomadaire de trésorerie"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "A2"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Comptable trésorerie",
+      "entreprise": "Maison Garrigue (agroalimentaire)",
+      "secteur_activite": "Agroalimentaire",
+      "date_debut_YYYY-MM": "2023-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Gestion quotidienne de la trésorerie (6 comptes bancaires, 4 banques) : rapprochements, remises à l'escompte, campagnes de paiement fournisseurs, prévisions à 13 semaines. Suivi des covenants et des lignes de découvert, reporting hebdomadaire au DAF.",
+      "citation_poste": "Comptable trésorerie"
+    },
+    {
+      "poste": "Comptable fournisseurs (contrat de professionnalisation)",
+      "entreprise": "Maison Garrigue (agroalimentaire)",
+      "secteur_activite": "Agroalimentaire",
+      "date_debut_YYYY-MM": "2022-09",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "synthèse": "Saisie et contrôle de 350 factures par mois, lettrage, relances fournisseurs, appui à la clôture mensuelle.",
+      "citation_poste": "Comptable fournisseurs (contrat de professionnalisation)"
+    },
+    {
+      "poste": "Chef de rayon",
+      "entreprise": "Hypermarché Soleil Méditerranée",
+      "secteur_activite": "Grande distribution",
+      "date_debut_YYYY-MM": "2014-06",
+      "date_fin_YYYY-MM_ou_present": "2022-06",
+      "synthèse": "Management d'une équipe de 9 personnes, gestion d'un budget de 2,8 M€ de ventes annuelles, commandes, inventaires et suivi des marges.",
+      "citation_poste": "Chef de rayon"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Titre professionnel Comptable gestionnaire (niveau 5)",
+      "etablissement": "AFPA Montpellier",
+      "date_debut_YYYY-MM": "2022-09",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat professionnel Commerce",
+      "etablissement": "Lycée Jean Mermoz, Montpellier",
+      "date_debut_YYYY-MM": "2011-09",
+      "date_fin_YYYY-MM_ou_present": "2014-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

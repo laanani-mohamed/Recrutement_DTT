@@ -1,0 +1,156 @@
+{
+  "nom_complet": "SALIHA LAMMARI",
+  "email": "salihalammari2020@gmail.com",
+  "telephone": "+212664990829",
+  "localisation": "Av El massira db 22 hay riad , meknes",
+  "titre_poste": "SOFTWARE ENGINEER",
+  "synthèse": null,
+  "competences": [
+    "C",
+    "C++",
+    "javascript",
+    "NestJS",
+    "NextJS",
+    "Socket.io",
+    "Tailwind CSS",
+    "Typescript",
+    "PostgreSQL",
+    "C#",
+    "python",
+    "GO",
+    "ASP.Net",
+    "MVC",
+    "Web API",
+    "LINQ",
+    "SQL Server",
+    "PL-SQL",
+    "My SQL",
+    "MongoDB",
+    "Postgres",
+    "data modeling",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Nextjs",
+    "Nestjs",
+    "React",
+    "Visual Studio",
+    "Team Foundation Server (TFS)",
+    "Git",
+    "Agile",
+    "Scrum",
+    "Debugging",
+    "performance optimization",
+    "unit testing",
+    "le système de management de la qualité PSA en Learn",
+    "formation d’entreposage et la gestion des plateformes logistique",
+    "ormation contrôle à la réception et plan d’échantillonnage"
+  ],
+  "langues": [
+    {
+      "langue": "French",
+      "niveau": "Bilingue"
+    },
+    {
+      "langue": "English",
+      "niveau": "pre-intermediate level"
+    },
+    {
+      "langue": "Arabe",
+      "niveau": "Native language"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "FT_TRANSCENDENCE",
+      "entreprise": "1337 | 42 networks project",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "This project consists of creating a website for the mighty Pong contest including the user accounts, chatting in channels, and playing the game pong features. technologies used: NestJS, NextJS, Socket.io, Tailwind CSS, Typescript, PostgreSQL -MINI SHELL: + 21SH + 42SH ( réalisation d'un shell langage C ).",
+      "citation_poste": "FT_TRANSCENDENCE"
+    },
+    {
+      "poste": "Assistante RH",
+      "entreprise": "TRIGO Group",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "synthèse": "-Manage medical visits (monitoring periodic visits, making appointments), - Monitor staff absences (illness, recovery, unjustified absences) and report information to the line manager, -Perform various administrative tasks (standard, filing, expense report, follow-up of mail, etc.).",
+      "citation_poste": "Assistante RH"
+    },
+    {
+      "poste": "contrôleuse qualité réception",
+      "entreprise": "TRIGO Group",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "synthèse": "O2C project (AMI): Quality control of pre-series parts of the entire project supplier panel (76 suppliers) in relation to customer standards and requirements P21 project start (208): Archive management (monitoring of quality verdicts) reception quality, manage returns to suppliers",
+      "citation_poste": "contrôleuse qualité réception"
+    },
+    {
+      "poste": "Cash management and reception",
+      "entreprise": "LABEL VIE",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2015",
+      "date_fin_YYYY-MM_ou_present": "2017",
+      "synthèse": "reception efficiently handling and safeguarding cash transactions and maintaining a welcoming and organized environment for customers and visitors.",
+      "citation_poste": "Cash management and reception"
+    },
+    {
+      "poste": "assistante de direction",
+      "entreprise": "ESGCNT- MEKNES",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2014",
+      "date_fin_YYYY-MM_ou_present": "2015",
+      "synthèse": "Creation of student registration files, Teacher payroll management - Advertising animation and forum animations.",
+      "citation_poste": "assistante de direction"
+    },
+    {
+      "poste": "opératrice de production",
+      "entreprise": "LEAR CORPORATION - kenitra",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2013",
+      "date_fin_YYYY-MM_ou_present": "2014",
+      "synthèse": "-the assembly/wiring operations of electronic components on multilayer boards in accordance with the rules and processes in force.",
+      "citation_poste": "opératrice de production"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "software engineer | full-stack",
+      "etablissement": "1337 - 42 Network -UM6P",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Bachelor's Degree in Database Engineering",
+      "etablissement": "National School of Applied Sciences",
+      "date_debut_YYYY-MM": "2020",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "human resource management",
+      "etablissement": "Special school of professional education techniques",
+      "date_debut_YYYY-MM": "2014",
+      "date_fin_YYYY-MM_ou_present": "2015",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "IT Development Technician Diploma",
+      "etablissement": "the specialized Institute of Applied Management Technology BAB TIZIMI MEKNES",
+      "date_debut_YYYY-MM": "2011",
+      "date_fin_YYYY-MM_ou_present": "2013",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "(SVT) Bachelor's degree in Life and Earth Sciences.",
+      "etablissement": "Lycée Oued el Makhazen.",
+      "date_debut_YYYY-MM": "2010",
+      "date_fin_YYYY-MM_ou_present": "2011",
+      "status_realisation": "termine"
+    }
+  ]
+}

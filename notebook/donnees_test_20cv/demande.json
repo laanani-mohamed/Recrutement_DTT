@@ -1,0 +1,50 @@
+{
+  "id": "CAPGEMINI-DS-IA-ML-2026-11",
+  "poste": "Data Scientist / IA / ML",
+  "source": "Annonce Indeed, Capgemini, Casablanca (publiée le 30 novembre 2026) : https://to.indeed.com/aay2j2pfpmmm",
+  "statut": "ouvert",
+  "langue": "anglais",
+  "description": "Your role. As a Data Scientist, your responsibilities will include: Developing, training, and optimizing Machine Learning and Deep Learning models that address business needs. Analyzing, structuring, and leveraging large volumes of data to generate relevant insights. Designing and industrializing data and model pipelines using MLOps practices. Contributing to the definition of data strategy and AI/ML use cases. Working closely with Data Engineering, Product, and Business teams to translate functional requirements into technical solutions. Monitoring model performance and recommending continuous improvements. Documenting completed work and ensuring the methodological quality of analyses. Your profile. Master's degree (Bac+5) or equivalent in Data Science, Computer Science, Mathematics, AI, or a related discipline. Strong command of Machine Learning, Deep Learning, and advanced statistical techniques. Good proficiency in Python and leading frameworks such as TensorFlow, PyTorch, and Scikit-learn. Knowledge of cloud architectures such as GCP, AWS, or Azure and MLOps tools such as MLflow, Kubeflow, and Docker. Demonstrated ability to handle, clean, and transform complex datasets. Ability to visualize and communicate results clearly to non-technical audiences. An analytical mindset, attention to detail, autonomy, and a strong team spirit. Experience delivering practical AI projects in areas such as NLP, Computer Vision, or time series would be an advantage.",
+  "exigences": [
+    {
+      "id": "E1",
+      "categorie": "must_have",
+      "texte": "Master's degree (Bac+5) or equivalent in Data Science, Computer Science, Mathematics, AI, or a related discipline."
+    },
+    {
+      "id": "E2",
+      "categorie": "must_have",
+      "texte": "Strong command of Machine Learning, Deep Learning, and advanced statistical techniques."
+    },
+    {
+      "id": "E3",
+      "categorie": "must_have",
+      "texte": "Good proficiency in Python and leading frameworks such as TensorFlow, PyTorch, and Scikit-learn."
+    },
+    {
+      "id": "E4",
+      "categorie": "must_have",
+      "texte": "Knowledge of cloud architectures such as GCP, AWS, or Azure."
+    },
+    {
+      "id": "E5",
+      "categorie": "must_have",
+      "texte": "Knowledge of MLOps tools such as MLflow, Kubeflow, and Docker."
+    },
+    {
+      "id": "E6",
+      "categorie": "must_have",
+      "texte": "Demonstrated ability to handle, clean, and transform complex datasets."
+    },
+    {
+      "id": "E7",
+      "categorie": "must_have",
+      "texte": "Ability to visualize and communicate results clearly to non-technical audiences."
+    },
+    {
+      "id": "E8",
+      "categorie": "nice_to_have",
+      "texte": "Experience delivering practical AI projects in areas such as NLP, Computer Vision, or time series would be an advantage."
+    }
+  ]
+}

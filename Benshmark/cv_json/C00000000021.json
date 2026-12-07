@@ -1,0 +1,79 @@
+{
+  "nom_complet": "IMANE TALBI",
+  "email": "talbimane255@gmail.com",
+  "telephone": "0681-760222",
+  "localisation": "Oujda, Marocaine",
+  "titre_poste": null,
+  "synthèse": null,
+  "competences": [
+    "Oracle",
+    "MySQL",
+    "Hbase",
+    "Linux",
+    "Windows",
+    "Eclipse",
+    "Intellij",
+    "Visual Studio Code",
+    "github",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "XML",
+    "Java",
+    "Python",
+    "C",
+    "PLSQL",
+    "SHELL",
+    "React.js",
+    "Spring Boot",
+    "Java EE",
+    "Selenium",
+    "Java Swing",
+    "JavaFX"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Niveau professionnel"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Niveau professionnel"
+    },
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    }
+  ],
+  "experience": [],
+  "formation": [
+    {
+      "diplome": "Master ingénierie informatique",
+      "etablissement": "Université Mohammed Premier Oujda, Maroc",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence sciences mathématiques et informatiques",
+      "etablissement": "Université Mohammed premier Oujda, Maroc",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "DEUG en sciences mathématiques et informatiques",
+      "etablissement": "Université Mohammed premier Oujda, Maroc",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat en sciences mathématiques A",
+      "etablissement": "Lycée Laymoune Berkane, Maroc",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    }
+  ]
+}

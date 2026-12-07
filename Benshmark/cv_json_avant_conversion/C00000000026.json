@@ -1,0 +1,55 @@
+{
+    "nom_complet": "Toby Stanton",
+    "email": "tobystanton@internet.com",
+    "telephone": "+447987789627",
+    "localisation": "Newquay",
+    "titre_poste": "Accounting BSc",
+    "competences": [
+        "BSc Accounting",
+        "F1 & F2 ACCA Qualifications",
+        "Bank Account Reconciliations",
+        "Tenant & Purchase Ledger Management",
+        "Buildium",
+        "Odoo",
+        "QuickBooks",
+        "SageX3",
+        "Variance & Sales Margin Analysis",
+        "Payment Tracking & Chasing",
+        "Payroll Processing & Calculations"
+    ],
+    "langues": [],
+    "experience": [
+        {
+            "poste": "Accounting Intern",
+            "entreprise": "The Property Management Firm",
+            "debut": "2020-01",
+            "fin": "2020-06",
+            "description": "The Property Management firm are a national property management company. As an Accounting Intern I provided essential accounting support as a part of the internal Accounts department. Key Responsibilities: Liaising with property managers and managing queries in-person, via email and on the phone; Reconciling client bank accounts on a monthly, quarterly and yearly basis; Producing annual account statements to ensure compliance to ACCA and ICEAW guidelines; Invoicing clients and handling any finance queries related to projects completed and invoiced; Processing, uploading, checking and paying utility bills on behalf of clients; Reviewing tenant ledger charges, posting and reconciling receipts, and resolving discrepancies; Processing credit and debit card payments for tenants, landlords and internal teams; Chasing client fees arrears and tracking payment due dates to ensure timely payment; Resolving general client, tenant and office queries on a daily basis; Tracking accounting records and databases via property management software Buildium"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "BSc Accounting",
+            "etablissement": "The University",
+            "annee": "2020"
+        },
+        {
+            "diplome": "F2 – Management Accountant",
+            "etablissement": "ACCA",
+            "annee": "2020"
+        },
+        {
+            "diplome": "F1 – Accountant in Business",
+            "etablissement": "ACCA",
+            "annee": "2019"
+        },
+        {
+            "diplome": "A Levels: Maths, English, Physics",
+            "etablissement": "The School",
+            "annee": "2017"
+        }
+    ],
+    "certifications": [
+        "F1 & F2 ACCA qualified"
+    ]
+}

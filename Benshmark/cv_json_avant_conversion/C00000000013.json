@@ -1,0 +1,60 @@
+{
+    "nom_complet": "ABASSI YASSER",
+    "email": "yasserabassi05@gmail.com",
+    "telephone": "0604621261",
+    "localisation": "Hay Hassani, Casablanca",
+    "titre_poste": "ÉLÈVE INGÉNIEUR EN INFORMATIQUE",
+    "competences": [
+        "Programmation: Python, Java, C++, C, C#, Javascript.",
+        "Frameworks : Spring ( Data, Security, Cloud) , Spring Boot, VueJs Et Angular.",
+        "Gestion de bases de données : SQL (Oracle, MySql,Postgres) NoSQL(MongoDB)",
+        "Version Control : Git",
+        "Modélisation : UML, Merise",
+        "Principes SOLID /Clean code",
+        "Design Patterns",
+        "Services Web : SOAP, Rest & GraphQL"
+    ],
+    "langues": [
+        {
+            "langue": "Anglais",
+            "niveau": "Courant"
+        },
+        {
+            "langue": "Français",
+            "niveau": "Bilingue"
+        },
+        {
+            "langue": "Arabe",
+            "niveau": "Native"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage PFA",
+            "entreprise": "Lesieur Cristal",
+            "debut": "Aout 2023",
+            "fin": "Septembre 2023",
+            "description": "Développement d'une application de gestion des commandes à grande échelle en utilisant Spring et Vue.js. Conception d'une interface utilisateur réactive avec Vuejs. Intégration des fonctions de gestion des commandes et de sécurité des données. Collaboration au sein d'une équipe pour répondre aux besoins de l'entreprise. Acquisition de compétences en matière de développement web et de résolution de problèmes."
+        },
+        {
+            "poste": "Stage d'initiation",
+            "entreprise": "STMicroelectronics",
+            "debut": "Aout 2022",
+            "fin": null,
+            "description": "Automatisation des calculs dans Excel au moyen de macros et de VBA. Développement d'outils personnalisés pour améliorer l'efficacité de la gestion des données et des calculs. Collaboration au sein d'une équipe de professionnels chevronnés. Acquisition de compétences en programmation VBA. Acquisition des connaissances dans le domaine de la microélectronique et de l'innovation technologique."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": null,
+            "etablissement": "École nationale des sciences appliquées de Tanger",
+            "annee": "Depuis septembre 2019"
+        },
+        {
+            "diplome": null,
+            "etablissement": "Lycée Ibn Al Yassamine",
+            "annee": "Entre septembre 2017 et juin 2019"
+        }
+    ],
+    "certifications": []
+}

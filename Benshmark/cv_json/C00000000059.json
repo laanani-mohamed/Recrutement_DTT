@@ -1,0 +1,75 @@
+{
+  "nom_complet": "Daniel Okafor",
+  "email": "daniel.okafor@example.net",
+  "telephone": "+1 416 555 0113",
+  "localisation": "Toronto, ON",
+  "titre_poste": "Compensation & Benefits Analyst",
+  "synthèse": "HR analyst specialised in compensation, salary benchmarking and benefits administration for organisations of 3,000+ employees. CPHR candidate.",
+  "competences": [
+    "Compensation analysis",
+    "Salary benchmarking",
+    "Job evaluation and levelling",
+    "Benefits administration",
+    "Total rewards statements",
+    "Workday HCM",
+    "Excel (pivot tables, VLOOKUP, XLOOKUP)",
+    "Tableau",
+    "Pay equity",
+    "Data confidentiality"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Native"
+    },
+    {
+      "langue": "French",
+      "niveau": "Conversational"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Compensation & Benefits Analyst",
+      "entreprise": "Northvale Insurance Group",
+      "secteur_activite": "Insurance",
+      "date_debut_YYYY-MM": "2021-05",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Run the annual salary review for 3,200 employees (merit and market adjustments, C$ 9M budget). Benchmark 180 roles against two survey sources and recommend range adjustments. Maintain the pay equity analysis and produce quarterly dashboards in Tableau for HR leadership.",
+      "citation_poste": "Compensation & Benefits Analyst"
+    },
+    {
+      "poste": "HR Analyst",
+      "entreprise": "Greater Lakes Health Network",
+      "secteur_activite": "Healthcare",
+      "date_debut_YYYY-MM": "2018-07",
+      "date_fin_YYYY-MM_ou_present": "2021-04",
+      "synthèse": "Prepared headcount and turnover reports, administered group benefits enrolment for 5,000 employees, audited payroll changes and supported the migration to Workday.",
+      "citation_poste": "HR Analyst"
+    },
+    {
+      "poste": "HR Coordinator (co-op)",
+      "entreprise": "City of Mississauga",
+      "secteur_activite": "Public sector",
+      "date_debut_YYYY-MM": "2017-01",
+      "date_fin_YYYY-MM_ou_present": "2017-08",
+      "synthèse": "Maintained employee records, scheduled interviews and prepared onboarding packages during a co-op placement.",
+      "citation_poste": "HR Coordinator (co-op)"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Bachelor of Commerce – Human Resources Management",
+      "etablissement": "York University (Schulich)",
+      "date_debut_YYYY-MM": "2014-09",
+      "date_fin_YYYY-MM_ou_present": "2018-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "CPHR – Registered designation",
+      "etablissement": "CPHR Ontario",
+      "date_debut_YYYY-MM": "2023-01",
+      "date_fin_YYYY-MM_ou_present": "2026-12",
+      "status_realisation": "en cours"
+    }
+  ]
+}

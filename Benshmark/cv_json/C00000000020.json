@@ -1,0 +1,61 @@
+{
+  "nom_complet": "Simon Jeannin",
+  "email": "simon_jeannin@gmail.com",
+  "telephone": "+3381971964",
+  "localisation": "Cahors, France",
+  "titre_poste": "Ingénieur informatique",
+  "synthèse": null,
+  "competences": [
+    "Maîtrise de HTML, JavaScript et Python",
+    "Developpement de logiciels et sites web",
+    "Adaptation aux nouvelles technologies",
+    "Gestion d'équipe",
+    "Rigueur technologique"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Compétence professionnelle complète"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Responsable informatique",
+      "entreprise": "Epsilon Toulouse",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2014-05",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Conception et optimisation de systèmes informatiques\nProjets de développement Web\nProgrammation, automatisation et suivi des tests de validation\nAnalyse et qualification des besoins\nRédaction de rapports",
+      "citation_poste": "Responsable informatique"
+    },
+    {
+      "poste": "Ingénieur informatique",
+      "entreprise": "Business Software Consulting Paris",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2011-01",
+      "date_fin_YYYY-MM_ou_present": "2014-04",
+      "synthèse": "Réalisation de développements informatiques\nMaintien des documents digitaux en conditions opérationnelles\nConseils sur les fonctionnalités techniques\nCollecte et analyse des données\nParticipation aux réunions d'avancement des projets",
+      "citation_poste": "Ingénieur informatique"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master en ingénierie informatique",
+      "etablissement": "Université de Lille 1 Lille",
+      "date_debut_YYYY-MM": "1986",
+      "date_fin_YYYY-MM_ou_present": "1988",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence en informatique",
+      "etablissement": "Université Paris Diderot Paris",
+      "date_debut_YYYY-MM": "1983",
+      "date_fin_YYYY-MM_ou_present": "1986",
+      "status_realisation": "termine"
+    }
+  ]
+}

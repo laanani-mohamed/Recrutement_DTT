@@ -1,0 +1,97 @@
+{
+  "nom_complet": "SINDA JOUINI",
+  "email": "sindajouini97@gmail.com",
+  "telephone": "+21653709314",
+  "localisation": "Zouitour App 55 Khaznadar Tunis Tunisie",
+  "titre_poste": "Software Engineer Intern",
+  "synthèse": null,
+  "competences": [
+    "Communication",
+    "Self-motivation",
+    "Critical thinking",
+    "Problem solving",
+    "HTML",
+    "Python",
+    "CSS",
+    "JavaScript",
+    "C++",
+    "C#",
+    "ISIS / Python / Eclipse / PHP / SOA / node.js",
+    "UML / Merise / MATLAB / .NET / Flutter",
+    "MySQL / SQL Server / Oracle / React.js",
+    "Agility training «The All in agile methodology for agile project management » - Udemy (2021)",
+    "Leadership and entrepreneurship training «The entrepreneurship 101 guide for leaders & entrepreneurs» - Udemy (2021)"
+  ],
+  "langues": [
+    {
+      "langue": "Arabic",
+      "niveau": "Fluent"
+    },
+    {
+      "langue": "English",
+      "niveau": "Fluent"
+    },
+    {
+      "langue": "French",
+      "niveau": "Fluent"
+    },
+    {
+      "langue": "Spanish",
+      "niveau": "Basic"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Software Engineering Internship",
+      "entreprise": "ATTIARI Bank",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-08",
+      "date_fin_YYYY-MM_ou_present": "2021-10",
+      "synthèse": "Convinced the bank to develop mobile application for its customers using SpringBoot, Oracle and Flutter.",
+      "citation_poste": "Software Engineering Internship"
+    },
+    {
+      "poste": "Software Engineering Internship",
+      "entreprise": "VALUE digital services",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-06",
+      "date_fin_YYYY-MM_ou_present": "2021-08",
+      "synthèse": "Building an API for the front-end mobile application using Flutter and testing it with WSOC2.",
+      "citation_poste": "Software Engineering Internship"
+    },
+    {
+      "poste": "Software Engineering Internship",
+      "entreprise": "BIAT",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020-07",
+      "date_fin_YYYY-MM_ou_present": "2020-08",
+      "synthèse": "Building a web application using SpringBoot, Angular and MySQL.",
+      "citation_poste": "Software Engineering Internship"
+    },
+    {
+      "poste": "Observation Internship in the computer maintenance team",
+      "entreprise": "YAZAKI",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2017-07",
+      "date_fin_YYYY-MM_ou_present": "2017-08",
+      "synthèse": null,
+      "citation_poste": "Observation Internship in the computer maintenance team"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Software Engineering",
+      "etablissement": "école supérieure privée d'ingénierie et de technologies",
+      "date_debut_YYYY-MM": "2019-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Preparatory Cycle",
+      "etablissement": "Université libre de Tunis et Polytech centrale",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2019-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

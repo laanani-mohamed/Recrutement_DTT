@@ -1,0 +1,74 @@
+{
+  "nom_complet": "ALI SBAI",
+  "email": "Ali.sbai.96@gmail.com",
+  "telephone": "+212697013703",
+  "localisation": null,
+  "titre_poste": "Développeur Web",
+  "synthèse": null,
+  "competences": [
+    "Java",
+    "Spring/Spring Boot",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.js",
+    "Git"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Avancé"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Intermédiaire"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage en développement web",
+      "entreprise": "NEARTECH",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-10",
+      "date_fin_YYYY-MM_ou_present": "2024-01",
+      "synthèse": "Affichage des données récupérées depuis le back end à l'aide du React.js ; Développement d’un système de suivi de données collectées de terrain liées aux industries en Java (Spring Boot) et les services webREST; Analyse et étude de besoin; Rédaction des documents de conception technique spécifications détaillées; Stack: HTML, CSS, JavaScript, React.js, Java, Spring Boot, Git.",
+      "citation_poste": "Stage en développement web"
+    },
+    {
+      "poste": "Chargé de clientèle",
+      "entreprise": "MAJOREL MOROCCO",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020-01",
+      "date_fin_YYYY-MM_ou_present": "2023-09",
+      "synthèse": "Accueillir les clients, leur présente les services de l'entreprise et propose des produits ; Travailler avec les services commercial et marketing ; Detecter les besoins des clients et de leur proposer les solutions adéquates ; Assurer le suivi des dossiers client.",
+      "citation_poste": "Chargé de clientèle"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Licence universitaire professionnelle de conception et de developpement d'applications",
+      "etablissement": "FST Settat",
+      "date_debut_YYYY-MM": "2022-09",
+      "date_fin_YYYY-MM_ou_present": "2023-07",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Diplôme Technicien Spécialisé en électromécanique des systèmes automatisés",
+      "etablissement": "ISTA-IE OFFPT",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2018-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat scientifique",
+      "etablissement": "lycée Ibnou Mandour",
+      "date_debut_YYYY-MM": "2014-09",
+      "date_fin_YYYY-MM_ou_present": "2015-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

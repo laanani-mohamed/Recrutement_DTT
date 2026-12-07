@@ -320,22 +320,23 @@ et une **preuve** (l'extrait du CV qui justifie le statut). Tout en local, sur C
 
 ### Modèle retenu après les tests
 
-**multilingual-e5-small, avec un découpage des CV en groupes de 2 phrases** (variante « B » : expériences coupées,
-compétences en une seule liste). Sur CPU, il coûte environ 1,6 s par CV (bge-m3 : 16 s ; gte-multilingual-base :
-37 s) pour une qualité équivalente tant que la décision est **relative** aux autres CV. Voir
+**Granite Embedding 311M multilingual R2** (`ibm-granite/granite-embedding-311m-multilingual-r2`), avec un
+découpage des CV en groupes de 2 phrases (variante « B » : expériences coupées, compétences en une seule liste).
+Sur 100 CV et 4 offres, il retrouve 86 % des bons profils dans les 15 premiers contre 55 % pour
+multilingual-e5-small (méthode du plan). Il est plus coûteux sur CPU. Voir
 [MATCHING.md §6](MATCHING.md#6-choix-du-modèle--ce-que-les-tests-ont-montré) pour les chiffres et les réserves.
 
 ### Ce qui est testé et ce qui ne l'est pas
 
-| Testé (notebooks `notebook/Matching_*.ipynb`) | Pas encore testé |
+| Testé (notebooks `notebook/Matching_*.ipynb` et `Benshmark/`) | Pas encore testé |
 |---|---|
-| Temps de chargement, temps par CV, RAM de trois modèles | Structuration des exigences d'une demande |
-| Classement de 5 CV (3 réels, 2 hors domaine) face à une offre réelle | Seuils de décision (calibration sur des CV annotés) |
-| Séparation CV data / hors domaine, précision par paires | Vérification par mots-clés intégrée au score |
-| | Évaluation par un recruteur sur de vrais CV annotés |
+| Temps de chargement, temps par CV, RAM de plusieurs modèles | Structuration des exigences d'une demande |
+| Classement de 100 CV face à 5 offres réelles | Seuils de décision figés et validés |
+| Statuts, fausses alertes, comparaison avec « un vecteur par CV » | Vérification par mots-clés intégrée au score |
+| | Évaluation par un recruteur, CV en image passés par NuExtract |
 
-Les statuts de référence du test ont été **annotés par l'assistant** et doivent être relus par un recruteur ;
-le test porte sur 5 CV et une offre, ses résultats **orientent** le choix sans le démontrer.
+Les statuts de référence du test ont été **annotés par l'assistant** et doivent être relus par un recruteur
+avant la mise en production.
 
 ## 11. Suite prévue
 
@@ -356,4 +357,5 @@ le test porte sur 5 CV et une offre, ses résultats **orientent** le choix sans 
 | 2026-12-02 | Identifiants séquentiels `C` + 11 chiffres ; rangement de `candidats/` et `quarantaine/` par date ; détection de doublons par hash retirée. |
 | 2026-12-03 | Partie 2 : `consume_demandes.py` (demandes de poste JSON → `Storage/job_desc/<id>.json`, mise à jour du statut par id, archive et quarantaine par date). `USE_GRAMMAR` passé à `True` (valeur de `config.py`). |
 | 2026-12-04 | Documentation des parties 1 et 2 (`extraction_cv.md`, `extraction_demande.md`) et déplacement du README dans `docs/`. |
+| 2026-12-07 | Benchmark à 100 CV et 5 offres : le matching utilisera Granite R2 311M à la place de multilingual-e5-small (verdict dans `MATCHING.md` §6). |
 | 2026-12-04 | Documentation de la partie 3 (matching) : conception, exemple pas à pas et résultats des tests (`docs/MATCHING.md`, §10). Aucun code de matching dans `APP_`. |

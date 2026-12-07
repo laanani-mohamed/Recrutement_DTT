@@ -1,0 +1,52 @@
+{
+  "nom_complet": "Sophie Moreau",
+  "email": "sophie.moreau@gmail.com",
+  "telephone": "+33 6 23 45 67 89",
+  "localisation": "31000 Toulouse",
+  "titre_poste": "Chargée de communication audiovisuelle",
+  "synthèse": null,
+  "competences": [
+    "Conception et mise en forme visuelle des supports multimédias",
+    "Techniques de communication digitale",
+    "Connaissances en promotion et en stratégies de branding",
+    "Animation des réseaux sociaux",
+    "Esprit d'équipe : expérience en travail en groupe de 30 personnes"
+  ],
+  "langues": [
+    {
+      "langue": "Anglais",
+      "niveau": "courant C1"
+    },
+    {
+      "langue": "Allemand",
+      "niveau": "intermédiaire B1"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage de communication",
+      "entreprise": "Réci Voyage, Toulouse",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-07",
+      "date_fin_YYYY-MM_ou_present": "2021-09",
+      "synthèse": "Assurer la promotion de l'entreprise sur les réseaux sociaux (Facebook, Instagram, LinkedIn) : 2 publications par jour sur chaque plateforme. Créer de divers supports numériques (graphiques, présentations, campagnes publicitaires, catalogues, et autres) avec InDesign et Canva. 100 supports créés au total. Analyser les résultats et impact des actions réalisées sur les réseaux sociaux et adapter le contenu en conséquence. Garantir la cohérence entre les messages diffusés et l'image de l'entreprise.",
+      "citation_poste": "Stage de communication"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "BTS design graphique option communication et médias numériques",
+      "etablissement": "Lycée Général et Technologiques des Arènes, Toulouse",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Baccalauréat STD2A (Sciences et Technologies du Design et des Arts Appliqués)",
+      "etablissement": "Lycée Jean Dupuy, Toulouse",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "status_realisation": "termine"
+    }
+  ]
+}

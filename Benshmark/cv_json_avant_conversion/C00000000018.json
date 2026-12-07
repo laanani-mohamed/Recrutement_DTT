@@ -1,0 +1,44 @@
+{
+    "nom_complet": "HAGUI MAHER",
+    "email": "haguiimahier@yahoo.fr",
+    "telephone": "+21650525309",
+    "localisation": "14 Rue de Medine 2062 cité ibn Khaldoun-TUNIS",
+    "titre_poste": "Ingénieur en Génie Civil",
+    "competences": [
+        "Pilotage du chantier",
+        "Gestion des moyens humains et financiers",
+        "Gestion des achats",
+        "Coordination entre les différents intervenants",
+        "Préparation des attachements"
+    ],
+    "langues": [],
+    "experience": [
+        {
+            "poste": "INGENIEUR",
+            "entreprise": "TRAVAUX POUR L'ENERGIE ET L'ENVIRONNEMENT et IMMOBILIERE ALSCE",
+            "debut": "2013-01",
+            "fin": null,
+            "description": "PILOTAGE ET SUIVI DES ETUDES ET DE REALISATION DES TRAVAUX DE CONSTRUCTION D'UN IMMEUBLE RESIDENTIEL R+3 AVEC SOUS-SOL A EL KRAM"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Diplôme National d’ingénieur en Génie Civil",
+            "etablissement": "Ecole Nationale d'Ingénieurs de Tunis (ENIT)",
+            "annee": "2011"
+        },
+        {
+            "diplome": "Génie Civil",
+            "etablissement": "Institut Supérieur des Études Technologiques de Radès",
+            "annee": "2005-2008"
+        },
+        {
+            "diplome": "Baccalauréat, section Mathématiques",
+            "etablissement": "Lycée El Manner Kasserine",
+            "annee": "2005"
+        }
+    ],
+    "certifications": [
+        "Permis de conduire: TypeB depuis 2010"
+    ]
+}

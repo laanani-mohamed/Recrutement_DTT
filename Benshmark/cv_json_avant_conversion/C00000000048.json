@@ -1,0 +1,55 @@
+{
+    "nom_complet": "OUSSAMA OUAZIZE",
+    "email": "oussamaouaziz123@gmail.com",
+    "telephone": "+212708050472",
+    "localisation": "Sidi Slimane, Morocco",
+    "titre_poste": "Software Developer",
+    "competences": [
+        "C/C++",
+        "HTML",
+        "CSS",
+        "TypeScript",
+        "JavaScript",
+        "SQL",
+        "PostgreSQL",
+        "Prisma",
+        "React JS",
+        "Nest JS",
+        "UI/UX",
+        "Pactum JS",
+        "Jest",
+        "docker",
+        "postman",
+        "Tailwind CSS",
+        "Agile Project Management ( JIRA - Scrum )",
+        "Version Control ( git )",
+        "Team collaboration",
+        "Problem Solving",
+        "Quick-Learning",
+        "Adaptation"
+    ],
+    "langues": [
+        {
+            "langue": "Arabic",
+            "niveau": null
+        },
+        {
+            "langue": "English",
+            "niveau": null
+        }
+    ],
+    "experience": [],
+    "formation": [
+        {
+            "diplome": "Software Engineering",
+            "etablissement": "1337 Coding School",
+            "annee": null
+        },
+        {
+            "diplome": "Computer Science",
+            "etablissement": "University of Ibn Tofail",
+            "annee": null
+        }
+    ],
+    "certifications": []
+}

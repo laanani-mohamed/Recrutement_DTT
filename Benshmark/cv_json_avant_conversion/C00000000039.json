@@ -1,0 +1,83 @@
+{
+    "nom_complet": "FARAH EL BIAD",
+    "email": "farahelbiad2@gmail.com",
+    "telephone": "0648792773",
+    "localisation": null,
+    "titre_poste": "ÉLÈVE INGÉNIEURE EN INFORMATIQUE (5eme année)",
+    "competences": [
+        "Java/JavaEE",
+        "JavaScript",
+        "SpringBoot",
+        "ReactJs",
+        "Git",
+        "MySQL",
+        "PostgreSQL",
+        "UML",
+        "MERISE",
+        "Travail en équipe",
+        "Flexibilité",
+        "Resolution de problèmes"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "maternelle"
+        },
+        {
+            "langue": "Français",
+            "niveau": "B2"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "B2"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage PFA",
+            "entreprise": "LA SOCIETE 1TRAV",
+            "debut": "mars 2023",
+            "fin": "may 2023",
+            "description": "Développement d'un chatbot WhatsApp pour la détection des maladies de plantes avec Django/React/Tailwind CSS"
+        },
+        {
+            "poste": "Stage d'observation",
+            "entreprise": "LA DGI",
+            "debut": "août 2021",
+            "fin": "août 2021",
+            "description": "Observation des systèmes informatiques et des technologies fiscales. Numérisation des dossiers fiscaux"
+        },
+        {
+            "poste": "Secrétaire général",
+            "entreprise": "APPSClub",
+            "debut": "2021",
+            "fin": "2022",
+            "description": "Préparation de rapports périodiques sur les activités, réalisations et défis du club. Participation active au processus de prise de décisions"
+        },
+        {
+            "poste": "Membre actif (bénévolat)",
+            "entreprise": "CLUB SOCIAL",
+            "debut": "2020",
+            "fin": "2021",
+            "description": "Connexion sociale. Service et impact"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Diplôme d'ingénieur en informatique",
+            "etablissement": "ENSA AGADIR",
+            "annee": "2019 -2024"
+        },
+        {
+            "diplome": "Première année de géologie appliquée",
+            "etablissement": "IMM",
+            "annee": "2018 -2019"
+        },
+        {
+            "diplome": "baccalauréat sciences physique",
+            "etablissement": "LYCEE ALMAGHREB ALARABI",
+            "annee": "2017 -2018"
+        }
+    ],
+    "certifications": []
+}

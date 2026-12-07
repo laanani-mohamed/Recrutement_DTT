@@ -1,0 +1,83 @@
+{
+  "nom_complet": "Anaïs Petit",
+  "email": "anais.petit@example.org",
+  "telephone": "06 39 98 48 37",
+  "localisation": "Bordeaux (33000)",
+  "titre_poste": "Collaboratrice comptable confirmée – stagiaire expert-comptable",
+  "synthèse": "Collaboratrice en cabinet d'expertise comptable depuis 6 ans, en cours de stage d'expertise comptable. Gestion autonome d'un portefeuille d'environ 80 dossiers, de la tenue à la présentation des comptes aux dirigeants.",
+  "competences": [
+    "Tenue et révision comptable",
+    "Établissement des bilans et liasses fiscales",
+    "Déclarations fiscales (TVA, IS, CVAE, CFE)",
+    "Paie simplifiée",
+    "Conseil aux dirigeants de TPE/PME",
+    "Création d'entreprise",
+    "ACD",
+    "Quadra",
+    "Ciel Compta",
+    "Excel",
+    "Management de collaborateurs juniors"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B2"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Collaboratrice comptable confirmée",
+      "entreprise": "Cabinet Lacoste & Associés",
+      "secteur_activite": "Expertise comptable",
+      "date_debut_YYYY-MM": "2020-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Responsable d'un portefeuille de 80 dossiers (BTP, restauration, professions libérales, holdings familiales). Révision, bilans, liasses, déclarations fiscales, entretiens de présentation des comptes et conseil. Encadrement de 2 stagiaires et d'1 assistante. Stage d'expertise comptable en cours (mémoire en préparation).",
+      "citation_poste": "Collaboratrice comptable confirmée"
+    },
+    {
+      "poste": "Collaboratrice comptable",
+      "entreprise": "Cabinet Lacoste & Associés",
+      "secteur_activite": "Expertise comptable",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "2020-08",
+      "synthèse": "Gestion de 45 dossiers TPE, saisie, révision et établissement des bilans simplifiés.",
+      "citation_poste": "Collaboratrice comptable"
+    },
+    {
+      "poste": "Alternante en cabinet d'expertise comptable",
+      "entreprise": "Cabinet Dufau Conseil",
+      "secteur_activite": "Expertise comptable",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2018-08",
+      "synthèse": "Alternance DCG puis DSCG : tenue comptable, TVA, rapprochements bancaires, établissement de situations intermédiaires.",
+      "citation_poste": "Alternante en cabinet d'expertise comptable"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Diplôme d'expertise comptable (DEC) – stage en cours",
+      "etablissement": "Ordre des experts-comptables Nouvelle-Aquitaine",
+      "date_debut_YYYY-MM": "2022-09",
+      "date_fin_YYYY-MM_ou_present": "2026-12",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "DSCG – Diplôme supérieur de comptabilité et de gestion",
+      "etablissement": "Lycée Gustave Eiffel, Bordeaux",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2018-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "DCG – Diplôme de comptabilité et de gestion",
+      "etablissement": "Lycée Gustave Eiffel, Bordeaux",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2016-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

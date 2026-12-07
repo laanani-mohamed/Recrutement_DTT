@@ -1,0 +1,85 @@
+{
+  "nom_complet": "Rebecca Lindqvist",
+  "email": "rebecca.lindqvist@example.net",
+  "telephone": "(503) 555-0144",
+  "localisation": "Portland, OR",
+  "titre_poste": "IT Consultant",
+  "synthèse": "Director of information technology with more than two decades of IT leadership in strategy, security, systems integration, network design and administration, and technical support. Independent IT consultant for mortgage, library and non-profit clients; holds a Master of Science in Computer Science and a Bachelor's in Information Technology with a cyber security concentration.",
+  "competences": [
+    "IT strategy and security",
+    "Network architecture and administration",
+    "Network security",
+    "Router and firewall configuration",
+    "Custom database design",
+    "Custom front-end systems design",
+    "C",
+    "C++",
+    "Visual Basic",
+    "Visual Studio",
+    "Perl",
+    "Python",
+    "PHP",
+    "HTML",
+    "JavaScript",
+    "CSS",
+    "Oracle E-Business Suite",
+    "Microsoft Dynamics GP",
+    "VMware ESXi",
+    "Hyper-V",
+    "Active Directory",
+    "Cisco UCS",
+    "Citrix",
+    "Office 365",
+    "Project management",
+    "Budgeting",
+    "Team leadership",
+    "Vendor management",
+    "Business development"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "IT Consultant",
+      "entreprise": null,
+      "secteur_activite": "IT consulting",
+      "date_debut_YYYY-MM": "2013-01",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Provides IT consulting and support to clients including a software company, a mortgage lender, a state library and a non-profit. Supported Office 365 migration planning, Cisco UCS reinstall and VoIP conversion, reviewed domain server installations, installed Citrix Provisioning Services, configured DNS appliances and Hyper-V image servers, maintained Active Directory and firewalls, and analyzed cloud services with recommendations for improvement.",
+      "citation_poste": "IT Consultant"
+    },
+    {
+      "poste": "Technical Director/Consultant",
+      "entreprise": null,
+      "secteur_activite": "IT consulting",
+      "date_debut_YYYY-MM": "2010-01",
+      "date_fin_YYYY-MM_ou_present": "2013-01",
+      "synthèse": "Technical and professional expert across teams and clients: VMware ESXi management, cloud service support, SAN, switch, router, firewall and VoIP support, Windows server installation and upgrades, PCI compliance configuration, Exchange upgrades, campus wireless design and server consolidation.",
+      "citation_poste": "Technical Director/Consultant"
+    },
+    {
+      "poste": "Director of Managed Services / IT Manager / Professional Services Engineer",
+      "entreprise": null,
+      "secteur_activite": "IT consulting",
+      "date_debut_YYYY-MM": "1993-01",
+      "date_fin_YYYY-MM_ou_present": "2010-01",
+      "synthèse": "Founded and grew an IT consultancy from a startup, running business development and back-office functions. Delivered IT consulting to associations, non-profits and SMEs; served as lead programmer and chief architect (MS-SQL, MySQL, PHP, C, VB scripts, PowerShell) supporting 300+ network nodes across 30 businesses. Built custom database and web front-end systems for membership, statistical analysis and business management.",
+      "citation_poste": "Director of Managed Services / IT Manager / Professional Services Engineer"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Science in Computer Science",
+      "etablissement": "Georgia Institute of Technology",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2016",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Science in Information Technology, concentration in Cyber Security Technology",
+      "etablissement": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    }
+  ]
+}

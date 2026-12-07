@@ -1,0 +1,74 @@
+{
+  "nom_complet": "WAIL BOUYMAJ",
+  "email": "wailbouymaj@gmail.com",
+  "telephone": "+212707141495",
+  "localisation": null,
+  "titre_poste": "SOFTWARE DEVELOPER",
+  "synthèse": null,
+  "competences": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next",
+    "React Native",
+    "Git",
+    "Axios",
+    "Node",
+    "JQuery",
+    "MySql",
+    "GraphQL",
+    "PostgreSQL",
+    "Mongo",
+    "Express",
+    "Docker",
+    "Frontend",
+    "Backend",
+    "Full-Stack"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": null
+    },
+    {
+      "langue": "French",
+      "niveau": null
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Full-Stack Developer",
+      "entreprise": "Gaming Area Kenitra",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-07",
+      "date_fin_YYYY-MM_ou_present": "2022-12",
+      "synthèse": "Implemented Next.js for server-side rendering and client-side routing, reducing page loading times by 30% for an enhanced user experience. Designed the application with a mobile-first approach using Tailwind CSS, achieving a visually consistent and responsive UI, resulting in a 25% increase in user engagement across different devices. Utilized Sanity's API to dynamically fetch and display content, ensuring real-time updates without manual intervention, leading to a 20% improvement in content freshness and relevance.",
+      "citation_poste": "Full-Stack Developer"
+    },
+    {
+      "poste": "WordPress developer",
+      "entreprise": "Techno Drive",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2019-02",
+      "date_fin_YYYY-MM_ou_present": "2020-03",
+      "synthèse": "Aligned website with brand using a responsive WordPress theme, customizing for a 20% boost in visual appeal. Efficiently transferred content to WordPress, resulting in a 15% speed increase and 25% lower bounce rates. Conducted focused training, reducing onboarding time by 30% and improving content creation efficiency by 25%.",
+      "citation_poste": "WordPress developer"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Web development AS",
+      "etablissement": "Pigier technical school",
+      "date_debut_YYYY-MM": "2015",
+      "date_fin_YYYY-MM_ou_present": "2017",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "The complete 2021 web development bootcamp",
+      "etablissement": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    }
+  ]
+}

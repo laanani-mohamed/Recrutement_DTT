@@ -160,7 +160,7 @@ L'expérience d'Atlas Data a 3 phrases : elle devient deux passages (2 phrases, 
 
 ### Étape 4 : calculer les vecteurs (une seule fois par CV)
 
-Avec multilingual-e5-small, chaque passage et chaque exigence devient une liste de **384 nombres**. Ce modèle demande un préfixe : `query: ` devant les exigences, `passage: ` devant les passages. Les vecteurs du CV sont sauvegardés (par exemple `C00000000012.npy`) : les demandes suivantes ne les recalculent pas.
+Avec le modèle retenu (Granite R2 311M multilingue, voir §6), chaque passage et chaque exigence devient une liste de **768 nombres**, sans préfixe. Les vecteurs du CV sont sauvegardés (par exemple `C00000000012.npy`) : les demandes suivantes ne les recalculent pas.
 
 ### Étape 5 : similarité entre chaque exigence et chaque passage
 
@@ -173,7 +173,7 @@ Avec multilingual-e5-small, chaque passage et chaque exigence devient une liste 
 | P5 compétence | 0,79 | 0,87 | 0,85 | 0,84 | 0,82 |
 | P6 formation | **0,89** | 0,80 | 0,79 | 0,78 | 0,78 |
 
-Les valeurs sont dans la plage étroite typique d'e5-small, où même un texte sans rapport obtient environ 0,78.
+Les valeurs de ce tableau sont illustratives. Elles reprennent la plage étroite d'e5-small (premier essai), où même un texte sans rapport obtient environ 0,78 ; Granite R2 donne des valeurs plus étalées.
 
 ### Étape 6 : meilleur passage « démontré » par exigence
 
@@ -260,10 +260,100 @@ Début de `C00000000012.json` :
 
 ## 6. Choix du modèle : ce que les tests ont montré
 
+### Verdict du 7 décembre 2026 : Granite Embedding 311M multilingual R2
+
+**Le modèle retenu est `ibm-granite/granite-embedding-311m-multilingual-r2`** (découpage B). Il remplace multilingual-e5-small. La décision porte **sur la qualité seulement** (les ressources n'entrent pas dans ce verdict) et suit une règle écrite avant de voir les résultats.
+
+**Le test.** 100 CV (50 CV réels, 30 CV fictifs en RH, comptabilité et finance, 20 CV tirés d'exemples publics), 5 offres réelles de Casablanca (RH, contrôle de gestion, comptabilité, développement full stack, data engineer), exécuté sur GPU avec `Benshmark/Matching_benchmark_100cv_GPU.ipynb`. Les moyennes portent sur 4 offres : l'offre data n'a qu'un seul CV pertinent. Un « bon profil » est un CV de verdict A (à retenir) ou B (à étudier) dans la référence, annotée par l'assistant et **non relue par un recruteur**.
+
+**En chiffres lisibles**
+
+| La question | e5-small | Granite R2 |
+|---|---|---|
+| Sur les 15 CV que le recruteur lit, part des bons profils retrouvés (méthode du plan) | 55 % | **86 %** |
+| Même question, avec la meilleure méthode de chaque modèle | 59 % | **92 %** |
+| Parmi les 13 meilleurs candidats (verdict A) des 4 offres, combien sont dans les 15 premiers (classement par z-scores) | 4 sur 13 | **13 sur 13** |
+| Un bon CV et un mauvais pris au hasard : le bon est classé devant dans… (méthode du plan) | 72 % des cas | **95 % des cas** |
+| Note de qualité de la présélection, 100 = présélection idéale (méthode du plan) | 62 | **91** |
+
+Exemples : en RH, Granite R2 place les deux meilleurs candidats aux rangs 1 et 2, e5-small met le second au rang 29 (hors des 15 CV lus) ; en contrôle de gestion, le meilleur profil est au rang 1 avec Granite R2 et au rang 25 avec e5-small.
+
+**Chiffres détaillés** (moyenne sur 4 offres ; nDCG@15 = qualité du top 15, 1 = idéal ; rappel@15 = part des bons profils dans le top 15)
+
+| Modèle | Façon de classer | nDCG@15 | Rappel@15 | Spearman |
+|---|---|---|---|---|
+| e5-small | cosinus bruts | 0,707 | 0,593 | 0,410 |
+| e5-small | z-scores continus | 0,416 | 0,292 | 0,216 |
+| e5-small | statuts (plan) | 0,618 | 0,545 | 0,302 |
+| e5-small | 1 vecteur par CV (moyenne des passages) | 0,753 | 0,576 | 0,455 |
+| Granite R2 | cosinus bruts | 0,904 | 0,879 | 0,733 |
+| Granite R2 | z-scores continus | 0,916 | 0,917 | 0,703 |
+| Granite R2 | statuts (plan) | 0,908 | 0,862 | 0,690 |
+| Granite R2 | 1 vecteur par CV (moyenne des passages) | 0,862 | 0,723 | 0,618 |
+
+| Par paire (CV, exigence) | e5-small | Granite R2 |
+|---|---|---|
+| AUC démonstration (satisfait contre le reste) | 0,670 | 0,869 |
+| Exactitude sur 3 statuts (référence « toujours absent » : 0,799) | 0,768 | 0,799 |
+| Fausses alertes (absent prédit présent) | 7,3 % | 5,8 % |
+| « Partiel » retrouvés | 18 % | 13 % |
+
+**Solidité.** Écart de nDCG@15 Granite R2 − e5-small, intervalle à 95 % par bootstrap sur les CV (2 000 tirages) : +0,500 [+0,376 ; +0,578] en z-scores, +0,197 [+0,099 ; +0,326] en cosinus bruts, +0,290 [+0,170 ; +0,383] en statuts. Exactitude sur 3 statuts : +0,031 (p corrigé = 0,0004).
+
+**Décisions de la règle**
+
+| Question | Résultat | Décision |
+|---|---|---|
+| Modèle | écart de +0,500 (seuil +0,03), borne basse +0,376, exactitude non dégradée | **Granite R2 remplace e5-small** |
+| Façon de classer (Granite R2) | z-scores continus − statuts = +0,008 [−0,029 ; +0,048] | **garder le score par statuts du plan** |
+| Découpage en passages | passages (z-scores) − 1 vecteur par CV = +0,054 [−0,016 ; +0,111] | gain de classement **non établi** ; découpage conservé, seul à donner un statut et une preuve par exigence |
+
+**Ce que ce verdict ne permet pas d'affirmer**
+
+- La référence n'est pas relue par un recruteur, et sa règle (« outil nommé dans une expérience = satisfait, seulement listé = partiel ») ressemble à une vérification par mots-clés. À valider avant la production : `Benshmark/annotation/a_relire_par_un_recruteur.json` (112 paires).
+- Seulement 4 offres exploitables ; les CV sont des JSON, donc ni l'OCR ni NuExtract ne sont mesurés.
+- **Les statuts par exigence sont indicatifs** : l'exactitude de Granite R2 égale celle de « toujours absent » et il retrouve peu de « partiel ». Toujours afficher la preuve à côté du statut ; ne pas présenter ce chiffre comme un gage de fiabilité.
+- Le développement full stack est le point le plus faible (rappel@15 de 0,67 ; un classement parfait par score plafonne à 0,75, car le verdict tient compte de l'expérience minimale).
+- Le score par statuts produit beaucoup d'ex æquo (environ 18 valeurs distinctes sur 100 CV) : un départage (par z-score, par exemple) reste à tester.
+
+**À prévoir pour l'implémentation** (hors verdict de qualité) : sur CPU, Granite R2 coûte environ 17 fois plus que e5-small (mesure précédente sur une machine à 2 cœurs : environ 4,7 h contre 17 min pour 1 000 CV, une seule fois par CV) ; licence annoncée Apache 2.0, **à vérifier** ; vecteurs de 768 nombres, sans préfixe.
+
+### Tests précédents (5 puis 20 CV), remplacés par le verdict ci-dessus
+
 Trois modèles ont été comparés, sur CPU, sur **5 CV** (3 réels, 2 fictifs hors domaine finance/RH) face à **une offre réelle** (Data Scientist / IA / ML, Capgemini, en anglais), avec deux découpages :
 
 - **A** : une expérience = un passage, compétences une par une ;
 - **B** : expériences coupées en groupes de 2 phrases, compétences en une seule liste.
+
+### Principe de la comparaison
+
+Les modèles (et les façons de combiner leurs résultats) sont comparés à une **réponse de référence** : pour chaque CV et chaque exigence, un statut attendu (*satisfait*, *partiel*, *absent*), annoté d'après le texte du CV. Le score attendu d'un CV s'en déduit avec la même formule de score que celle du traitement (§4). Cette référence est annotée par l'assistant et **n'est pas relue par un recruteur** (voir §7).
+
+Dans le benchmark à 20 CV, les CV sont répartis en trois groupes (à ne pas confondre avec les découpages A et B ci-dessus) : **A** (data / IA), **B** (informatique voisine) et **C** (hors domaine : RH, comptabilité, enseignement, vente, santé).
+
+**Trois mesures, trois questions**
+
+| Mesure | Question posée | Lecture |
+|---|---|---|
+| **Spearman** | La méthode range-t-elle les CV dans le même ordre que le score attendu ? | Compare les **rangs**, pas les valeurs. 1 = même ordre ; 0 = aucun lien ; −1 = ordre inversé. Mesure aussi l'ordre fin, flou dans la référence : un écart de 0,03 à 0,05 entre deux méthodes n'est pas significatif. |
+| **AUC domaine** | La méthode évite-t-elle les grosses erreurs (un CV hors domaine classé devant un CV data) ? | Sur toutes les paires « CV des groupes A+B contre CV du groupe C » (14 × 6 = 84 paires), part des paires où le premier a le meilleur score. 1 = toutes correctes ; 0,5 = hasard. |
+| **Valeurs distinctes** | La méthode départage-t-elle les CV ? | Nombre de scores différents parmi les 20 CV. Beaucoup d'ex æquo rendent arbitraire la coupure du top ~15. |
+
+**Trois façons de combiner les similarités d'un CV en un score** (poids 3 pour les exigences indispensables, 1 pour les souhaitables) :
+
+1. **Cosinus bruts** : moyenne pondérée des similarités telles quelles.
+2. **Z-scores** : chaque similarité est d'abord convertie en « écart par rapport aux autres CV pour cette exigence », puis moyenne pondérée.
+3. **Statuts** : conversion en *satisfait / partiel / absent* avec t1 et t2, puis points 1 / 0,5 / 0 (méthode décrite au §4). Elle **perd de l'information** : tout ce qui est sous le seuil vaut 0, qu'on en soit proche ou très loin.
+
+**Mesures sur les statuts.** Exactitude sur les 3 statuts, comparée à la référence sans modèle « toujours *absent* » ; part de fausses alertes (attendu *absent*, prédit présent) ; part de *partiel* retrouvés. Les seuils t1 et t2 sont choisis en **laissant un CV de côté** à chaque fois (grille de −1,5 à +1,5, pas de 0,25), pour ne jamais les juger sur le CV qui les a fixés.
+
+**Statistiques (20 CV).** Les modèles sont comparés **CV par CV** (différences appariées) : test de permutation par inversion de signes, correction de Holm pour les comparaisons multiples, intervalle de confiance par bootstrap sur les CV. La règle de décision est fixée avant de regarder les résultats (dernière cellule du notebook).
+
+**Points d'attention**
+
+- Comparer deux modèles avec **une seule** méthode de combinaison peut fausser le verdict : le verdict ci-dessus les compare avec trois méthodes. (Le test à 20 CV suggérait qu'e5-small avait besoin du z-score ; **ce n'est pas confirmé** sur 100 CV.)
+- Le z-score dépend du lot de CV (un CV seul n'a pas d'écart-type) : les statuts « relatifs » changent avec le lot, d'où la nécessité de statistiques de référence figées en production.
+- **Statut de ces mesures dans les notebooks** : `Benshmark/Matching_benchmark_100cv_GPU.ipynb` calcule les trois méthodes, le nombre de valeurs distinctes, nDCG@15 et rappel@15. (`Matching_benchmark_20cv_CPU.ipynb` ne calculait le classement que pour la méthode 1.)
 
 **Coût** (variante B, secondes par CV en moyenne ; machine et CV de l'essai) :
 
@@ -290,15 +380,15 @@ Trois modèles ont été comparés, sur CPU, sur **5 CV** (3 réels, 2 fictifs h
 - Aucun modèle ne sépare bien *satisfait* de *partiel* (61 à 71 %).
 - Le passage de type « profil » obtient parfois le meilleur score alors que c'est un résumé : il faut l'exclure des preuves.
 
-**Choix : multilingual-e5-small avec le découpage B**, parce que la qualité est équivalente en décision relative pour un coût 10 à 25 fois plus faible. Il est conditionné à : décisions relatives, statut par type de passage, profil exclu, mots-clés pour les outils nommés, filtres éliminatoires pour les cas où la marge d'e5-small est faible (la finance est à 0,015 du CV data le plus faible en variante B). **bge-m3** reste une réserve possible comme second étage sur les CV présélectionnés. **gte** (trop lent) et **CareerBERT** (classe un comptable en tête dans un test) sont écartés.
+**Choix initial, remplacé par le verdict ci-dessus : multilingual-e5-small avec le découpage B**, parce que la qualité est équivalente en décision relative pour un coût 10 à 25 fois plus faible. Il est conditionné à : décisions relatives, statut par type de passage, profil exclu, mots-clés pour les outils nommés, filtres éliminatoires pour les cas où la marge d'e5-small est faible (la finance est à 0,015 du CV data le plus faible en variante B). **bge-m3** reste une réserve possible comme second étage sur les CV présélectionnés. **gte** (trop lent) et **CareerBERT** (classe un comptable en tête dans un test) sont écartés.
 
 ## 7. Limites et suite
 
-- **5 CV, une seule offre, une exécution par modèle** : les écarts de 0,01 à 0,03 entre modèles ne sont pas significatifs.
-- **Statuts de référence annotés par l'assistant** d'après le texte des CV : à relire par un recruteur.
-- **CV extraits à la main** (pas par NuExtract) pour le test ; le schéma `APP_` n'a pas de champ « certifications ».
-- Les découpages A et B changent deux choses à la fois : on ne sait pas laquelle explique les écarts.
-- Les seuils t1 et t2, la vérification par mots-clés et la structuration des exigences (étape 1) ne sont **pas encore testés**.
+- **Référence annotée par l'assistant** : à relire par un recruteur avant la production.
+- **4 offres exploitables** : le verdict ne vaut pas pour d'autres métiers sans nouveau test.
+- **CV déjà au format JSON** : l'extraction par NuExtract et les CV en image ne sont pas mesurés ; le schéma `APP_` n'a pas de champ « certifications ».
+- Les seuils t1 et t2 sont choisis automatiquement dans le notebook (un CV de côté) mais **ni figés ni validés** pour la production.
+- La vérification par mots-clés et la structuration des exigences (étape 1) ne sont **pas encore testées**.
 
 Étapes prévues :
 
@@ -306,8 +396,31 @@ Trois modèles ont été comparés, sur CPU, sur **5 CV** (3 réels, 2 fictifs h
 |---|---|
 | 3.0 | Adapter assainissement, contrats et score aux champs du JSON de `APP_`. |
 | 3.1 | Structurer la description d'une demande en exigences (une fois par demande). |
-| 3.2 | Présélection par e5-small (découpage B), statuts, score, dossier `matching/`. |
+| 3.2 | Présélection par **Granite R2** (découpage B), statuts, score, dossier `matching/`. |
 | 3.3 | Évaluer sur des CV annotés par un recruteur ; calibrer t1 et t2 ; décider si un second étage (modèle plus fin ou LLM sur les cas douteux) est nécessaire. |
+
+### Le traitement de l'étape 3.2, en 10 étapes
+
+Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement), regroupée selon la fréquence de chaque étape.
+
+**Une fois par demande**
+
+1. **Exigences.** Structurer la description en exigences (indispensable / souhaitable), puis calculer le vecteur de chaque exigence (étape 3.1).
+
+**Une fois par CV** (le résultat est stocké et réutilisé pour toutes les demandes)
+
+2. **Assainir** le CV : retrait du nom, de l'email, du téléphone et du lieu.
+3. **Découper** en passages typés : profil, expérience, compétence, formation.
+4. **Calculer les vecteurs** de tous les passages, puis les stocker.
+
+**À chaque matching** (rapide, aucun modèle à recharger pour les CV déjà vectorisés)
+
+5. **Similarité.** Calculer le cosinus entre chaque exigence et chaque passage.
+6. **Meilleur passage.** Garder, par exigence, le meilleur passage « démontré » (expérience ou formation) et le meilleur passage « listé » (compétence). Le profil n'est jamais retenu comme preuve.
+7. **Situer le CV parmi les autres.** Z-score par exigence, sur l'ensemble des CV évalués.
+8. **Statut.** *Satisfait* si le signal démontré ≥ t1 ; *partiel* si le signal démontré ou listé ≥ t2 ; sinon *absent*. Si l'exigence nomme un outil (dbt, Airflow, Spark…), le mot doit apparaître dans le CV, sinon le statut passe à *absent*.
+9. **Score.** `100 × Σ(poids × statut) / Σ poids`, avec poids de catégorie 3 (indispensable) / 1 (souhaitable) et poids de statut 1 (satisfait) / 0,5 (partiel) / 0 (absent).
+10. **Classement et écriture.** Garder les ~15 meilleurs au-dessus d'un score minimum et écrire `Storage/matching/<id_demande>/` : copie du PDF, JSON enrichi (`matching.verdicts`) et `_resume.json` (modèle et version, seuils, CV déjà évalués pour ne traiter que les nouveaux au prochain passage).
 
 ## 8. Notebooks et données de test
 
@@ -315,4 +428,13 @@ Trois modèles ont été comparés, sur CPU, sur **5 CV** (3 réels, 2 fictifs h
 |---|---|
 | `Matching_embeddings_CPU.ipynb` | Premier banc d'essai : bge-m3, gte, CareerBERT, e5-small, mots-clés (BM25). Temps de chargement, temps par CV, RAM. |
 | `Matching_cas_reel_CPU.ipynb` | Cas réel : 3 CV réels + 2 CV fictifs, une offre réelle, variantes A et B, AUC, précision par statut (section « 6 bis »). |
+| `Matching_categorie2_CPU.ipynb` | Même banc d'essai sur des modèles plus récents (EmbeddingGemma, Qwen3-Embedding, Granite R2, harrier, KaLM, Nemotron). Garde-fous RAM/disque : les modèles trop lourds sont ignorés. Conclusion sur 5 CV : aucun ne bat e5-small de façon établie ; écarts dans le bruit. |
+| `Matching_benchmark_20cv_CPU.ipynb` | Benchmark sur **20 CV** (e5-small, Granite R2 311M, bge-m3, variante B) avec comparaison **appariée** (test de permutation, correction de Holm, bootstrap sur les CV) et règle de décision fixée à l'avance. |
 | `donnees_test_reel/` | Données du cas réel : CV (sans nom, email, téléphone), `demande.json`, `attendu.json`. **Ignoré par git** : CV de tiers. |
+| `donnees_test_20cv/` | 20 CV au format JSON du projet, tirés d'exemples de CV publics (jeu « Resume Dataset », CC0 déclarée par l'auteur du dépôt, source livecareer.com), `demande.json`, `attendu.json` (annoté par l'assistant, **à faire relire par un recruteur**), `sources.json`. Les `cv_*.json` sont **ignorés par git**. |
+
+| Élément (dans `Benshmark/`) | Rôle |
+|---|---|
+| `Matching_benchmark_100cv_GPU.ipynb` | Benchmark à **100 CV et 5 offres** sur GPU : verdict du §6. |
+| `cv_json/`, `demande_json/`, `annotation/` | 100 CV au gabarit `APP_`, 5 offres, référence annotée (voir `annotation/LISEZMOI.md`). |
+| `cv_pdf/`, `cv_json_avant_conversion/` | CV d'origine. **Données personnelles de tiers : ne pas versionner ni diffuser** (c'est aussi le cas des 50 premiers fichiers de `cv_json/`). |

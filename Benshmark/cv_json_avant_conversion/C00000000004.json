@@ -1,0 +1,83 @@
+{
+    "nom_complet": "RANIA HASNI",
+    "email": "raniahasni1996@gmail.com",
+    "telephone": "+216 52 124 835",
+    "localisation": "Cité Bhar Lazreg, La Marsa, Tunisie",
+    "titre_poste": "INGÉNIEUR EN HYDRAULIQUE ET AMÉNAGEMENT RURAL",
+    "competences": [
+        "Microsoft Office",
+        "Python",
+        "QGIS et ArcGis",
+        "EPANET",
+        "GeoStudio",
+        "Plaxis",
+        "Talem",
+        "Autocad"
+    ],
+    "langues": [
+        {
+            "langue": "Français",
+            "niveau": null
+        },
+        {
+            "langue": "Anglais",
+            "niveau": null
+        },
+        {
+            "langue": "Italien",
+            "niveau": null
+        },
+        {
+            "langue": "Arabe",
+            "niveau": null
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Ingénierie",
+            "entreprise": "bureau d'études MECATER",
+            "debut": "MARS 2021",
+            "fin": "JUIN 2021",
+            "description": "Stage de fin d'étude au sein du bureau d'études MECATER. Sujet: Analyse de comportement dynamique et statique de barrages Mguid-Sendouba et Damou-Sillana."
+        },
+        {
+            "poste": null,
+            "entreprise": "Institut National Agronomique de Tunisie (INAT)",
+            "debut": "JAN 2021",
+            "fin": "MAI 2021",
+            "description": "Projet collectif au sein de l'institut National Agronomique de Tunisie (INAT). Sujet: Valorisation des produits de l'Abeille."
+        },
+        {
+            "poste": "Stagiaire ingénieur au sein de la Société nationale d'exploitation et de distribution des eaux",
+            "entreprise": "Société nationale d'exploitation et de distribution des eaux Montfleury (SONEDE)",
+            "debut": "JUIN 2020",
+            "fin": "JUILLET 2020",
+            "description": "Sujet: Amélioration d'un réseau d'eaux potable de la ville 'Bir el Hafy' de Sidi Bouzid."
+        },
+        {
+            "poste": "Technicien agricole (Production animale et végétale)",
+            "entreprise": "Ferme TOBIAS",
+            "debut": "JUIN 2019",
+            "fin": "JUILLET 2019",
+            "description": "Stage ouvrier au sein de la Ferme TOBIAS"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Diplôme d'ingénieur spécialisé en Génie Rural, Eaux et Forêts - Option :Hydraulique et Aménagement Rural",
+            "etablissement": "Institut National Agronomique de Tunisie (INAT)",
+            "annee": "2018-2021"
+        },
+        {
+            "diplome": "Diplôme du cycle préparatoire en Biologie et Géologie",
+            "etablissement": "Institut Supérieur des Etudes préparatoires en Biologie et Géologie (ISEP BG) La Soukra",
+            "annee": "2015-2018"
+        },
+        {
+            "diplome": "Diplôme de baccalauréat en Sciences Expérimentales",
+            "etablissement": "Lycee secondaire Marsa Saada",
+            "annee": "2015"
+        }
+    ],
+    "certifications": []
+}

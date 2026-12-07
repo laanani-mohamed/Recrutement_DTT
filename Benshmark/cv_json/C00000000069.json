@@ -1,0 +1,71 @@
+{
+  "nom_complet": "Rachel Hughes",
+  "email": "rachel.hughes@example.com",
+  "telephone": "+44 7700 900553",
+  "localisation": "Manchester, UK",
+  "titre_poste": "Senior Accountant (ACCA)",
+  "synthèse": "ACCA-qualified senior accountant with 7 years of experience in practice and industry. Prepares monthly management accounts, leads the year-end close and supports external audit for a group of 6 entities.",
+  "competences": [
+    "Month-end and year-end close",
+    "Management accounts",
+    "IFRS and UK GAAP",
+    "Intercompany reconciliations",
+    "VAT returns",
+    "Audit support",
+    "Xero",
+    "Sage 200",
+    "Excel (advanced)",
+    "Process improvement"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Native"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Senior Accountant",
+      "entreprise": "Pennine Logistics Group",
+      "secteur_activite": "Logistics",
+      "date_debut_YYYY-MM": "2021-03",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Prepare monthly management accounts for 6 entities (turnover £48M), reconcile intercompany balances and lead the annual close. Reduced the close from 10 to 6 working days by standardising journals and automating accruals in Excel. Main contact for the external auditors.",
+      "citation_poste": "Senior Accountant"
+    },
+    {
+      "poste": "Audit Semi-Senior",
+      "entreprise": "Calloway & Hart LLP",
+      "secteur_activite": "Accountancy practice",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "2021-02",
+      "synthèse": "Planned and performed audits of owner-managed businesses, prepared statutory accounts and corporation tax computations, supervised two audit juniors.",
+      "citation_poste": "Audit Semi-Senior"
+    },
+    {
+      "poste": "Trainee Accountant",
+      "entreprise": "Calloway & Hart LLP",
+      "secteur_activite": "Accountancy practice",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2018-08",
+      "synthèse": "Day-release ACCA training combined with bookkeeping, VAT returns and payroll for small-business clients.",
+      "citation_poste": "Trainee Accountant"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "ACCA – Association of Chartered Certified Accountants (fully qualified)",
+      "etablissement": "ACCA",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2020-12",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "A Levels: Maths, Business Studies, Economics",
+      "etablissement": "Altrincham College",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2015-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

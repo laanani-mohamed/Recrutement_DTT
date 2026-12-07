@@ -1,0 +1,50 @@
+{
+  "id": "NEWREST-CONTROLEUR-GESTION-2026-11",
+  "poste": "Contrôleur de gestion",
+  "source": "Annonce Indeed, Newrest, Casablanca (publiée le 27 novembre 2026) : https://to.indeed.com/aazqtj9t2g8l",
+  "statut": "ouvert",
+  "langue": "français",
+  "description": "Rattaché(e) au Responsable Contrôle de Gestion, vous pilotez la performance financière et opérationnelle des établissements. Vous mettez en œuvre les outils et analyses nécessaires pour optimiser le suivi budgétaire et garantir la fiabilité des données de gestion.\nMissions principales : Garantie de la conformité : assurer la fiabilité des données de gestion et veiller au strict respect des procédures internes par les directeurs d'établissements. Optimisation de la rentabilité : analyser les écarts budgétaires, identifier les anomalies opérationnelles et proposer des plans d'actions correctifs ciblés. Amélioration de la productivité : participer à la modernisation des processus de gestion via l'automatisation des tâches et le déploiement d'outils informatiques performants. Élaboration budgétaire : définir les normes et standards budgétaires liés aux coûts d'exploitation, en étroite collaboration avec les chefs de secteur. Suivi de l'activité : anticiper et analyser les impacts des changements stratégiques (tarifs, coûts, ouvertures ou fermetures de sites). Reporting et pilotage : produire les reportings mensuels dans les délais impartis et rédiger les rapports d'activité trimestriels intégrant les projections de fin d'exercice. Audit interne : conduire des missions de contrôle ponctuelles et programmées directement sur les sites.\nFormation : Diplôme de niveau Bac+5 (Master, École de commerce) spécialisé en Contrôle de Gestion. Expérience : Première expérience réussie souhaitable dans les secteurs industriels ou facility management. Compétences : Maîtrise avancée des outils informatiques (Excel de niveau expert, ERP de gestion). Qualités : Rigueur, esprit d'analyse, autonomie et aisance relationnelle pour accompagner les équipes terrain.",
+  "exigences": [
+    {
+      "id": "E1",
+      "categorie": "must_have",
+      "texte": "Diplôme de niveau Bac+5 (Master, école de commerce) spécialisé en contrôle de gestion."
+    },
+    {
+      "id": "E2",
+      "categorie": "must_have",
+      "texte": "Analyse des écarts budgétaires, identification des anomalies opérationnelles et proposition de plans d'actions correctifs ciblés."
+    },
+    {
+      "id": "E3",
+      "categorie": "must_have",
+      "texte": "Élaboration budgétaire : définition des normes et standards budgétaires liés aux coûts d'exploitation avec les chefs de secteur."
+    },
+    {
+      "id": "E4",
+      "categorie": "must_have",
+      "texte": "Production des reportings mensuels dans les délais et rédaction des rapports d'activité trimestriels intégrant les projections de fin d'exercice."
+    },
+    {
+      "id": "E5",
+      "categorie": "must_have",
+      "texte": "Maîtrise avancée des outils informatiques : Excel de niveau expert et ERP de gestion."
+    },
+    {
+      "id": "E6",
+      "categorie": "must_have",
+      "texte": "Conduite de missions de contrôle (audit interne) ponctuelles et programmées directement sur les sites."
+    },
+    {
+      "id": "E7",
+      "categorie": "must_have",
+      "texte": "Rigueur, esprit d'analyse, autonomie et aisance relationnelle pour accompagner les équipes terrain."
+    },
+    {
+      "id": "E8",
+      "categorie": "nice_to_have",
+      "texte": "Première expérience réussie dans les secteurs industriels ou le facility management."
+    }
+  ]
+}

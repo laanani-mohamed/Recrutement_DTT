@@ -1,0 +1,94 @@
+{
+  "nom_complet": "Danielle Foster",
+  "email": "danielle.foster@example.com",
+  "telephone": "(612) 555-0109",
+  "localisation": "Minneapolis, MN",
+  "titre_poste": "Consultant",
+  "synthèse": "Healthcare analytics consultant with a Master of Health Administration and a Master of Science in Health Informatics and Bioinformatics. Analyzes financial, patient experience and quality data for hospitals, builds dashboards in Tableau and predictive models of member risk, and trains analysts in MySQL, Excel, Tableau and Weka.",
+  "competences": [
+    "Healthcare analytics",
+    "Physician engagement",
+    "Project management",
+    "Consulting",
+    "Sales",
+    "Marketing strategy",
+    "Tableau",
+    "Excel",
+    "Public speaking",
+    "Machine learning (2 years)",
+    "Financial analysis",
+    "Databases",
+    "SQL",
+    "MySQL",
+    "Teradata",
+    "Business development",
+    "Business intelligence",
+    "User experience design",
+    "Weka",
+    "ArcGIS",
+    "SharePoint",
+    "PowerPoint"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Consultant",
+      "entreprise": null,
+      "secteur_activite": "Healthcare consulting",
+      "date_debut_YYYY-MM": "2015-06",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Inception, design, sales and implementation of consulting services in over 15 hospitals across the US. Analyzes financial, patient experience, throughput and quality data to develop strategic action plans, and presents to physicians and executives to drive change. Trains new analysts and consultants in MySQL, Excel, Tableau and Weka. Helps develop and sell mobile applications for physician compliance and contracting, and authors white papers.",
+      "citation_poste": "Consultant"
+    },
+    {
+      "poste": "Health Plan Financial Analyst",
+      "entreprise": null,
+      "secteur_activite": "Health insurance",
+      "date_debut_YYYY-MM": "2014-05",
+      "date_fin_YYYY-MM_ou_present": "2015-05",
+      "synthèse": "Created automated pricing tools and developed predictive models that accurately assessed member risk of year-over-year per-member-per-month shift. Queried and built client reports with Teradata, Excel and PowerPoint, produced management dashboards with key performance indicators and analyzed prescription trend reports.",
+      "citation_poste": "Health Plan Financial Analyst"
+    },
+    {
+      "poste": "Business Analyst",
+      "entreprise": null,
+      "secteur_activite": "Healthcare",
+      "date_debut_YYYY-MM": "2013-08",
+      "date_fin_YYYY-MM_ou_present": "2014-05",
+      "synthèse": "Developed interactive business intelligence dashboards for clients to measure return on investment, created market impact maps in ArcGIS, led HIPAA audits and owned the Office 365 and SharePoint implementation project.",
+      "citation_poste": "Business Analyst"
+    },
+    {
+      "poste": "Marketing Manager",
+      "entreprise": null,
+      "secteur_activite": "Sales and marketing",
+      "date_debut_YYYY-MM": "2011-06",
+      "date_fin_YYYY-MM_ou_present": "2013-08",
+      "synthèse": "Created an online marketing strategy that increased new unit sales by 35%, used marketing analytics on the customer database to align promotions with demographics and seasonal demand, and managed the implementation of a customer reward system.",
+      "citation_poste": "Marketing Manager"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Health Administration",
+      "etablissement": "University of Missouri",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2015",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Master of Science in Health Informatics and Bioinformatics",
+      "etablissement": "University of Missouri",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2015",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Science in Business Administration - Marketing",
+      "etablissement": "University of Missouri",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2011",
+      "status_realisation": "termine"
+    }
+  ]
+}

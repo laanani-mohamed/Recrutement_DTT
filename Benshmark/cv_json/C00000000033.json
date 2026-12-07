@@ -1,0 +1,94 @@
+{
+  "nom_complet": "BARIGOU IMANE",
+  "email": "imane.barigou@ump.ac.ma",
+  "telephone": "+212762737110",
+  "localisation": "HAY BERAMDANE, 60000 Oujda",
+  "titre_poste": "ÉLÈVE INGÉNIEURE EN GÉNIE INFORMATIQUE",
+  "synthèse": null,
+  "competences": [
+    "Organisée, Sens de l’écoute et ponctuelle",
+    "Sens de travail en équipe",
+    "Capacité d’adaptation",
+    "Java",
+    "SQL/PLSQL",
+    "Spring Boot",
+    "Bootstrap",
+    "Angular",
+    "MySQL",
+    "Firebase",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Android Studio",
+    "XML",
+    "UML",
+    "Merise",
+    "Scrum",
+    "Trello",
+    "React",
+    "Créez une application Java avec Spring Boot.",
+    "Utilisez Spring Data pour interagir avec vos bases de données",
+    "Sécurisez votre application web avec Spring Security",
+    "Apprenez à programmer en Java.",
+    "Installez votre environnement de développement Java avec Eclipse.",
+    "Apprenez à utiliser la ligne de commande dans un terminal.",
+    "Débutez avec Angular."
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Bonne maîtrise"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Bon niveau"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage d’application",
+      "entreprise": "Opensnz Technology, Oujda",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "synthèse": "Application web de Merchandising pharmaceutique. Conception et développement pour un client réel. Optimiser la gestion des stocks, des commandes et des ventes pour les pharmacies, les drogueries et les laboratoires. Gestion globale de l'entreprise: ERP Dolibarr. Logique de l'application: Spring Boot, Docker, JWT. Interface utilisateur: Angular",
+      "citation_poste": "Stage d’application"
+    },
+    {
+      "poste": "Stage d’initiation",
+      "entreprise": "FCPO, Oujda",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2022-08",
+      "synthèse": "Application web. Afficher le nombre de clics et le positionnement d'une page web dans les résultats de recherche de Google (SERP) en entrant un mot-clé. Technologies utilisées: Python, HTML/CSS",
+      "citation_poste": "Stage d’initiation"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "3ème années du Cycle Ingénieur en Génie informatique",
+      "etablissement": "ÉCOLE NATIONALE DES SCIENCES APPLIQUÉES, OUJDA",
+      "date_debut_YYYY-MM": "2022-10",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Cycle préparatoire",
+      "etablissement": "ÉCOLE NATIONALE DES SCIENCES APPLIQUÉES, OUJDA",
+      "date_debut_YYYY-MM": "2019-09",
+      "date_fin_YYYY-MM_ou_present": "2021-10",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat Sciences mathématiques A -Français-",
+      "etablissement": "LYCÉE ALI BEN BERRI, TAZA",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "2019-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

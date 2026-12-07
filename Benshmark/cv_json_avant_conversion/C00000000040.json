@@ -1,0 +1,80 @@
+{
+    "nom_complet": "Mouad Elbachali",
+    "email": "elbachalimouad@gmail.com",
+    "telephone": "0650661302",
+    "localisation": null,
+    "titre_poste": "Software Engineer",
+    "competences": [
+        "Java",
+        "Python(NumPy, SciPy, Matplotlib, pandas)",
+        "Javascript",
+        "Django",
+        "SpringBoot",
+        "React.js",
+        "Git",
+        "Docker",
+        "Mongodb",
+        "Mysql",
+        "Restful APIs",
+        "Apache Airflow",
+        "Stremlit",
+        "Design pattern",
+        "POO",
+        "Méthode agile",
+        "Merise",
+        "UML",
+        "BPMN"
+    ],
+    "langues": [
+        {
+            "langue": "Français",
+            "niveau": "avancé"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "avancé"
+        },
+        {
+            "langue": "Arabe",
+            "niveau": "maternelle"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Ingénieur back-end & Data scientist",
+            "entreprise": "Intellcap",
+            "debut": "01/06 2023",
+            "fin": "01/09 2023",
+            "description": "Conception, mise en place d’une plateforme web de gestion de stages avec des techniques d’IA pour analyser et évaluer automatiquement les candidatures."
+        },
+        {
+            "poste": "Ingénieur full-stack",
+            "entreprise": "ITedge",
+            "debut": "01/06 2022",
+            "fin": "01/08 2022",
+            "description": "Conception, réalisation d’application de réservation hôtelière"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Ingénieur d’État en Génie Logiciel",
+            "etablissement": "École Nationale Supérieure d’Informatique et d’Analyse des Systèmes (ENSIAS)",
+            "annee": "2021 – 2024"
+        },
+        {
+            "diplome": "MPSI - MP",
+            "etablissement": "Classes Préparatoires aux Grandes Écoles",
+            "annee": "2019 – 2021"
+        },
+        {
+            "diplome": "Baccalauréat Sciences Mathématiques",
+            "etablissement": null,
+            "annee": "2018 - 2019"
+        }
+    ],
+    "certifications": [
+        "IBM : Certificat d’analyste en intelligence artificielle",
+        "IBM : Certificat en Big data",
+        "EF SET English Certificate"
+    ]
+}

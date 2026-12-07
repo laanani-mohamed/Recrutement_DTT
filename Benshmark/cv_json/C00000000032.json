@@ -1,0 +1,53 @@
+{
+  "nom_complet": "NAJI Ez zoubir",
+  "email": "najiezzoubir23@gmail.com",
+  "telephone": "+212637111952",
+  "localisation": "Rue chiadma El fath, Khouribga",
+  "titre_poste": "Élève ingénieur en Informatique et ingénierie des données",
+  "synthèse": null,
+  "competences": [
+    "Microsoft Office : Word, Excel, PowerPoint, Outlook",
+    "Outils de programmation : Python, Java, JEE, Java Swing, C, HTML/CSS, JavaScript, PHP, Laravel, MongoDB, Hadoop",
+    "outils de gestion de base de données (SGBD): MongoDB, Hadoop, SQL, PhpMyAdmin",
+    "Compétences en apprentissage automatique: utile pour prédire les tendances et améliorer les processus de l'entreprise",
+    "Excellentes compétences en communication et en résolution de problèmes"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": null
+    },
+    {
+      "langue": "française",
+      "niveau": null
+    },
+    {
+      "langue": "anglaise",
+      "niveau": null
+    }
+  ],
+  "experience": [],
+  "formation": [
+    {
+      "diplome": "Cycle ingénieur en informatique et ingénierie des données",
+      "etablissement": "École Nationale des Sciences Appliquées de Khouribga (ENSA)",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Années préparatoires intégrées",
+      "etablissement": "Ecole nationale des sciences appliquées, Khouribga",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat en sciences mathématiques",
+      "etablissement": "Lycée Mokhtar Soussi, Oued Zem",
+      "date_debut_YYYY-MM": "2017",
+      "date_fin_YYYY-MM_ou_present": "2018",
+      "status_realisation": "termine"
+    }
+  ]
+}

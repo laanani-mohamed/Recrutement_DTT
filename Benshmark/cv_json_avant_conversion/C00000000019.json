@@ -1,0 +1,67 @@
+{
+    "nom_complet": "PRÉNOM NOM",
+    "email": "info@cvexemple.com",
+    "telephone": null,
+    "localisation": null,
+    "titre_poste": "Titre du poste recherché",
+    "competences": [
+        "Ms office",
+        "Photoshop",
+        "Illustrator",
+        "Wordpress",
+        "Management",
+        "Leadership",
+        "Sérieuse",
+        "Créativité"
+    ],
+    "langues": [
+        {
+            "langue": "Anglais",
+            "niveau": null
+        },
+        {
+            "langue": "Espagnol",
+            "niveau": null
+        },
+        {
+            "langue": "Allemand",
+            "niveau": null
+        }
+    ],
+    "experience": [
+        {
+            "poste": "POSTE OCCUPÉ",
+            "entreprise": "NOM ENTREPRISE",
+            "debut": "Janvier 20xx",
+            "fin": "mars 20xx",
+            "description": "Décrivez ici les fonctions que vous avez occupé pour ce poste. Décrivez également vos missions et les résultats que vous avez obtenu."
+        },
+        {
+            "poste": "POSTE OCCUPÉ",
+            "entreprise": "NOM ENTREPRISE",
+            "debut": "Janvier 20xx",
+            "fin": "mars 20xx",
+            "description": "Décrivez ici les fonctions que vous avez occupé pour ce poste. Décrivez également vos missions et les résultats que vous avez obtenu."
+        },
+        {
+            "poste": "POSTE OCCUPÉ",
+            "entreprise": "NOM ENTREPRISE",
+            "debut": "Janvier 20xx",
+            "fin": "mars 20xx",
+            "description": "Décrivez ici les fonctions que vous avez occupé pour ce poste. Décrivez également vos missions et les résultats que vous avez obtenu."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "DIPLOME",
+            "etablissement": "NOM DE L'UNIVERSITÉ OU ÉCOLE",
+            "annee": "20xx – 20xx"
+        },
+        {
+            "diplome": "DIPLOME",
+            "etablissement": "NOM DE L'UNIVERSITÉ OU ÉCOLE",
+            "annee": "20xx – 20xx"
+        }
+    ],
+    "certifications": []
+}

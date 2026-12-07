@@ -1,0 +1,76 @@
+{
+  "nom_complet": "Nicolas Girard",
+  "email": "nicolas.girard@example.com",
+  "telephone": "+33 6 39 98 99 46",
+  "localisation": "Paris (75011)",
+  "titre_poste": "HR Business Partner – Tech",
+  "synthèse": "HRBP de scale-up SaaS (450 collaborateurs) accompagnant les équipes produit et ingénierie. 8 ans d'expérience en cabinet, startup puis scale-up, avec une expertise des cycles de performance, de la rémunération et de l'organisation.",
+  "competences": [
+    "HR Business Partner",
+    "Workday",
+    "Lattice",
+    "Cycles de performance et talent review",
+    "Politique de rémunération",
+    "Workforce planning",
+    "Organisation design",
+    "Coaching de managers",
+    "Marque employeur",
+    "Excel",
+    "Notions de SQL"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "C1 – usage quotidien"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "HR Business Partner",
+      "entreprise": "Orbis Software",
+      "secteur_activite": "Éditeur de logiciels SaaS",
+      "date_debut_YYYY-MM": "2021-06",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "HRBP de 160 personnes (produit, data, ingénierie) réparties en 3 pays. Pilotage des revues de talents et des campagnes de rémunération deux fois par an, préparation du plan de recrutement (+70 postes en 2024). Accompagnement de 35 managers, traitement de cas individuels complexes. Déploiement de Workday Performance.",
+      "citation_poste": "HR Business Partner"
+    },
+    {
+      "poste": "Responsable RH",
+      "entreprise": "Kelvio",
+      "secteur_activite": "Startup SaaS",
+      "date_debut_YYYY-MM": "2018-03",
+      "date_fin_YYYY-MM_ou_present": "2021-05",
+      "synthèse": "Premier recrutement RH, passage de 25 à 140 collaborateurs. Mise en place du processus de recrutement, du livret d'accueil, de la paie externalisée et de la première enquête d'engagement.",
+      "citation_poste": "Responsable RH"
+    },
+    {
+      "poste": "Consultant RH junior",
+      "entreprise": "Arcade Conseil",
+      "secteur_activite": "Conseil",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2018-02",
+      "synthèse": "Missions de conseil en organisation et en SIRH pour des clients grands comptes : cartographie de processus, rédaction de cahiers des charges, accompagnement du changement.",
+      "citation_poste": "Consultant RH junior"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master in Management – spécialisation Ressources Humaines",
+      "etablissement": "NEOMA Business School",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2016-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Classes préparatoires économiques et commerciales",
+      "etablissement": "Lycée Chaptal, Paris",
+      "date_debut_YYYY-MM": "2011-09",
+      "date_fin_YYYY-MM_ou_present": "2013-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

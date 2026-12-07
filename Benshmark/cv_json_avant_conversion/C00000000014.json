@@ -1,0 +1,80 @@
+{
+    "nom_complet": "HICHAM BOUHAMID",
+    "email": "hicham-bouhamid@outlook.com",
+    "telephone": "+212620955397",
+    "localisation": null,
+    "titre_poste": "Futur ingénieur en informatique et réseau",
+    "competences": [
+        "C",
+        "C++",
+        "C#",
+        "Django",
+        ".NET",
+        "JEE",
+        "React",
+        "JAVA",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "SQL",
+        "Flutter",
+        "React Native",
+        "Spring",
+        "Windows",
+        "Linux",
+        "Microsoft Office",
+        "SPSS",
+        "ORACLE (Administration, PL/SQL)",
+        "MySQL",
+        "SQL Server",
+        "FireBase",
+        "MongoDB"
+    ],
+    "langues": [
+        {
+            "langue": "Français",
+            "niveau": "Courant"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Courant"
+        },
+        {
+            "langue": "Arabe",
+            "niveau": "Langue Maternelle"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Développeur mobile - Stage",
+            "entreprise": "INNOV-DS, Fès",
+            "debut": "18/07/2023",
+            "fin": "18/09/2023",
+            "description": "Développement d'une application mobile d’un magasin de matériel informatique en utilisant React Native. Intégration du REST API pour permettre la communication entre l'application et le serveur."
+        },
+        {
+            "poste": "Développeur des tableaux de bords - Stage",
+            "entreprise": "INNOV-DS, Fès",
+            "debut": "01/08/2022",
+            "fin": "13/09/2022",
+            "description": "Traitement des données en utilisant la bibliothèque Pandas. Représentations graphiques des données en utilisant Dash Plotly pour une visualisation plus claire et informative."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Ingénieur d’état en informatique et réseau",
+            "etablissement": "Ecole Marocaine des Sciences de l’Ingénieur, Tanger",
+            "annee": "2019-à ce jour"
+        },
+        {
+            "diplome": "Baccalauréat Physique Chimie option français",
+            "etablissement": "Lycée Ibn Tahir, Errachidia",
+            "annee": "Juin 2019"
+        }
+    ],
+    "certifications": [
+        "Université du Michigan - Coursera 2023 - Python Functions, Files, and Dictionaries",
+        "Université du Michigan - Coursera 2023 - Interactivity with JavaScript",
+        "IBM - Coursera 2022 - Introduction to DevOps"
+    ]
+}

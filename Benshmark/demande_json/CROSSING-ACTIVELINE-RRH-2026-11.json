@@ -1,0 +1,55 @@
+{
+  "id": "CROSSING-ACTIVELINE-RRH-2026-11",
+  "poste": "Responsable Ressources Humaines (industrie textile)",
+  "source": "Annonce Indeed (relayée depuis Marocannonces), CROSSING / ACTIVE LINE, Casablanca (publiée le 23 novembre 2026) : https://to.indeed.com/aa8rxkk2wybg",
+  "statut": "ouvert",
+  "langue": "français",
+  "description": "Nous recrutons : Responsable Ressources Humaines (RRH) - Casablanca | Industrie textile & habillement.\nDans le cadre de son développement, notre groupe industriel recherche un(e) RRH pour piloter la gestion et le développement des ressources humaines.\nMissions : Déployer la stratégie RH : recrutement, intégration et marque employeur. Piloter la formation (OFPPT), la gestion des compétences et des carrières. Superviser la paie, l'administration du personnel et les déclarations sociales. Garantir la conformité à la législation sociale. Gérer les relations sociales et les procédures disciplinaires. Assurer le reporting RH et le suivi des audits sociaux.\nProfil recherché : Formation supérieure en RH ou équivalent. Minimum 10 ans d'expérience en RH, idéalement en milieu industriel. Expérience textile appréciée. Maîtrise du droit social, de la paie et du développement RH. Leadership, rigueur, autonomie et discrétion.\nDomaine : Ressources Humaines / Recrutement / Intérim. Fonction : RH/Personnel/Formation. Contrat : CDI. Niveau d'études : Bac plus 5. Ville : Casablanca.",
+  "exigences": [
+    {
+      "id": "E1",
+      "categorie": "must_have",
+      "texte": "Formation supérieure en ressources humaines ou équivalent (Bac+5)."
+    },
+    {
+      "id": "E2",
+      "categorie": "must_have",
+      "texte": "Minimum 10 ans d'expérience en RH, idéalement en milieu industriel."
+    },
+    {
+      "id": "E3",
+      "categorie": "must_have",
+      "texte": "Maîtrise du droit social et garantie de la conformité à la législation sociale."
+    },
+    {
+      "id": "E4",
+      "categorie": "must_have",
+      "texte": "Maîtrise de la paie, de l'administration du personnel et des déclarations sociales."
+    },
+    {
+      "id": "E5",
+      "categorie": "must_have",
+      "texte": "Maîtrise du développement RH : recrutement, intégration, marque employeur, formation (OFPPT), gestion des compétences et des carrières."
+    },
+    {
+      "id": "E6",
+      "categorie": "must_have",
+      "texte": "Gestion des relations sociales et des procédures disciplinaires."
+    },
+    {
+      "id": "E7",
+      "categorie": "must_have",
+      "texte": "Reporting RH et suivi des audits sociaux."
+    },
+    {
+      "id": "E8",
+      "categorie": "must_have",
+      "texte": "Leadership, rigueur, autonomie et discrétion."
+    },
+    {
+      "id": "E9",
+      "categorie": "nice_to_have",
+      "texte": "Expérience dans le secteur textile appréciée."
+    }
+  ]
+}

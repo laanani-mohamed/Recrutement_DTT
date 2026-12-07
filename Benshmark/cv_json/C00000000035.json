@@ -1,0 +1,96 @@
+{
+  "nom_complet": "BIRANI MEHDI",
+  "email": "mehdibirani4@gmail.com",
+  "telephone": "0700610509",
+  "localisation": null,
+  "titre_poste": "Ingénieur en informatique et Réseaux",
+  "synthèse": null,
+  "competences": [
+    "Java",
+    "Pyhton",
+    "C++",
+    "C",
+    "PHP",
+    "Javascript",
+    "Pig",
+    "C#",
+    "Django",
+    "Flask",
+    "Node js",
+    "React",
+    "JEE",
+    "SQL",
+    "MySQL",
+    "PL/SQL",
+    "UML",
+    "MCC",
+    "MCD",
+    "Unix/Linux",
+    "Power Bi",
+    "Hadoop",
+    "Talend",
+    "Android Studio",
+    "React Native",
+    "TensorFlow",
+    "Scikit-learn",
+    "Deeplearning4j",
+    "Apache OpenNLP",
+    "Stanford NLP",
+    "React Native (coursera)",
+    "Introduction to Big Data with Spark and Hadoop",
+    "Devops,Cloud,and Agile Foundations",
+    "Developing Back-end Apps with node.js and Express",
+    "Advanced React (coursera)",
+    "Python Functions,Files,and Dictionaries"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Intermédiaire"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage d'initiation",
+      "entreprise": "ONCF",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2022-08",
+      "synthèse": "Étude de mise en place d'une plateforme DEVOPS. Outils utilisés : Docker , github , jenkins , Java.",
+      "citation_poste": "Stage d'initiation"
+    },
+    {
+      "poste": "Stage d'application",
+      "entreprise": "CDG",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-09",
+      "synthèse": "Développement d'un tableau de bord pour le pilotage des investissement. Outils utilisés : Power bi , Excel , DAX",
+      "citation_poste": "Stage d'application"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Ingénieur en informatique et Réseaux",
+      "etablissement": null,
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat Option SVT",
+      "etablissement": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    }
+  ]
+}

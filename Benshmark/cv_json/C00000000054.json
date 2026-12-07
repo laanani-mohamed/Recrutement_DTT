@@ -1,0 +1,79 @@
+{
+  "nom_complet": "Philippe Lemaire",
+  "email": "philippe.lemaire@example.com",
+  "telephone": "06 39 98 78 07",
+  "localisation": "Paris (75008)",
+  "titre_poste": "Directeur des Ressources Humaines",
+  "synthèse": "DRH de groupe avec plus de 20 ans d'expérience en environnement multi-sites (2 500 salariés). Membre du comité de direction, en charge de la stratégie RH, des relations sociales et de la conduite du changement.",
+  "competences": [
+    "Stratégie RH",
+    "Relations sociales",
+    "PSE / RCC",
+    "Négociation avec les organisations syndicales",
+    "Conduite du changement",
+    "Politique de rémunération",
+    "Gestion des talents",
+    "Pilotage de la masse salariale",
+    "Droit du travail",
+    "Management d'équipe RH (18 personnes)"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Allemand",
+      "niveau": "Notions"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Directeur des Ressources Humaines",
+      "entreprise": "Groupe Valcourt Industries",
+      "secteur_activite": "Industrie",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Membre du comité de direction. Pilotage d'une masse salariale de 140 M€ et d'une équipe de 18 personnes. Conduite d'un plan de transformation (rupture conventionnelle collective de 120 postes) sans conflit social. Refonte de la politique de rémunération et déploiement d'un SIRH unique sur 9 sites.",
+      "citation_poste": "Directeur des Ressources Humaines"
+    },
+    {
+      "poste": "Directeur des relations sociales",
+      "entreprise": "Groupe Orlane Automobile",
+      "secteur_activite": "Automobile",
+      "date_debut_YYYY-MM": "2012-03",
+      "date_fin_YYYY-MM_ou_present": "2018-08",
+      "synthèse": "Négociation des accords de groupe avec 5 organisations syndicales, animation du CCE et du comité de groupe. Gestion de 14 contentieux prud'homaux avec les avocats du groupe.",
+      "citation_poste": "Directeur des relations sociales"
+    },
+    {
+      "poste": "Responsable RH de site",
+      "entreprise": "Orlane Automobile – site de Sochaux",
+      "secteur_activite": "Automobile",
+      "date_debut_YYYY-MM": "2005-09",
+      "date_fin_YYYY-MM_ou_present": "2012-02",
+      "synthèse": "Responsable RH de 900 salariés : recrutement, formation, paie, relations avec les IRP, plan de reclassement lors de la fermeture d'une ligne de production.",
+      "citation_poste": "Responsable RH de site"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "DESS Droit Social",
+      "etablissement": "Université Paris 1 Panthéon-Sorbonne",
+      "date_debut_YYYY-MM": "2003-09",
+      "date_fin_YYYY-MM_ou_present": "2004-12",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Maîtrise de Droit privé",
+      "etablissement": "Université Paris 2 Panthéon-Assas",
+      "date_debut_YYYY-MM": "2001-09",
+      "date_fin_YYYY-MM_ou_present": "2003-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

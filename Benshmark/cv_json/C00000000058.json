@@ -1,0 +1,68 @@
+{
+  "nom_complet": "Emily Carter",
+  "email": "emily.carter@example.org",
+  "telephone": "+44 7700 900146",
+  "localisation": "London, UK",
+  "titre_poste": "Talent Acquisition Partner",
+  "synthèse": "In-house recruiter with 8 years of experience across agency and fintech environments. Strong track record in engineering and product hiring, structured interviewing and building recruitment reporting.",
+  "competences": [
+    "Full-cycle recruitment",
+    "Engineering and product hiring",
+    "Greenhouse ATS",
+    "LinkedIn Recruiter",
+    "Stakeholder management",
+    "Offer negotiation",
+    "Diversity hiring",
+    "Recruitment analytics",
+    "Employer branding",
+    "Excel"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Native"
+    },
+    {
+      "langue": "French",
+      "niveau": "Intermediate (B1)"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Talent Acquisition Partner",
+      "entreprise": "Finlyte Payments",
+      "secteur_activite": "Fintech",
+      "date_debut_YYYY-MM": "2020-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Own the hiring of 45 engineers and product managers per year across London and Lisbon. Cut time-to-hire from 62 to 41 days by redesigning the interview loop and introducing structured scorecards. Run weekly pipeline reviews with 12 hiring managers and report on source effectiveness and offer acceptance (84 %).",
+      "citation_poste": "Talent Acquisition Partner"
+    },
+    {
+      "poste": "Senior Technology Recruiter",
+      "entreprise": "Brightpath Recruitment",
+      "secteur_activite": "Recruitment agency",
+      "date_debut_YYYY-MM": "2017-04",
+      "date_fin_YYYY-MM_ou_present": "2020-08",
+      "synthèse": "Placed 70+ software engineers and data scientists with scale-ups and banks. Managed a desk of 20 active clients and mentored two junior consultants. Top biller for 2019.",
+      "citation_poste": "Senior Technology Recruiter"
+    },
+    {
+      "poste": "Resourcer",
+      "entreprise": "Brightpath Recruitment",
+      "secteur_activite": "Recruitment agency",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2017-03",
+      "synthèse": "Sourced and screened candidates for technology roles, maintained the CRM and supported senior consultants on client calls.",
+      "citation_poste": "Resourcer"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "BA (Hons) Business Management",
+      "etablissement": "University of Leeds",
+      "date_debut_YYYY-MM": "2012-09",
+      "date_fin_YYYY-MM_ou_present": "2015-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

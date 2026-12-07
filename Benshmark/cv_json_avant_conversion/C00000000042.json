@@ -1,0 +1,98 @@
+{
+    "nom_complet": "Safae Bellouch",
+    "email": "bellouchsafae70@gmail.com",
+    "telephone": "+212770692424",
+    "localisation": "1273 LOT SIDI ABDELLAH OULFA SALE",
+    "titre_poste": "Future Ingénieure en Informatique",
+    "competences": [
+        "JAVA",
+        "C",
+        "C++",
+        "C#",
+        "PHP",
+        ".NET",
+        "Python",
+        "JavaScript",
+        "React",
+        "HTML",
+        "Spring",
+        "DJANGO",
+        "Azure DevOps",
+        "Git",
+        "Oracle",
+        "MySQL",
+        "SQL Server",
+        "Android",
+        "Flutter",
+        "Data Analytics",
+        "Power BI",
+        "Business Administration",
+        "MS Project",
+        "Esprit d’équipe",
+        "Gestion du temps",
+        "Adaptabilité",
+        "Modestie",
+        "Honnêteté"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "Maternelle"
+        },
+        {
+            "langue": "Français",
+            "niveau": "courant"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "courant"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage en développement informatique - Application web de gestion de pointage",
+            "entreprise": "SGPO Rabat",
+            "debut": "Juil. 2023",
+            "fin": "Sept. 2023",
+            "description": "Technologies utilisées : PHP MVC, JSON Web Token (JWT), Git, GitHub, SQL Server. Conception et développement d'un site web pour gestion de pointage. Déploiement de l'application sur les serveurs de l'entreprise. Plus des missions : Tâche du projet Fédération de Karaté - Gestion de l'archivage"
+        },
+        {
+            "poste": "Stage en développement informatique - Application web de gestion des stagiaires",
+            "entreprise": "Chambre des Représentants Rabat",
+            "debut": "Juil. 2022",
+            "fin": "Août 2022",
+            "description": "Technologies utilisées : Web Services, .NET Framework, C#. Conception d'une application web de gestion des stagiaires. Développement de l'application en utilisant .NET et SQL Server. Création d'API REST pour l'accès et la manipulation des données. Tests et débogage du code pour assurer les fonctionnalités"
+        },
+        {
+            "poste": "Stage en Réseau Informatique",
+            "entreprise": "Ministère de l'Éducation Nationale Rabat",
+            "debut": "Mai 2021",
+            "fin": "Juin 2021",
+            "description": "Installation et administration d'un poste de travail. Gestion de l'infrastructure réseau (Windows Server). Maintenance et installation du câblage du réseau"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Diplômes d'Ingénierie d'État en Informatique et Réseaux - Option MIAGE",
+            "etablissement": "École Marocaine des Sciences de l'Ingénieur (EMSI) Rabat",
+            "annee": "Depuis sept. 2021"
+        },
+        {
+            "diplome": "DTS en Réseaux Informatiques",
+            "etablissement": "ISTA NTIC Salé",
+            "annee": "Sept. 2019 - Juin 2021"
+        },
+        {
+            "diplome": "Obtention du Baccalauréat en Sciences de la Vie et de la Terre",
+            "etablissement": "Lycée Qualifiant Wallada Salé",
+            "annee": "2018 - 2019"
+        }
+    ],
+    "certifications": [
+        "Honoris, 2023 - Social Skills, Communication, Collaboration Entrepreneurial Skills, Entrepreneurship",
+        "META - Coursera, 2022 - Python Functions, Files, and Dictionaries",
+        "IBM - Coursera, 2023 - DevOps, Cloud, and Agile Foundations",
+        "META - Coursera, 2023 - React Native",
+        "Cisco, 2019-2021 - Certified Network Professional (CCNA)"
+    ]
+}

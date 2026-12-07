@@ -1,0 +1,79 @@
+{
+  "nom_complet": "Marie-Claire Dubois",
+  "email": "marie.claire.dubois@example.com",
+  "telephone": "06 39 98 20 85",
+  "localisation": "Strasbourg (67000)",
+  "titre_poste": "Responsable des relations sociales",
+  "synthèse": "Juriste en droit social devenue responsable des relations sociales. 13 ans d'expérience en cabinet d'avocats puis en groupe de distribution : contentieux, négociation collective et accompagnement des réorganisations.",
+  "competences": [
+    "Droit du travail",
+    "Contentieux prud'homal",
+    "Négociation collective",
+    "CSE / CSSCT",
+    "Accords d'entreprise",
+    "Licenciement économique et PSE",
+    "Convention collective du commerce de gros",
+    "Veille juridique",
+    "Rédaction d'actes",
+    "Anglais juridique"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Allemand",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B2"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Responsable des relations sociales",
+      "entreprise": "Groupe Rhénan de Distribution",
+      "secteur_activite": "Distribution",
+      "date_debut_YYYY-MM": "2016-01",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Interlocutrice des 8 CSE et des délégués syndicaux du groupe (3 200 salariés). Négociation de 11 accords (NAO, temps de travail, mobilité) et conduite de 3 projets de réorganisation avec consultation des instances. Pilotage du contentieux social avec les avocats : 40 dossiers par an, taux de condamnation divisé par deux en cinq ans.",
+      "citation_poste": "Responsable des relations sociales"
+    },
+    {
+      "poste": "Juriste en droit social",
+      "entreprise": "Cabinet Wolff & Associés",
+      "secteur_activite": "Cabinet d'avocats",
+      "date_debut_YYYY-MM": "2012-10",
+      "date_fin_YYYY-MM_ou_present": "2015-12",
+      "synthèse": "Conseil et contentieux pour des employeurs : rédaction de conclusions, audiences prud'homales, audits de conformité, sécurisation de ruptures conventionnelles et de licenciements.",
+      "citation_poste": "Juriste en droit social"
+    },
+    {
+      "poste": "Stagiaire juriste",
+      "entreprise": "Cabinet Wolff & Associés",
+      "secteur_activite": "Cabinet d'avocats",
+      "date_debut_YYYY-MM": "2012-01",
+      "date_fin_YYYY-MM_ou_present": "2012-06",
+      "synthèse": "Recherches juridiques et rédaction de consultations en droit du travail.",
+      "citation_poste": "Stagiaire juriste"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master 2 Droit social",
+      "etablissement": "Université de Strasbourg",
+      "date_debut_YYYY-MM": "2010-09",
+      "date_fin_YYYY-MM_ou_present": "2012-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence de Droit",
+      "etablissement": "Université de Strasbourg",
+      "date_debut_YYYY-MM": "2007-09",
+      "date_fin_YYYY-MM_ou_present": "2010-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

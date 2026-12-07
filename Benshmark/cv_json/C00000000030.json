@@ -1,0 +1,46 @@
+{
+  "nom_complet": "Sophie Bernard",
+  "email": "sophie.bernard@gmail.com",
+  "telephone": "+33652045416",
+  "localisation": "75000, Paris",
+  "titre_poste": "Assistante marketing",
+  "synthèse": null,
+  "competences": [
+    "Créativité",
+    "Travail d'équipe",
+    "Communication écrite et orale",
+    "Gestion de projet",
+    "Veille concurrentielle",
+    "Expertise en études de marché"
+  ],
+  "langues": [
+    {
+      "langue": "Anglais",
+      "niveau": "C1"
+    },
+    {
+      "langue": "Allemand",
+      "niveau": "B1 Intermédiaire"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Assistante marketing",
+      "entreprise": "Pivot",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2017-05",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Participation à l'élaboration de la stratégie marketing de l'entreprise, en coopération avec 10 membres de l'équipe marketing.\nCollecte minutieuse et synthèse des informations pour des rapports clairs et concis.\nCommunication personnalisée avec les clients dans le but de les fidéliser.\nParticipation à la préparation et à la rédaction des différents supports de communication de l'entreprise de manière à ce que ceux-ci fassent une impression durable sur le public cible, tant par leur contenu que par la sélection judicieuse des éléments graphiques, des mises en page, des matériaux et des formats.\nOrganisation des aspects logistiques de la présence de l'entreprise à des événements, choix du mode de présentation des produits et des visuels.",
+      "citation_poste": "Assistante marketing"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Licence Information et Communication",
+      "etablissement": "CELSA Sorbonne Université, Paris",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2018",
+      "status_realisation": "termine"
+    }
+  ]
+}

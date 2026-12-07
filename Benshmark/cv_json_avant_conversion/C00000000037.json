@@ -1,0 +1,97 @@
+{
+    "nom_complet": "HAMDACH Ismail",
+    "email": "hamdach.ensa@uhp.ac.ma",
+    "telephone": "+212689265170",
+    "localisation": "Casablanca, Maroc",
+    "titre_poste": "Ingénieur DevOps | Ingénieur Full Stack | Ingénieur Mobile",
+    "competences": [
+        "Communication",
+        "Adaptabilité",
+        "Esprit critique",
+        "Résolution de problèmes",
+        "Motivation personnelle",
+        "Agilité d'apprentissage",
+        "Gestion du temps",
+        "Ouverture d'esprit",
+        "Motivé",
+        "Proactif",
+        "Linux",
+        "GIT",
+        "GitHub",
+        "Docker",
+        "Jenkins",
+        "Kubernetes",
+        "Ansible",
+        "Python",
+        "Shell",
+        "AWS",
+        "React.js",
+        "Next.js",
+        "Tailwind CSS",
+        "Jest",
+        "Node.js",
+        "Express.js",
+        "React Native",
+        "JAVA Android",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "Firebase",
+        "MongoDB"
+    ],
+    "langues": [
+        {
+            "langue": "Français",
+            "niveau": "Courant"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Courant"
+        },
+        {
+            "langue": "Arabe",
+            "niveau": "Courant"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Full stack Ingénieur",
+            "entreprise": "Capgemini Engineering",
+            "debut": "07/2023",
+            "fin": "09/2023",
+            "description": "Conception et design de la plateforme Welcome-in pour simplifier l'intégration pour les nouveaux arrivants. Outils : Next.js, MySQL, Docker, Docker-compose, AWS EC2."
+        },
+        {
+            "poste": "MERN Stack Développeur",
+            "entreprise": "DevSoltech",
+            "debut": "07/2022",
+            "fin": "08/2022",
+            "description": "Conception et développement d'une application de la gestion des confirmations des commandes C.O.D. pour l'entreprise. Outils : React.js, Express.js, Node.js, MongoDB et PostmanAPI."
+        },
+        {
+            "poste": "Développeur Mobile",
+            "entreprise": "ESS Communication",
+            "debut": "05/2021",
+            "fin": "06/2021",
+            "description": "Conception et développement d'une application mobile du commerce électronique. Outils : React Native et Firebase."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Futur ingénieur en Génie Informatique",
+            "etablissement": "École Nationale Des Sciences Appliquées Berrechid",
+            "annee": "10/2021 - 2024"
+        },
+        {
+            "diplome": "DUT en Génie Informatique",
+            "etablissement": "École Supérieure De Technologie Essaouira",
+            "annee": "2019 - 2021"
+        },
+        {
+            "diplome": "Bac Sciences Physiques et Chimiques",
+            "etablissement": "Lycée Nawras Mogador",
+            "annee": "2016 - 2019"
+        }
+    ],
+    "certifications": []
+}

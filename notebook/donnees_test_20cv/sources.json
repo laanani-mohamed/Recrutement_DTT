@@ -1,0 +1,90 @@
+{
+  "_note": "CV dérivés d'exemples de CV (jeu public « Resume Dataset », Kaggle snehaanbhawal/resume-dataset, repris sur Hugging Face : opensporks/resumes, licence cc0-1.0 déclarée par l'auteur du dépôt ; textes issus d'exemples de CV de livecareer.com, récupérés par collecte automatique). Les JSON ont été écrits à la main par l'assistant à partir du texte (champs nom, email, téléphone, localisation, noms d'entreprise-modèle retirés). Ils ne sont pas versionnés (.gitignore). Pour régénérer : télécharger Resume/Resume.csv et chercher la colonne ID.",
+  "cv": {
+    "A1_ingenieur_petrole_ML": {
+      "id_jeu": 50328713,
+      "categorie_jeu": "ENGINEERING"
+    },
+    "A2_manager_electronique_grand_public": {
+      "id_jeu": 28505854,
+      "categorie_jeu": "ENGINEERING"
+    },
+    "A3_developpeur_projets_NLP_vision": {
+      "id_jeu": 62994611,
+      "categorie_jeu": "AGRICULTURE"
+    },
+    "A4_ingenieur_RD_ML_vision": {
+      "id_jeu": 22946204,
+      "categorie_jeu": "AUTOMOBILE"
+    },
+    "A5_data_analyst_stats": {
+      "id_jeu": 18448085,
+      "categorie_jeu": "AUTOMOBILE"
+    },
+    "A6_consultant_BI_projets_ML": {
+      "id_jeu": 21156767,
+      "categorie_jeu": "CONSULTANT"
+    },
+    "A7_consultant_sante_analytique": {
+      "id_jeu": 13586069,
+      "categorie_jeu": "CONSULTANT"
+    },
+    "A8_manager_IT_cloud_streaming": {
+      "id_jeu": 21297521,
+      "categorie_jeu": "BANKING"
+    },
+    "B1_technicien_support_IT": {
+      "id_jeu": 26480367,
+      "categorie_jeu": "INFORMATION-TECHNOLOGY"
+    },
+    "B2_stagiaire_cloud_reseau": {
+      "id_jeu": 20824105,
+      "categorie_jeu": "INFORMATION-TECHNOLOGY"
+    },
+    "B3_consultant_analytique_web_compta": {
+      "id_jeu": 95429627,
+      "categorie_jeu": "CONSULTANT"
+    },
+    "B4_consultant_infrastructure_IT": {
+      "id_jeu": 39441617,
+      "categorie_jeu": "CONSULTANT"
+    },
+    "B5_enseignant_informatique": {
+      "id_jeu": 12635195,
+      "categorie_jeu": "INFORMATION-TECHNOLOGY"
+    },
+    "B6_developpeur_drupal_web": {
+      "id_jeu": 20674668,
+      "categorie_jeu": "INFORMATION-TECHNOLOGY"
+    },
+    "C1_rh_relations_employes": {
+      "id_jeu": 11698189,
+      "categorie_jeu": "HR"
+    },
+    "C2_chef_cuisinier": {
+      "id_jeu": 21904897,
+      "categorie_jeu": "CHEF"
+    },
+    "C3_enseignante_petite_enfance": {
+      "id_jeu": 62184086,
+      "categorie_jeu": "TEACHER"
+    },
+    "C4_assistante_sante_hopital": {
+      "id_jeu": 41910253,
+      "categorie_jeu": "HEALTHCARE"
+    },
+    "C5_commerciale_immobilier_cosmetique": {
+      "id_jeu": 29184740,
+      "categorie_jeu": "SALES"
+    },
+    "C6_comptable_investissement": {
+      "id_jeu": 12202337,
+      "categorie_jeu": "ACCOUNTANT"
+    }
+  },
+  "groupes": {
+    "A": "profils data / ML / statistiques (niveaux variés, certains seulement adjacents)",
+    "B": "informatique voisine (support, réseau, web, conseil IT)",
+    "C": "hors domaine (RH, cuisine, enseignement, santé, vente, comptabilité)"
+  }
+}

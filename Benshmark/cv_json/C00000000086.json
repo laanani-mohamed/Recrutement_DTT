@@ -1,0 +1,91 @@
+{
+  "nom_complet": "Marcus Whitaker",
+  "email": "marcus.whitaker@example.net",
+  "telephone": "(312) 555-0102",
+  "localisation": "Chicago, IL",
+  "titre_poste": "Principal Consultant",
+  "synthèse": "Principal consultant with more than 6 years in the software industry, expert in SQL, data visualization and scripting. Designs business intelligence reports and dashboards, builds SSIS data pipelines and .NET applications. Academic machine learning projects include a random forest tumor classifier (96% accuracy) and an image classification study.",
+  "competences": [
+    "SQL Server",
+    "MySQL",
+    "Data analysis and visualization",
+    "C#",
+    ".NET framework",
+    "Python",
+    "JavaScript",
+    "Azure DevOps",
+    "Business intelligence",
+    "QlikView",
+    "SSIS",
+    "Stored procedures",
+    "Data warehouse",
+    "Data modeling",
+    "Web APIs",
+    "Java",
+    "Agile"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Principal Consultant",
+      "entreprise": null,
+      "secteur_activite": "Software",
+      "date_debut_YYYY-MM": "2018-06",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Designs, develops, tests and documents business intelligence reports: gathers business needs, builds interactive dashboards from data warehouse sources, writes SQL queries and stored procedures, and gives insights to management for data-driven decisions. Embeds BI reports into customer applications with .NET and JavaScript through Web APIs. Maintains a student information system, follows Agile with Azure DevOps and coaches a junior developer.",
+      "citation_poste": "Principal Consultant"
+    },
+    {
+      "poste": "Business Intelligence Developer",
+      "entreprise": null,
+      "secteur_activite": "Software",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2018-05",
+      "synthèse": "Designed, developed, validated and documented SQL queries, reports, dashboards and data warehouse applications. Created dashboards with QlikView and maintained SSIS packages that extract files received through SFTP and load them into the data warehouse. Optimized data gathering, analysis and visualization processes and managed 2 junior developers.",
+      "citation_poste": "Business Intelligence Developer"
+    },
+    {
+      "poste": "College project: predicting breast cancer",
+      "entreprise": null,
+      "secteur_activite": "Academic",
+      "date_debut_YYYY-MM": "2015-01",
+      "date_fin_YYYY-MM_ou_present": "2016-05",
+      "synthèse": "Created a machine learning model with Python Random Forest Classifier to predict malignant tumors; tested against a test data set, it correctly predicted whether the tumor is malignant or benign 96% of the time.",
+      "citation_poste": "Predicting Breast Cancer"
+    },
+    {
+      "poste": "College project: data mining, image classification",
+      "entreprise": null,
+      "secteur_activite": "Academic",
+      "date_debut_YYYY-MM": "2015-01",
+      "date_fin_YYYY-MM_ou_present": "2016-05",
+      "synthèse": "Built training and test data for image data in Java, constructed five different classifier models and compared their prediction accuracies, achieving 95% accuracy.",
+      "citation_poste": "Data Mining- Image Classification"
+    },
+    {
+      "poste": "Software Engineer",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2013-10",
+      "date_fin_YYYY-MM_ou_present": "2014-01",
+      "synthèse": "Developed Java code and documented artifacts including unit test plans; applied procedural and object-oriented techniques and best practices for secure web applications and database access.",
+      "citation_poste": "Software Engineer"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Science in Computer Science (coursework in Data Science, C# programming and .NET, and Data Mining)",
+      "etablissement": "University of Illinois at Springfield",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2016-05",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Engineering in Information Science",
+      "etablissement": "P.A College of Engineering (VTU)",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2013-05",
+      "status_realisation": "termine"
+    }
+  ]
+}

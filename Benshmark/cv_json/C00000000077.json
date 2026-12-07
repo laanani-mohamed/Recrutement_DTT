@@ -1,0 +1,72 @@
+{
+  "nom_complet": "Lucas Bernard",
+  "email": "lucas.bernard@example.net",
+  "telephone": "+33 6 39 98 39 06",
+  "localisation": "Paris (75017)",
+  "titre_poste": "Auditeur financier junior",
+  "synthèse": "Auditeur junior avec 18 mois d'expérience en cabinet d'audit. Missions d'audit légal de PME et de filiales de groupes cotés.",
+  "competences": [
+    "Audit légal",
+    "Tests de procédures",
+    "Tests de substance",
+    "Circularisations",
+    "Contrôle interne",
+    "Normes d'exercice professionnel (NEP)",
+    "Excel",
+    "CaseWare IDEA",
+    "Rédaction de feuilles de travail"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B2 – TOEIC 870"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Auditeur junior",
+      "entreprise": "Auriel & Partners",
+      "secteur_activite": "Audit et conseil",
+      "date_debut_YYYY-MM": "2025-06",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Participation à 9 missions d'audit légal (distribution, services, immobilier) : revue des cycles achats, ventes et trésorerie, circularisations clients et fournisseurs, contrôle des immobilisations, revue analytique. Rédaction des feuilles de travail et des points ouverts, présence chez le client 3 jours par semaine.",
+      "citation_poste": "Auditeur junior"
+    },
+    {
+      "poste": "Stagiaire audit financier",
+      "entreprise": "Auriel & Partners",
+      "secteur_activite": "Audit et conseil",
+      "date_debut_YYYY-MM": "2024-09",
+      "date_fin_YYYY-MM_ou_present": "2025-02",
+      "synthèse": "Participation à la mission d'audit intérimaire de 4 clients : tests de procédures, rapprochements, préparation des dossiers.",
+      "citation_poste": "Stagiaire audit financier"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master Comptabilité – Contrôle – Audit (CCA)",
+      "etablissement": "Université Paris-Dauphine – PSL",
+      "date_debut_YYYY-MM": "2023-09",
+      "date_fin_YYYY-MM_ou_present": "2025-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "DSCG – Diplôme supérieur de comptabilité et de gestion (UE 1 à 5 validées)",
+      "etablissement": "Lycée Albert de Mun, Paris",
+      "date_debut_YYYY-MM": "2023-09",
+      "date_fin_YYYY-MM_ou_present": "2026-06",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "DCG – Diplôme de comptabilité et de gestion",
+      "etablissement": "Lycée Albert de Mun, Paris",
+      "date_debut_YYYY-MM": "2020-09",
+      "date_fin_YYYY-MM_ou_present": "2023-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

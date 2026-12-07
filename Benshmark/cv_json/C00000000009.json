@@ -1,0 +1,105 @@
+{
+  "nom_complet": "MRIDI HOUSSAM",
+  "email": "mrdhoussam9@gmail.com",
+  "telephone": "+212620835143",
+  "localisation": "Ismail Akbar IMMD 9 , Kenitra",
+  "titre_poste": "SOFTWARE ENGINEER",
+  "synthèse": null,
+  "competences": [
+    "C",
+    "C++",
+    "Python",
+    "Java",
+    "Php",
+    "HTML",
+    "CSS",
+    "Javascript",
+    "Django",
+    "Spring Boot",
+    "Laravel",
+    "ASP.NET",
+    "Bootstrap",
+    "Flutter",
+    "React",
+    "Angular",
+    "MySQL",
+    "PL-SQL",
+    "T-SQL",
+    "SQL Server",
+    "Oracle",
+    "Git",
+    "Jenkins",
+    "Docker",
+    "Azure",
+    "Jira",
+    "Kubernetes",
+    "Hadoop",
+    "Pig",
+    "Hive",
+    "HBase",
+    "Cloudera",
+    "Linux",
+    "React | Meta - Coursera (2023)",
+    "Spring | LearnQuest -Coursera (2023)",
+    "Introduction to Agile Development and Scrum | IBM- Coursera (2023)",
+    "Django | university of michigan - Coursera (2022)",
+    "Introduction to Git and GitHub | Google - Coursera (2022)"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage en développement web",
+      "entreprise": "M4 TECHNOLOGIES MAROC",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-06",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "synthèse": "Conception et Réalisation d'une application web de gestion de flotte automobile, qui permet aux clients d'effectuer des réservations et les payer à distance sans pouvoir se rendre directement à l'agence de location. Outils utilisés : Spring Boot, Mysql,Thymeleaf, Bootstrap et Scrum",
+      "citation_poste": "Stage en développement web"
+    },
+    {
+      "poste": "Stage en développement web",
+      "entreprise": "FIFTY NINE MAROC",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2022-08",
+      "synthèse": "Conception et Réalisation d'une application web pour stocker et suivre les niveaux de produits, les commandes et les ventes. Organisez et mémorisez les données sans avoir parcouru les archives et informé en cas de rupture de stock, également pour aider les utilisateurs qui demandent constamment des produits. Outils utilisés : Django, SQLite, Html, CSS ,JS , Bootstrap et Git",
+      "citation_poste": "Stage en développement web"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "ingénieur d'état en génie informatique option MIAGE",
+      "etablissement": "Ecole Marocaine des Sciences de l'Ingénieur",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Classe préparatoire aux grandes écoles option MPSI",
+      "etablissement": "CPGE Mohammed VI , Kenitra",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat en Sciences Maths B , option Français | Mention : Bien",
+      "etablissement": "Lycée Abdulrahman Ennacer",
+      "date_debut_YYYY-MM": "2017",
+      "date_fin_YYYY-MM_ou_present": "2018",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "nom_complet": "James Whitfield",
+  "email": "james.whitfield@example.org",
+  "telephone": "+44 7700 900923",
+  "localisation": "London, UK",
+  "titre_poste": "FP&A Manager",
+  "synthèse": "Finance business partner with 10 years in FP&A for SaaS and e-commerce companies. Leads budgeting, forecasting and board reporting for a €120M ARR business.",
+  "competences": [
+    "FP&A",
+    "Budgeting and rolling forecasts",
+    "SaaS metrics (ARR, NRR, CAC payback)",
+    "Board reporting",
+    "Financial modelling",
+    "Variance analysis",
+    "Anaplan",
+    "Planful",
+    "SQL",
+    "Looker",
+    "Excel"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Native"
+    },
+    {
+      "langue": "Spanish",
+      "niveau": "Conversational"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "FP&A Manager",
+      "entreprise": "Cloudvane Software",
+      "secteur_activite": "SaaS",
+      "date_debut_YYYY-MM": "2021-08",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Own the annual budget and monthly reforecast for a €120M ARR business across 4 product lines. Manage 2 analysts. Built the ARR bridge and cohort model used in board packs and in the 2023 growth-equity round. Implemented Anaplan, shortening the planning cycle from 8 to 5 weeks.",
+      "citation_poste": "FP&A Manager"
+    },
+    {
+      "poste": "Senior Financial Analyst",
+      "entreprise": "Hartley Retail Group",
+      "secteur_activite": "E-commerce",
+      "date_debut_YYYY-MM": "2018-02",
+      "date_fin_YYYY-MM_ou_present": "2021-07",
+      "synthèse": "Business partnered with the commercial and supply chain directors, delivered weekly trading flash, gross margin analysis by category and 3-year business plan.",
+      "citation_poste": "Senior Financial Analyst"
+    },
+    {
+      "poste": "Financial Analyst",
+      "entreprise": "Hartley Retail Group",
+      "secteur_activite": "E-commerce",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2018-01",
+      "synthèse": "Monthly management reporting, budget loading and cost-centre variance analysis.",
+      "citation_poste": "Financial Analyst"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "ACA – Institute of Chartered Accountants in England and Wales",
+      "etablissement": "ICAEW",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2016-08",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "BSc Economics",
+      "etablissement": "University of Bristol",
+      "date_debut_YYYY-MM": "2010-09",
+      "date_fin_YYYY-MM_ou_present": "2013-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "nom_complet": "WALID AHDOUF",
+  "email": "ahdoufwalid@gmail.com",
+  "telephone": "+212606695961",
+  "localisation": "Casablanca, Morocco",
+  "titre_poste": "Software Engineering Student (Looking for PFE Internship)",
+  "synthèse": null,
+  "competences": [
+    "C",
+    "C++",
+    "Java",
+    "Python",
+    "Javascript",
+    "Typescript",
+    "PHP",
+    "MySQL",
+    "Oracle PL/SQL",
+    "Firebase",
+    "Postgresql",
+    "Postgis",
+    "Redis",
+    "Neo4j",
+    "MongoDB",
+    "Spring Boot",
+    "JavaFX",
+    "JEE",
+    "Next.JS",
+    "React.js",
+    "Node.js",
+    "Angular",
+    "Flutter",
+    "Android",
+    "Bash",
+    "Docker",
+    "Git",
+    "Github actions",
+    "kafka",
+    "LaTeX",
+    "Building Scalable Java Microservices with Spring Boot and Spring Cloud (09/2022)",
+    "Open-Tech for Africa (INJAZ AL-Maghrib and IBM) (04/2021)",
+    "Working in a Digital World: Professional Skills"
+  ],
+  "langues": [
+    {
+      "langue": "Arabic",
+      "niveau": "Native Language"
+    },
+    {
+      "langue": "French",
+      "niveau": "Professional Working Proficiency"
+    },
+    {
+      "langue": "English",
+      "niveau": "Professional Working Proficiency"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "End of Year Internship (PFA)",
+      "entreprise": "Nevada IT Solutions",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-04",
+      "date_fin_YYYY-MM_ou_present": "2023-07",
+      "synthèse": "Revamped Cartography Solution (Cartonova.xyz). Full-rewrite with Next.js 13 and Express.js. Enhanced UX using Tailwind CSS, integrated new map providers. Upgraded Android app to support Android 34.",
+      "citation_poste": "End of Year Internship (PFA)"
+    },
+    {
+      "poste": "Full-Stack Developer",
+      "entreprise": "Fiverr.com",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020-01",
+      "date_fin_YYYY-MM_ou_present": "2023-03",
+      "synthèse": "Providing full-stack development and bug fixes services. Collaborated with clients to optimize and troubleshoot web solutions, meeting their specific requirements.",
+      "citation_poste": "Full-Stack Developer"
+    },
+    {
+      "poste": "End of Study Internship",
+      "entreprise": "Storactive Infogerance",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-06",
+      "date_fin_YYYY-MM_ou_present": "2021-07",
+      "synthèse": "Developed Intern Management System (Spring Boot). Created a Spring Boot web application for intern management and implemented task assignments for interns.",
+      "citation_poste": "End of Study Internship"
+    },
+    {
+      "poste": "End of Study Internship",
+      "entreprise": "Atner Energy",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-05",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Conducted ERP Migration: Sage 100C to Dolibarr. Compared and configured Dolibarr ERP, executed data migration using Node.js scripts. Simulated real-use cases for comprehensive testing.",
+      "citation_poste": "End of Study Internship"
+    },
+    {
+      "poste": "End of Study Internship",
+      "entreprise": "Higher School of Technology - Meknes",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020-06",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Developed Android App for Nursery Management. Created an Android app for nursery management with invoice generation and features for plant statistics.",
+      "citation_poste": "End of Study Internship"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Engineering Degree, Software Engineering and Informatics Systems Integration",
+      "etablissement": "Faculty of Science and Technology - Mohammedia",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Professional Bachelor (LP), Development of Information and Communication Systems",
+      "etablissement": "Higher School of Technology - Meknes",
+      "date_debut_YYYY-MM": "2020",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "DUT, Software Engineering",
+      "etablissement": "Higher School of Technology - Meknes",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "status_realisation": "termine"
+    }
+  ]
+}

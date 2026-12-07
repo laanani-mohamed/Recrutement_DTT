@@ -1,0 +1,75 @@
+{
+  "nom_complet": "Élodie Vasseur",
+  "email": "elodie.vasseur@example.com",
+  "telephone": "06 39 98 62 63",
+  "localisation": "Lyon (69006)",
+  "titre_poste": "Responsable consolidation et normes IFRS",
+  "synthèse": "Ancienne auditrice devenue responsable de la consolidation d'un groupe de santé (14 filiales). Expertise des normes IFRS, des opérations de périmètre et de la production du reporting réglementaire.",
+  "competences": [
+    "Consolidation statutaire",
+    "Normes IFRS (IFRS 15, 16, 9)",
+    "Opérations de périmètre",
+    "Élimination des opérations intragroupe",
+    "Tests de dépréciation",
+    "Reporting réglementaire",
+    "Cegid Consolidation",
+    "SAP BPC",
+    "Excel avancé",
+    "Audit externe"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Responsable consolidation et normes",
+      "entreprise": "Groupe Hexalis Santé",
+      "secteur_activite": "Santé / Cliniques",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Production des comptes consolidés semestriels et annuels (14 filiales, CA 640 M€). Coordination des filiales, analyse des écarts, traitement d'IFRS 16 et des regroupements d'entreprises, rédaction des annexes. Interlocutrice des commissaires aux comptes ; mise en place d'un outil de consolidation en 2021.",
+      "citation_poste": "Responsable consolidation et normes"
+    },
+    {
+      "poste": "Auditrice senior",
+      "entreprise": "Mérian & Partners",
+      "secteur_activite": "Audit et conseil",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2018-08",
+      "synthèse": "Audit légal de groupes cotés et non cotés (industrie, distribution). Encadrement de 2 à 4 juniors par mission, revue des dossiers de travail, rédaction des synthèses pour les comités d'audit.",
+      "citation_poste": "Auditrice senior"
+    },
+    {
+      "poste": "Auditrice junior",
+      "entreprise": "Mérian & Partners",
+      "secteur_activite": "Audit et conseil",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2015-08",
+      "synthèse": "Tests de procédures, circularisations, contrôle des stocks et des immobilisations sur 12 missions d'audit légal.",
+      "citation_poste": "Auditrice junior"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "DSCG – Diplôme supérieur de comptabilité et de gestion",
+      "etablissement": "Lycée La Martinière Duchère, Lyon",
+      "date_debut_YYYY-MM": "2011-09",
+      "date_fin_YYYY-MM_ou_present": "2013-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Master Comptabilité – Contrôle – Audit",
+      "etablissement": "IAE Lyon",
+      "date_debut_YYYY-MM": "2009-09",
+      "date_fin_YYYY-MM_ou_present": "2011-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "nom_complet": "Mouad Elbachali",
+  "email": "elbachalimouad@gmail.com",
+  "telephone": "0650661302",
+  "localisation": null,
+  "titre_poste": "Software Engineer",
+  "synthèse": null,
+  "competences": [
+    "Java",
+    "Python(NumPy, SciPy, Matplotlib, pandas)",
+    "Javascript",
+    "Django",
+    "SpringBoot",
+    "React.js",
+    "Git",
+    "Docker",
+    "Mongodb",
+    "Mysql",
+    "Restful APIs",
+    "Apache Airflow",
+    "Stremlit",
+    "Design pattern",
+    "POO",
+    "Méthode agile",
+    "Merise",
+    "UML",
+    "BPMN",
+    "IBM : Certificat d’analyste en intelligence artificielle",
+    "IBM : Certificat en Big data",
+    "EF SET English Certificate"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "avancé"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "avancé"
+    },
+    {
+      "langue": "Arabe",
+      "niveau": "maternelle"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Ingénieur back-end & Data scientist",
+      "entreprise": "Intellcap",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023",
+      "date_fin_YYYY-MM_ou_present": "2023",
+      "synthèse": "Conception, mise en place d’une plateforme web de gestion de stages avec des techniques d’IA pour analyser et évaluer automatiquement les candidatures.",
+      "citation_poste": "Ingénieur back-end & Data scientist"
+    },
+    {
+      "poste": "Ingénieur full-stack",
+      "entreprise": "ITedge",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022",
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "synthèse": "Conception, réalisation d’application de réservation hôtelière",
+      "citation_poste": "Ingénieur full-stack"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Ingénieur d’État en Génie Logiciel",
+      "etablissement": "École Nationale Supérieure d’Informatique et d’Analyse des Systèmes (ENSIAS)",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "MPSI - MP",
+      "etablissement": "Classes Préparatoires aux Grandes Écoles",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat Sciences Mathématiques",
+      "etablissement": null,
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    }
+  ]
+}

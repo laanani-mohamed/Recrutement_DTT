@@ -1,0 +1,72 @@
+{
+    "nom_complet": "Aron Smith",
+    "email": "info@buzzcv.com",
+    "telephone": "+337624123456",
+    "localisation": "89 E 42nd St, New York 10017",
+    "titre_poste": "Head of marketing",
+    "competences": [
+        "Marketing",
+        "Communication",
+        "Project management",
+        "Leadership"
+    ],
+    "langues": [
+        {
+            "langue": "English",
+            "niveau": "Native"
+        },
+        {
+            "langue": "Spanish",
+            "niveau": "Fluent"
+        },
+        {
+            "langue": "French",
+            "niveau": "Basic skills"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Head of marketing",
+            "entreprise": "Online marketing Company",
+            "debut": "2015",
+            "fin": "Present",
+            "description": "Responsibilities include building the marketing organisation and managing the brand image and marketing for seven countries. Additional duties: negotiation and procurement of radio advertising, project management of the new front-end platform, cost analysis."
+        },
+        {
+            "poste": "Country manager",
+            "entreprise": "Webstation",
+            "debut": "2013",
+            "fin": "2015",
+            "description": "Tasked with the reorganisation and restructuring of the head office; this included increasing productivity, budgeting, contract negotiation as well as staff management and recruitment."
+        },
+        {
+            "poste": "Marketing manager",
+            "entreprise": "The standard",
+            "debut": "2011",
+            "fin": "2013",
+            "description": "Marketing manager for the UK markets. Major projects included drafting of the marketing plan, which was heavily focused on ROI, as well as strategising to achieve expansion on a limited budget."
+        },
+        {
+            "poste": "Operating Officer",
+            "entreprise": "Springfly",
+            "debut": "2009",
+            "fin": "2011",
+            "description": "Responsibilities included customer service, cash management, and development of the UK market, as well as trial-and-error marketing, investor relationship management, and customer service."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Master in business",
+            "etablissement": "University of excellence",
+            "annee": "2002 - 2008"
+        },
+        {
+            "diplome": null,
+            "etablissement": "Mount Saint Vincent University",
+            "annee": "2008 - 2009"
+        }
+    ],
+    "certifications": [
+        "Google AdWords certification"
+    ]
+}

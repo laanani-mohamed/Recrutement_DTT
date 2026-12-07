@@ -1,0 +1,60 @@
+{
+  "nom_complet": "Cheryl Bennett",
+  "email": "cheryl.bennett@example.com",
+  "telephone": "(770) 555-0193",
+  "localisation": "Marietta, GA",
+  "titre_poste": "Sales",
+  "synthèse": "Sales and marketing professional with over 15 years in the real estate industry and in luxury cosmetics retail, with award-winning sales volume, client relationship management and event promotion. Previously volunteer fire chief.",
+  "competences": [
+    "Sales",
+    "Problem solving",
+    "Team building",
+    "Record keeping",
+    "Social media",
+    "Client relationship management",
+    "Event planning and promotion",
+    "Coaching",
+    "Marketing strategy",
+    "Real estate sales",
+    "Relocation assistance"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Sales",
+      "entreprise": null,
+      "secteur_activite": "Luxury cosmetics retail",
+      "date_debut_YYYY-MM": "2007-01",
+      "date_fin_YYYY-MM_ou_present": "2015-08",
+      "synthèse": "Developed clientele and a marketing strategy to increase productivity and volume, maintained a client log of over 500 contacts through email, text and voice, hosted a social media page for clients and created and advertised special events and promotions for a cosmetics product line. Received a client service award.",
+      "citation_poste": "Sales"
+    },
+    {
+      "poste": "Real Estate Sales",
+      "entreprise": null,
+      "secteur_activite": "Real estate",
+      "date_debut_YYYY-MM": "1997-01",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Top sales producer in the office for many years on homes priced between $150,000 and $950,000, with ten consecutive years of over one million per year in sales. Specialized in single-family homes and condominiums and in relocation assistance for transferred employees.",
+      "citation_poste": "Real Estate Sales"
+    },
+    {
+      "poste": "Chief/Volunteer",
+      "entreprise": null,
+      "secteur_activite": "Public safety",
+      "date_debut_YYYY-MM": "1990-01",
+      "date_fin_YYYY-MM_ou_present": "1992-01",
+      "synthèse": "Managed and trained a volunteer force of 30 firefighters, maintained two fire stations and obtained funding for training and equipment from the city council.",
+      "citation_poste": "Chief/Volunteer"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Bachelor of Arts in Anthropology",
+      "etablissement": "Georgia State University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    }
+  ]
+}

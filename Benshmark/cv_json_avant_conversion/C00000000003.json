@@ -1,0 +1,109 @@
+{
+    "nom_complet": "Mohamed LAANANI",
+    "email": "laanani.med13@gmail.com",
+    "telephone": "+212 634186244",
+    "localisation": "Casablanca, Maroc",
+    "titre_poste": "Data Scientist",
+    "competences": [
+        "Python",
+        "R",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Scikit-learn",
+        "TensorFlow",
+        "NLP",
+        "PyTorch",
+        "Computer Vision",
+        "Time Series Forecasting",
+        "Power BI",
+        "Tableau",
+        "Grafana",
+        "Seaborn",
+        "Matplotlib",
+        "Plotly",
+        "Flask",
+        "FastAPI",
+        "Streamlit",
+        "Apache NiFi",
+        "Kafka",
+        "Docker"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "Native"
+        },
+        {
+            "langue": "Français",
+            "niveau": "Fluent"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Fluent"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Data Scientist",
+            "entreprise": "DATEAM",
+            "debut": "05/2026",
+            "fin": "aujourd'hui",
+            "description": "Plateforme de recrutement IA end-to-end (matching CV, entretiens live, vérification faciale temps réel) avec proctoring anti-triche comportemental, réduisant le time-to-hire de 60 % et garantissant l'authenticité des candidats via authentication biométrique."
+        },
+        {
+            "poste": "Stagiaire – Data Scientist – Assurance & Actuarial",
+            "entreprise": "La Marocaine Vie Assurance",
+            "debut": "06/2025",
+            "fin": "11/2025",
+            "description": "Automatisé l'extraction et l'analyse de données actuarielles complexes pour l'analyse métier. Développé des tableaux de bord interactifs sur Power BI pour le suivi des KPI d'assurance, améliorant la visibilité sur la performance."
+        },
+        {
+            "poste": "Stagiaire – AI Engineer",
+            "entreprise": "DATALINK",
+            "debut": "02/2025",
+            "fin": "06/2025",
+            "description": "Projet 1 – Pipeline OCR End-to-End (Assurance): Déployé un pipeline OCR end-to-end, améliorant la fiabilité et la qualité des données extraites de documents d'assurance. Projet 2 – Système d'IA Médicale Multimodale: Mise en prod un système d'IA médicale multimodale hybride : chatbot NLP pour réponses en langage naturel aux requêtes médicales, couplé à un algorithme de Deep Learning pour la détection automatisée du cancer sur des mammographies."
+        },
+        {
+            "poste": "Stagiaire -Data Scientist",
+            "entreprise": "La Marocaine Vie Assurance",
+            "debut": "07/2024",
+            "fin": "09/2024",
+            "description": "Développé un modèle de détection de fraude par Machine Learning, contribuant à la réduction des risques financiers. Conçu un dashboard interactif pour le monitoring et l'aide à l'investigation métier, facilitant la prise de décision."
+        },
+        {
+            "poste": "Stagiaire – Data Analyst",
+            "entreprise": "DATEAM",
+            "debut": "03/2023",
+            "fin": "07/2023",
+            "description": "Conçu et déployé une solution BI intégrée à SOPRA HR ACCESS pour le pilotage des KPIs RH, améliorant la visibilité et l'analyse des tendances. Créé des tableaux de bord interactifs avec Tableau, facilitant la prise de décision stratégique."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Master en Science des données et Intelligence Artificielle",
+            "etablissement": "Université Mundiapolis",
+            "annee": "09/2023 – 08/2025"
+        },
+        {
+            "diplome": "Licence professionnelle en modélisation statistique et informatique",
+            "etablissement": "Faculté des sciences Ain-Chock",
+            "annee": "09/2021 – 07/2023"
+        },
+        {
+            "diplome": "Baccalauréat option française en physique",
+            "etablissement": "L'Ambassadeur",
+            "annee": "09/2018 – 07/2019"
+        }
+    ],
+    "certifications": [
+        "1st Prize – HPC Hackathon, UM6P",
+        "1st Prize – KROMEX 7.0, ENSA Khouribga",
+        "Google Advanced Data Analytics",
+        "IBM AI Developer & Engineering",
+        "Tableau Business Intelligence Analyst",
+        "3rd Prize – NXP CUP"
+    ]
+}

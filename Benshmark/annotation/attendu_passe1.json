@@ -1,0 +1,7214 @@
+{
+ "_note": "PASSE 1 (première impression d'un recruteur simulé par l'assistant). Voir attendu_final.json pour le résultat après critique.",
+ "_date": "2026-12-07",
+ "CROSSING-ACTIVELINE-RRH-2026-11": {
+  "C00000000001": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000002": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000003": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000004": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000005": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000006": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000007": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000008": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000009": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000010": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000011": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000012": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000013": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000014": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000015": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000016": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000017": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000018": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000019": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000020": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000021": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000022": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 6.0
+  },
+  "C00000000023": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000024": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000025": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000026": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000027": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 18.0
+  },
+  "C00000000028": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000029": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000030": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000031": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000032": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000033": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000034": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000035": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000036": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000037": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000038": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000039": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000040": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000041": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000042": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000043": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 12.0
+  },
+  "C00000000044": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000045": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000046": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000047": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000048": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000049": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000050": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000051": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "satisfait",
+    "E9": "partiel"
+   },
+   "score": 92.0
+  },
+  "C00000000052": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "satisfait",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 42.0
+  },
+  "C00000000053": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "partiel"
+   },
+   "score": 56.0
+  },
+  "C00000000054": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "partiel",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "satisfait",
+    "E9": "partiel"
+   },
+   "score": 86.0
+  },
+  "C00000000055": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "satisfait",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 36.0
+  },
+  "C00000000056": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 18.0
+  },
+  "C00000000057": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "satisfait",
+    "E9": "absent"
+   },
+   "score": 72.0
+  },
+  "C00000000058": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "satisfait",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 36.0
+  },
+  "C00000000059": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "satisfait",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 42.0
+  },
+  "C00000000060": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 60.0
+  },
+  "C00000000061": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000062": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000063": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000064": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000065": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000066": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000067": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000068": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000069": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000070": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000071": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000072": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000073": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000074": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000075": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000076": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000077": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000078": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000079": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000080": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000081": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000082": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000083": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000084": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000085": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000086": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000087": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000088": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000089": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000090": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000091": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000092": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000093": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000094": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000095": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 54.0
+  },
+  "C00000000096": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000097": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000098": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000099": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000100": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  }
+ },
+ "NEWREST-CONTROLEUR-GESTION-2026-11": {
+  "C00000000001": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000002": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000003": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000004": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000005": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000006": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000007": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000008": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000009": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000010": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000011": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000012": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000013": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000014": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000015": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000016": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000017": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000018": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000019": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000020": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000021": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000022": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000023": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000024": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000025": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000026": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 27.3
+  },
+  "C00000000027": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 13.6
+  },
+  "C00000000028": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000029": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000030": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000031": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000032": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000033": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000034": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000035": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000036": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000037": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000038": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000039": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000040": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000041": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000042": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000043": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000044": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000045": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000046": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000047": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000048": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000049": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000050": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000051": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000052": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000053": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000054": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000055": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000056": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000057": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000058": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000059": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000060": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000061": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "satisfait"
+   },
+   "score": 31.8
+  },
+  "C00000000062": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 20.5
+  },
+  "C00000000063": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "partiel"
+   },
+   "score": 63.6
+  },
+  "C00000000064": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 27.3
+  },
+  "C00000000065": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "satisfait"
+   },
+   "score": 31.8
+  },
+  "C00000000066": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "absent"
+   },
+   "score": 68.2
+  },
+  "C00000000067": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "satisfait"
+   },
+   "score": 25.0
+  },
+  "C00000000068": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 27.3
+  },
+  "C00000000069": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "absent",
+    "E7": "satisfait",
+    "E8": "partiel"
+   },
+   "score": 56.8
+  },
+  "C00000000070": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "satisfait"
+   },
+   "score": 31.8
+  },
+  "C00000000071": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "satisfait"
+   },
+   "score": 93.2
+  },
+  "C00000000072": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 20.5
+  },
+  "C00000000073": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "satisfait"
+   },
+   "score": 86.4
+  },
+  "C00000000074": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 27.3
+  },
+  "C00000000075": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 20.5
+  },
+  "C00000000076": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 20.5
+  },
+  "C00000000077": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 40.9
+  },
+  "C00000000078": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 20.5
+  },
+  "C00000000079": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "satisfait",
+    "E8": "absent"
+   },
+   "score": 68.2
+  },
+  "C00000000080": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 27.3
+  },
+  "C00000000081": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000082": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000083": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000084": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000085": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000086": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000087": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 34.1
+  },
+  "C00000000088": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000089": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000090": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000091": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 68.2
+  },
+  "C00000000092": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000093": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000094": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000095": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000096": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000097": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000098": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000099": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000100": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "absent"
+   },
+   "score": 40.9
+  }
+ },
+ "GROUPELEMATIN-COMPTABLE-JUNIOR-2026-10": {
+  "C00000000001": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000002": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000003": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000004": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000005": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000006": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000007": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000008": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000009": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000010": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000011": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000012": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000013": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000014": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000015": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000016": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000017": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000018": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000019": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000020": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000021": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000022": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000023": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000024": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000025": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000026": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "satisfait"
+   },
+   "score": 64.0
+  },
+  "C00000000027": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000028": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000029": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000030": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000031": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000032": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000033": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000034": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000035": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000036": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000037": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000038": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000039": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000040": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000041": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000042": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000043": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000044": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000045": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000046": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000047": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000048": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000049": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000050": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000051": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000052": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000053": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000054": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000055": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000056": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000057": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000058": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000059": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000060": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000061": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 94.0
+  },
+  "C00000000062": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 76.0
+  },
+  "C00000000063": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 100.0
+  },
+  "C00000000064": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 94.0
+  },
+  "C00000000065": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 82.0
+  },
+  "C00000000066": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 76.0
+  },
+  "C00000000067": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 70.0
+  },
+  "C00000000068": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 88.0
+  },
+  "C00000000069": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 88.0
+  },
+  "C00000000070": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 82.0
+  },
+  "C00000000071": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 58.0
+  },
+  "C00000000072": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "satisfait",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 30.0
+  },
+  "C00000000073": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 88.0
+  },
+  "C00000000074": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "partiel"
+   },
+   "score": 62.0
+  },
+  "C00000000075": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 24.0
+  },
+  "C00000000076": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "satisfait",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 30.0
+  },
+  "C00000000077": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "absent"
+   },
+   "score": 72.0
+  },
+  "C00000000078": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "satisfait",
+    "E8": "partiel",
+    "E9": "absent"
+   },
+   "score": 30.0
+  },
+  "C00000000079": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "partiel"
+   },
+   "score": 56.0
+  },
+  "C00000000080": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 94.0
+  },
+  "C00000000081": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000082": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000083": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000084": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000085": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000086": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000087": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 12.0
+  },
+  "C00000000088": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000089": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000090": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000091": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "partiel",
+    "E9": "satisfait"
+   },
+   "score": 94.0
+  },
+  "C00000000092": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000093": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000094": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000095": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000096": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000097": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000098": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000099": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000100": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "satisfait"
+   },
+   "score": 76.0
+  }
+ },
+ "MICAI-DEVELOPPEUR-FULLSTACK-2026-11": {
+  "C00000000001": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 26.8
+  },
+  "C00000000002": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 58.9
+  },
+  "C00000000003": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 58.9
+  },
+  "C00000000004": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000005": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000006": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 53.6
+  },
+  "C00000000007": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "partiel",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 53.6
+  },
+  "C00000000008": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000009": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 48.2
+  },
+  "C00000000010": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 53.6
+  },
+  "C00000000011": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 58.9
+  },
+  "C00000000012": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 48.2
+  },
+  "C00000000013": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 58.9
+  },
+  "C00000000014": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 53.6
+  },
+  "C00000000015": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 53.6
+  },
+  "C00000000016": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "satisfait",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 37.5
+  },
+  "C00000000017": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 53.6
+  },
+  "C00000000018": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000019": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000020": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 32.1
+  },
+  "C00000000021": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 32.1
+  },
+  "C00000000022": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000023": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000024": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000025": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000026": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000027": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000028": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000029": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 58.9
+  },
+  "C00000000030": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000031": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 48.2
+  },
+  "C00000000032": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 26.8
+  },
+  "C00000000033": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 42.9
+  },
+  "C00000000034": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 58.9
+  },
+  "C00000000035": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 48.2
+  },
+  "C00000000036": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 58.9
+  },
+  "C00000000037": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 75.0
+  },
+  "C00000000038": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 32.1
+  },
+  "C00000000039": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 53.6
+  },
+  "C00000000040": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 69.6
+  },
+  "C00000000041": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 75.0
+  },
+  "C00000000042": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 80.4
+  },
+  "C00000000043": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "partiel"
+   },
+   "score": 76.8
+  },
+  "C00000000044": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 37.5
+  },
+  "C00000000045": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 37.5
+  },
+  "C00000000046": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "satisfait"
+   },
+   "score": 94.6
+  },
+  "C00000000047": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 37.5
+  },
+  "C00000000048": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 37.5
+  },
+  "C00000000049": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 10.7
+  },
+  "C00000000050": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 69.6
+  },
+  "C00000000051": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000052": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000053": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000054": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000055": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000056": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000057": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000058": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000059": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000060": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000061": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000062": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000063": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000064": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000065": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000066": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000067": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000068": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000069": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000070": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000071": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000072": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000073": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000074": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000075": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000076": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000077": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000078": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000079": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000080": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000081": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 21.4
+  },
+  "C00000000082": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 32.1
+  },
+  "C00000000083": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "partiel"
+   },
+   "score": 76.8
+  },
+  "C00000000084": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 21.4
+  },
+  "C00000000085": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 16.1
+  },
+  "C00000000086": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 58.9
+  },
+  "C00000000087": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 10.7
+  },
+  "C00000000088": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 48.2
+  },
+  "C00000000089": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 10.7
+  },
+  "C00000000090": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "satisfait",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 26.8
+  },
+  "C00000000091": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 37.5
+  },
+  "C00000000092": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 64.3
+  },
+  "C00000000093": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 32.1
+  },
+  "C00000000094": {
+   "statuts": {
+    "E1": "satisfait",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "partiel",
+    "E9": "partiel",
+    "E10": "absent"
+   },
+   "score": 80.4
+  },
+  "C00000000095": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000096": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000097": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000098": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000099": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000100": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent"
+   },
+   "score": 0.0
+  }
+ },
+ "BNPPARIBAS-DATA-ENGINEER-2026-09": {
+  "C00000000001": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "satisfait",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "absent",
+    "E10": "partiel",
+    "E11": "absent"
+   },
+   "score": 29.0
+  },
+  "C00000000002": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 14.5
+  },
+  "C00000000003": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 19.4
+  },
+  "C00000000004": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000005": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000006": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000007": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "partiel",
+    "E11": "absent"
+   },
+   "score": 14.5
+  },
+  "C00000000008": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000009": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 14.5
+  },
+  "C00000000010": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000011": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000012": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "partiel",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000013": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000014": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000015": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000016": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000017": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000018": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000019": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000020": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000021": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000022": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000023": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000024": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000025": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000026": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000027": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000028": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000029": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000030": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000031": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000032": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000033": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000034": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000035": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 24.2
+  },
+  "C00000000036": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000037": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000038": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000039": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000040": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "partiel",
+    "E11": "absent"
+   },
+   "score": 24.2
+  },
+  "C00000000041": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000042": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000043": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000044": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000045": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000046": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000047": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000048": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000049": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000050": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 14.5
+  },
+  "C00000000051": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000052": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000053": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000054": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000055": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000056": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000057": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000058": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000059": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000060": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000061": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000062": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000063": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000064": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000065": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000066": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000067": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000068": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000069": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000070": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000071": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000072": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000073": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000074": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000075": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "satisfait",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000076": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "satisfait",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000077": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000078": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000079": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000080": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000081": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000082": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000083": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000084": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000085": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 14.5
+  },
+  "C00000000086": {
+   "statuts": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "partiel",
+    "E9": "absent",
+    "E10": "partiel",
+    "E11": "absent"
+   },
+   "score": 33.9
+  },
+  "C00000000087": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000088": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "satisfait",
+    "E6": "satisfait",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "satisfait",
+    "E11": "partiel"
+   },
+   "score": 45.2
+  },
+  "C00000000089": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000090": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000091": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000092": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 9.7
+  },
+  "C00000000093": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000094": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  },
+  "C00000000095": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000096": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000097": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000098": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000099": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "absent",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 0.0
+  },
+  "C00000000100": {
+   "statuts": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent",
+    "E9": "partiel",
+    "E10": "absent",
+    "E11": "absent"
+   },
+   "score": 4.8
+  }
+ }
+}

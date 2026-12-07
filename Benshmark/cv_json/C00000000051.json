@@ -1,0 +1,77 @@
+{
+  "nom_complet": "Camille Rousseau",
+  "email": "camille.rousseau@example.com",
+  "telephone": "+33 6 39 98 57 68",
+  "localisation": "Lyon (69003)",
+  "titre_poste": "Responsable Ressources Humaines",
+  "synthèse": "Responsable RH généraliste avec plus de 14 ans d'expérience en environnement industriel (400 salariés, 2 sites). Pilotage de la politique sociale, du dialogue avec les représentants du personnel et des projets de transformation RH.",
+  "competences": [
+    "Droit social",
+    "Relations sociales / CSE",
+    "Négociation d'accords collectifs",
+    "Paie et administration du personnel",
+    "GPEC",
+    "Recrutement",
+    "Plan de développement des compétences",
+    "Gestion des carrières",
+    "Sage Paie",
+    "Cegid HR",
+    "Excel",
+    "Pack Office"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B2 – courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Responsable RH",
+      "entreprise": "Forges de Vaulx SAS",
+      "secteur_activite": "Industrie mécanique",
+      "date_debut_YYYY-MM": "2019-03",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Management d'une équipe de 3 personnes (paie, formation, recrutement). Responsable du dialogue social avec le CSE (12 réunions par an) et de la négociation de 4 accords d'entreprise (télétravail, QVT, égalité professionnelle, intéressement). Pilotage du budget formation (210 k€) et déploiement du SIRH Cegid HR auprès de 400 salariés. Baisse du turnover de 14 % à 9 % en deux ans.",
+      "citation_poste": "Responsable RH"
+    },
+    {
+      "poste": "Chargée de développement RH",
+      "entreprise": "Groupe Bernier Transports",
+      "secteur_activite": "Transport et logistique",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2019-02",
+      "synthèse": "Recrutement de 60 conducteurs et agents d'exploitation par an. Mise en place de la GPEC et des entretiens annuels. Suivi des accidents du travail et relation avec la médecine du travail. Préparation des NAO.",
+      "citation_poste": "Chargée de développement RH"
+    },
+    {
+      "poste": "Assistante RH",
+      "entreprise": "Cabinet Delorme & Associés",
+      "secteur_activite": "Conseil en ressources humaines",
+      "date_debut_YYYY-MM": "2012-09",
+      "date_fin_YYYY-MM_ou_present": "2015-08",
+      "synthèse": "Gestion administrative du personnel de 15 PME clientes : contrats, DPAE, absences, soldes de tout compte. Appui à la paie et aux déclarations sociales.",
+      "citation_poste": "Assistante RH"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master 2 Gestion des Ressources Humaines",
+      "etablissement": "IAE Lyon – Université Jean Moulin Lyon 3",
+      "date_debut_YYYY-MM": "2010-09",
+      "date_fin_YYYY-MM_ou_present": "2012-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence Administration Économique et Sociale",
+      "etablissement": "Université Lumière Lyon 2",
+      "date_debut_YYYY-MM": "2007-09",
+      "date_fin_YYYY-MM_ou_present": "2010-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

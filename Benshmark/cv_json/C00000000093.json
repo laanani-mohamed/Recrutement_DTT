@@ -1,0 +1,76 @@
+{
+  "nom_complet": "Andre Dawson",
+  "email": "andre.dawson@example.com",
+  "telephone": "(704) 555-0151",
+  "localisation": "Charlotte, NC",
+  "titre_poste": "Adjunct Information Technology Instructor",
+  "synthèse": "Information technology instructor and school technology coordinator teaching programming in Python, C#, Java and JavaScript, web design and IT certification courses, with a Master of Science in Computer Information Systems (project management and data analysis emphasis). Earlier experience as a retail technology services agent configuring networks and computers.",
+  "competences": [
+    "Python",
+    "C#",
+    "Visual Basic",
+    "Java",
+    "JavaScript",
+    "Web frameworks",
+    "Mobile application development",
+    "Help desk supervision",
+    "LMS support",
+    "Teacher technology training",
+    "Project management",
+    "Google and Microsoft suites",
+    "Network and computer configuration"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Adjunct Information Technology Instructor",
+      "entreprise": null,
+      "secteur_activite": "Education",
+      "date_debut_YYYY-MM": "2014-01",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Taught courses on the Python, Visual Basic and C# programming languages and sat on an advisory board committee to improve and recruit students to the computer information technology program.",
+      "citation_poste": "ADJUNCT INFORMATION TECHNOLOGY INSTRUCTOR"
+    },
+    {
+      "poste": "Information Technology Instructor and School Technology Coordinator",
+      "entreprise": null,
+      "secteur_activite": "Education",
+      "date_debut_YYYY-MM": "2011-11",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Instructed classes on A+ and Cisco certification, web design, programming, game design and help desk; taught C#, Python, Java and JavaScript and web frameworks. Supported staff technology needs including LMS support and teacher training, developed mobile applications with students and supervised the help desk.",
+      "citation_poste": "Information Technology Instructor and School Technology Coordinator"
+    },
+    {
+      "poste": "Geek Squad Agent",
+      "entreprise": null,
+      "secteur_activite": "Retail technology services",
+      "date_debut_YYYY-MM": "2007-04",
+      "date_fin_YYYY-MM_ou_present": "2010-09",
+      "synthèse": "Set up, tested and configured networks, desktops, laptops and printers; coordinated hardware and software repairs; configured routers, switches and wireless controllers and trained new employees in diagnostic and repair procedures.",
+      "citation_poste": "Geek Squad Agent"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Science in Computer Information Systems (Project Management and Data Analysis emphasis)",
+      "etablissement": "Murray State University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2015",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Master of Arts in Education (Educational Technology emphasis)",
+      "etablissement": "Murray State University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2013",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Science in Education (Middle School Science and Social Studies emphasis)",
+      "etablissement": "Murray State University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2011",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+cv,titre_cv,RH_score,CDG_score,COMPTA_score,DEV_score,DATA_score,RH_verdict,CDG_verdict,COMPTA_verdict,DEV_verdict,DATA_verdict
+C00000000001,Data & IA Engineer,0.0,0.0,12.0,32.1,29.0,C,C,C,C,C
+C00000000002,Data Scientist spécialisé en NLP & LLM,0.0,6.8,14.0,48.2,9.7,C,C,C,B,C
+C00000000003,Data Scientist,0.0,0.0,0.0,37.5,19.4,C,C,C,C,C
+C00000000004,INGÉNIEUR EN HYDRAULIQUE ET AMÉNAGEMENT RURAL,0.0,0.0,6.0,0.0,0.0,C,C,C,C,C
+C00000000005,Ingénieur Énergétique,0.0,0.0,12.0,0.0,0.0,C,C,C,C,C
+C00000000006,Stage de fin d'études recherché,0.0,0.0,0.0,53.6,4.8,C,C,C,C,C
+C00000000007,Software Engineer Intern,0.0,0.0,0.0,53.6,14.5,C,C,C,C,C
+C00000000008,Élève ingénieur en microélectronique et systèmes embarqués,0.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000009,SOFTWARE ENGINEER,0.0,0.0,0.0,48.2,24.2,C,C,C,C,C
+C00000000010,ÉLÈVE INGÉNIEUR EN GÉNIE INFORMATIQUE,0.0,0.0,2.0,53.6,9.7,C,C,C,C,C
+C00000000011,Développeur Web,0.0,0.0,0.0,58.9,0.0,C,C,C,C,C
+C00000000012,ÉLÈVE INGÉNIEUR EN GÉNIE INFORMATIQUE à l’EHTP,0.0,0.0,0.0,48.2,9.7,C,C,C,C,C
+C00000000013,ÉLÈVE INGÉNIEUR EN INFORMATIQUE,0.0,6.8,12.0,58.9,0.0,C,C,C,C,C
+C00000000014,Futur ingénieur en informatique et réseau,0.0,0.0,6.0,53.6,4.8,C,C,C,C,C
+C00000000015,,0.0,0.0,0.0,53.6,14.5,C,C,C,C,C
+C00000000016,étudiant ingénieur,0.0,0.0,8.0,37.5,0.0,C,C,C,C,C
+C00000000017,Data and computer science student,0.0,0.0,6.0,53.6,4.8,C,C,C,C,C
+C00000000018,Ingénieur en Génie Civil,0.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000019,Titre du poste recherché,0.0,0.0,6.0,0.0,0.0,C,C,C,C,C
+C00000000020,Ingénieur informatique,0.0,0.0,0.0,37.5,0.0,C,C,C,C,C
+C00000000021,,0.0,0.0,0.0,32.1,4.8,C,C,C,C,C
+C00000000022,DIRECTEUR COMMERCIAL GRANDS COMPTES,6.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000023,AGRICULTEUR,0.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000024,Chargée de communication audiovisuelle,0.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000025,Product Engineer,0.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000026,Accounting BSc,6.0,27.3,58.0,0.0,0.0,C,C,B,C,C
+C00000000027,Head of marketing,18.0,13.6,6.0,0.0,0.0,C,C,C,C,C
+C00000000028,,0.0,0.0,6.0,0.0,0.0,C,C,C,C,C
+C00000000029,Étudiant en génie informatique,0.0,0.0,0.0,58.9,0.0,C,C,C,B,C
+C00000000030,Assistante marketing,0.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000031,Élève Ingénieur En Génie Informatique,0.0,0.0,0.0,48.2,4.8,C,C,C,C,C
+C00000000032,Élève ingénieur en Informatique et ingénierie des données,0.0,0.0,6.0,26.8,4.8,C,C,C,C,C
+C00000000033,ÉLÈVE INGÉNIEURE EN GÉNIE INFORMATIQUE,0.0,0.0,2.0,42.9,4.8,C,C,C,C,C
+C00000000034,Ingénieur en Développement Web et Mobile,0.0,0.0,0.0,53.6,0.0,C,C,C,C,C
+C00000000035,Ingénieur en informatique et Réseaux,0.0,6.8,12.0,42.9,29.0,C,C,C,C,C
+C00000000036,Étudiante ambitieuse en 3ème année du cycle d'ingénieur en Génie Logiciel,0.0,0.0,0.0,58.9,9.7,C,C,C,C,C
+C00000000037,Ingénieur DevOps | Ingénieur Full Stack | Ingénieur Mobile,0.0,0.0,0.0,69.6,9.7,C,C,C,C,C
+C00000000038,Etudiante en génie informatique,0.0,0.0,0.0,32.1,0.0,C,C,C,C,C
+C00000000039,ÉLÈVE INGÉNIEURE EN INFORMATIQUE (5eme année),0.0,0.0,0.0,53.6,0.0,C,C,C,C,C
+C00000000040,Software Engineer,0.0,0.0,0.0,53.6,24.2,C,C,C,B,C
+C00000000041,SOFTWARE DEVELOPER,0.0,0.0,0.0,75.0,0.0,C,C,C,B,C
+C00000000042,Future Ingénieure en Informatique,0.0,0.0,0.0,80.4,14.5,C,C,C,B,C
+C00000000043,SOFTWARE ENGINEER,12.0,0.0,0.0,71.4,4.8,C,C,C,B,C
+C00000000044,Étudiante en Deuxième Année de Master en Ingénierie Informatique à la recherche d’un Stage en Informatique,0.0,0.0,0.0,37.5,0.0,C,C,C,C,C
+C00000000045,Élève ingénieur - Ingénierie des réseaux intelligents et Cybersécurité.,0.0,0.0,0.0,32.1,0.0,C,C,C,C,C
+C00000000046,Software Engineering Student (Looking for PFE Internship),0.0,0.0,2.0,89.3,9.7,C,C,C,A,C
+C00000000047,Développeur Full Stack,0.0,0.0,6.0,37.5,4.8,C,C,C,C,C
+C00000000048,Software Developer,0.0,0.0,0.0,37.5,4.8,C,C,C,C,C
+C00000000049,Software developer,0.0,0.0,0.0,10.7,0.0,C,C,C,C,C
+C00000000050,Ingénieur informatique d'État Full Stack,0.0,0.0,0.0,64.3,14.5,C,C,C,C,C
+C00000000051,Responsable Ressources Humaines,92.0,0.0,6.0,0.0,0.0,A,C,C,C,C
+C00000000052,Chargé de recrutement IT,42.0,0.0,6.0,0.0,4.8,C,C,C,C,C
+C00000000053,Gestionnaire de paie et administration du personnel,56.0,6.8,8.0,0.0,0.0,B,C,C,C,C
+C00000000054,Directeur des Ressources Humaines,86.0,0.0,0.0,0.0,0.0,A,C,C,C,C
+C00000000055,Chargée de formation et développement des compétences,36.0,0.0,6.0,0.0,0.0,C,C,C,C,C
+C00000000056,Assistante RH en alternance,18.0,0.0,6.0,0.0,0.0,C,C,C,C,C
+C00000000057,HR Business Partner – Tech,66.0,0.0,6.0,0.0,0.0,B,C,C,C,C
+C00000000058,Talent Acquisition Partner,42.0,0.0,6.0,0.0,0.0,C,C,C,C,C
+C00000000059,Compensation & Benefits Analyst,42.0,6.8,6.0,0.0,0.0,C,C,C,C,C
+C00000000060,Responsable des relations sociales,60.0,0.0,0.0,0.0,0.0,B,C,C,C,C
+C00000000061,Comptable général,6.0,29.5,94.0,0.0,0.0,C,C,B,C,C
+C00000000062,Aide-comptable – comptabilité fournisseurs,0.0,20.5,76.0,0.0,0.0,C,C,B,C,C
+C00000000063,Chef comptable,6.0,63.6,100.0,0.0,0.0,C,B,B,C,C
+C00000000064,Collaboratrice comptable confirmée – stagiaire expert-comptable,6.0,27.3,94.0,0.0,0.0,C,C,A,C,C
+C00000000065,Comptable clients – chargé de recouvrement,0.0,29.5,82.0,0.0,0.0,C,C,A,C,C
+C00000000066,Responsable consolidation et normes IFRS,0.0,68.2,76.0,0.0,0.0,C,B,B,C,C
+C00000000067,Comptable trésorerie,0.0,22.7,70.0,0.0,0.0,C,C,B,C,C
+C00000000068,Comptable en cabinet d'expertise comptable,6.0,27.3,88.0,0.0,0.0,C,C,A,C,C
+C00000000069,Senior Accountant (ACCA),6.0,56.8,88.0,0.0,0.0,C,B,A,C,C
+C00000000070,Staff Accountant – Accounts Payable,0.0,29.5,82.0,0.0,0.0,C,C,A,C,C
+C00000000071,Contrôleur de gestion industriel,0.0,93.2,58.0,0.0,0.0,C,A,B,C,C
+C00000000072,Analyste financier actions small & mid caps,0.0,20.5,30.0,0.0,4.8,C,C,C,C,C
+C00000000073,Directeur Administratif et Financier,6.0,86.4,88.0,0.0,0.0,C,B,B,C,C
+C00000000074,Trésorière d'entreprise,0.0,27.3,62.0,0.0,4.8,C,C,B,C,C
+C00000000075,Chargé d'affaires Entreprises,0.0,20.5,30.0,0.0,9.7,C,C,C,C,C
+C00000000076,Analyste risque de crédit – Corporate,0.0,20.5,30.0,0.0,14.5,C,C,C,C,C
+C00000000077,Auditeur financier junior,0.0,40.9,66.0,0.0,0.0,C,C,B,C,C
+C00000000078,Analyste Fusions-Acquisitions,0.0,20.5,30.0,0.0,4.8,C,C,C,C,C
+C00000000079,FP&A Manager,0.0,68.2,56.0,0.0,0.0,C,A,B,C,C
+C00000000080,Fund Accountant,0.0,27.3,94.0,0.0,4.8,C,C,A,C,C
+C00000000081,Engineering Intern,0.0,0.0,0.0,21.4,0.0,C,C,C,C,C
+C00000000082,Engineering Manager,0.0,0.0,0.0,32.1,4.8,C,C,C,C,C
+C00000000083,Software Developer,0.0,0.0,0.0,71.4,9.7,C,C,C,A,C
+C00000000084,R&D Product Development Engineer,0.0,0.0,0.0,16.1,0.0,C,C,C,C,C
+C00000000085,Data Analyst,0.0,0.0,6.0,16.1,14.5,C,C,C,C,C
+C00000000086,Principal Consultant,0.0,0.0,0.0,58.9,29.0,C,C,C,B,C
+C00000000087,Consultant,0.0,34.1,18.0,10.7,4.8,C,C,C,C,C
+C00000000088,Manager,0.0,0.0,0.0,48.2,45.2,C,C,C,B,B
+C00000000089,IT Technology Specialist,0.0,0.0,6.0,10.7,4.8,C,C,C,C,C
+C00000000090,Information Technology and AWS Admin Intern,0.0,0.0,0.0,21.4,9.7,C,C,C,C,C
+C00000000091,Consultant,0.0,68.2,94.0,37.5,4.8,C,B,B,C,C
+C00000000092,IT Consultant,0.0,0.0,8.0,64.3,9.7,C,C,C,B,C
+C00000000093,Adjunct Information Technology Instructor,0.0,0.0,0.0,32.1,0.0,C,C,C,C,C
+C00000000094,Information Technology Specialist III (Drupal Developer),0.0,0.0,0.0,69.6,4.8,C,C,C,A,C
+C00000000095,HR Employee Relations Specialist,54.0,0.0,6.0,0.0,0.0,B,C,C,C,C
+C00000000096,Chef,0.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000097,Teacher,0.0,0.0,6.0,0.0,0.0,C,C,C,C,C
+C00000000098,Healthcare Associate,0.0,0.0,6.0,0.0,0.0,C,C,C,C,C
+C00000000099,Sales,0.0,0.0,0.0,0.0,0.0,C,C,C,C,C
+C00000000100,Investment Accountant,0.0,40.9,76.0,0.0,4.8,C,C,B,C,C

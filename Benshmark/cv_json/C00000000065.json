@@ -1,0 +1,70 @@
+{
+  "nom_complet": "Karim Bouzid",
+  "email": "karim.bouzid@example.net",
+  "telephone": "+212 6 00 00 55 50",
+  "localisation": "Rabat, Maroc",
+  "titre_poste": "Comptable clients – chargé de recouvrement",
+  "synthèse": "Comptable clients avec 7 ans d'expérience dans le suivi du poste clients et le recouvrement amiable pour une entreprise industrielle. Orienté résultats (réduction du DSO).",
+  "competences": [
+    "Comptabilité clients",
+    "Recouvrement amiable",
+    "Relances clients",
+    "Balance âgée",
+    "Lettrage",
+    "DSO et suivi de trésorerie",
+    "Encaissements (chèques, effets, virements)",
+    "Sage Comptabilité",
+    "Excel",
+    "Reporting mensuel"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Notions"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Comptable clients",
+      "entreprise": "Maroc Pack Industries",
+      "secteur_activite": "Industrie / Emballage",
+      "date_debut_YYYY-MM": "2019-03",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Suivi d'un portefeuille de 220 clients (encours de 48 MDH). Facturation, lettrage, relances téléphoniques et écrites, gestion des impayés et des contentieux avec l'avocat de la société. DSO ramené de 92 à 68 jours en deux ans. Reporting hebdomadaire à la direction financière.",
+      "citation_poste": "Comptable clients"
+    },
+    {
+      "poste": "Agent comptable",
+      "entreprise": "Société Rabat Équipements",
+      "secteur_activite": "Négoce d'équipements",
+      "date_debut_YYYY-MM": "2017-02",
+      "date_fin_YYYY-MM_ou_present": "2019-02",
+      "synthèse": "Saisie des opérations clients et banque, rapprochements bancaires, préparation de la TVA et des dossiers de clôture.",
+      "citation_poste": "Agent comptable"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Licence professionnelle Comptabilité et Gestion",
+      "etablissement": "Faculté des Sciences Juridiques, Économiques et Sociales Agdal, Rabat",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2016-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "DUT Gestion des Entreprises et des Administrations",
+      "etablissement": "École Supérieure de Technologie de Salé",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2015-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

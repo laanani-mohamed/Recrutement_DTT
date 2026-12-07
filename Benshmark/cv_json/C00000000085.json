@@ -1,0 +1,113 @@
+{
+  "nom_complet": "Jessica Alvarez",
+  "email": "jessica.alvarez@example.org",
+  "telephone": "(512) 555-0195",
+  "localisation": "Austin, TX",
+  "titre_poste": "Data Analyst",
+  "synthèse": "Industrial and Systems Engineering graduate, certified Base SAS programmer and Lean Six Sigma Green Belt with a strong background in statistics and mathematics, seeking opportunities in analytics and statistical modeling. Uses R, SAS, Python (NumPy, Pandas, Matplotlib, Scikit-learn), SQL, Spark and Tableau; has built classification models (logistic regression, random forests) and deployed one with Python.",
+  "competences": [
+    "R",
+    "Base SAS",
+    "Python",
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "Scikit-learn",
+    "SPSS",
+    "Minitab",
+    "MATLAB",
+    "Apache Spark",
+    "SQL",
+    "MS Excel",
+    "MS Visio",
+    "Tableau",
+    "MySQL",
+    "Oracle Database",
+    "Microsoft Access",
+    "Data extraction",
+    "Data wrangling",
+    "Data analysis",
+    "Data visualization",
+    "Regression analysis (linear, logistic, multinomial)",
+    "Time series analysis",
+    "Association rule mining",
+    "Monte Carlo simulation",
+    "Optimization",
+    "Random forests",
+    "Six Sigma",
+    "AutoCAD"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Data Analyst",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2016-07",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Consulted for a self-storage company to classify customers as worthy or not worthy from their activity on the company website, using the Random Forest algorithm. Built the model in R and deployed it with Python. Currently building a reservation model to forecast whether a customer would reserve storage.",
+      "citation_poste": "Data Analyst"
+    },
+    {
+      "poste": "Student Manager",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2016-05",
+      "synthèse": "Undertook a leadership and advisory role in training newcomers.",
+      "citation_poste": "Student Manager"
+    },
+    {
+      "poste": "Intern",
+      "entreprise": null,
+      "secteur_activite": "Automotive",
+      "date_debut_YYYY-MM": "2013-06",
+      "date_fin_YYYY-MM_ou_present": "2013-07",
+      "synthèse": "Identified areas in the assembly line of a light commercial vehicle where more operations could be housed and developed a detailed improved layout with AutoCAD, improving space utilization by 300%.",
+      "citation_poste": "Intern"
+    },
+    {
+      "poste": "Project: Classification of Customers for a Credit Card Company",
+      "entreprise": null,
+      "secteur_activite": "Finance",
+      "date_debut_YYYY-MM": "2016-01",
+      "date_fin_YYYY-MM_ou_present": "2016-05",
+      "synthèse": "Performed a logistic regression on a credit card company dataset to classify clients as credible or non-credible. Extracted crucial factors with exploratory factor analysis to simplify the model, then developed and validated a model to classify future customers.",
+      "citation_poste": "Classification of Customers for Credit Card Company"
+    },
+    {
+      "poste": "Project: Simulation Analysis of a Second Parking Ticket Booth",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2015-08",
+      "date_fin_YYYY-MM_ou_present": "2015-12",
+      "synthèse": "Assessed distribution and trends of incoming customers with statistical analysis in MATLAB and ExpertFit. The additional booth, modeled with Arena, reduced the average waiting time per customer from 6.2 to 1.8 minutes.",
+      "citation_poste": "Simulation Analysis of Adding a Second Parking Ticket Booth at a Mall"
+    },
+    {
+      "poste": "Project: Statistical Analysis of Defects in Clutch Plate Manufacturing (Six Sigma)",
+      "entreprise": null,
+      "secteur_activite": "Manufacturing",
+      "date_debut_YYYY-MM": "2015-01",
+      "date_fin_YYYY-MM_ou_present": "2015-05",
+      "synthèse": "Applied the DMAIC methodology to understand the causes of defects and analyzed data statistically with control charts in Minitab.",
+      "citation_poste": "Statistical Analysis of Defects in Clutch Plate Manufacturing - A Six Sigma Study"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Science in Industrial and Systems Engineering",
+      "etablissement": "Binghamton University, State University of New York",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2016-08",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Engineering in Mechanical Engineering",
+      "etablissement": "Osmania University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2014-05",
+      "status_realisation": "termine"
+    }
+  ]
+}

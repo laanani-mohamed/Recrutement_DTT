@@ -1,0 +1,61 @@
+{
+    "nom_complet": "MOHAMMED EL BOUSTANI",
+    "email": "medelboustani01@gmail.com",
+    "telephone": "+212657926772",
+    "localisation": null,
+    "titre_poste": "Élève ingénieur - Ingénierie des réseaux intelligents et Cybersécurité.",
+    "competences": [
+        "Pentesting /Scan de vulnérabilités (OWASP TOP 10)",
+        "Développement Backend (Django, Nodejs)",
+        "Développement Front-end (Html, Css, JS, React Native)",
+        "Gestion des identités et des accès (Keycloak, OpenID, Kerberos)",
+        "Administration système (Linux / Windows)",
+        "C, C++, Python"
+    ],
+    "langues": [
+        {
+            "langue": "Francais",
+            "niveau": "avancé"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "courant"
+        },
+        {
+            "langue": "Arabe",
+            "niveau": "Langue Maternelle"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage de Fin d’année",
+            "entreprise": "CyberForces/Ineos",
+            "debut": "2023",
+            "fin": "2023",
+            "description": "En tant que stagiaire chez CyberForces, je collabore avec une équipe de trois étudiants pour développer un outil d'automatisation pour les tests de pénétration Web en automatisant la “CEH Hacking Methodology”. Ma part consiste a automatiser par des script python la phase3: “Perimeter and web application exploitation”"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Etudiant à l’école 1337",
+            "etablissement": "école 1337",
+            "annee": "2022-Aujourd’hui"
+        },
+        {
+            "diplome": "ingénierie des réseaux intelligents et cybersécurité",
+            "etablissement": "ENSA KHOURIBGA",
+            "annee": "2021-Aujourd’hui"
+        },
+        {
+            "diplome": "Les classes préparatoires aux grandes écoles MPSI",
+            "etablissement": null,
+            "annee": "2019-2021"
+        }
+    ],
+    "certifications": [
+        "TCM : Practical Ethical Hacking",
+        "TCM: OSINT Fundamentals",
+        "NSE1, NSE2, NSE3 : NetworkSecurity associate",
+        "CCNAv7: Introduction aux réseaux"
+    ]
+}

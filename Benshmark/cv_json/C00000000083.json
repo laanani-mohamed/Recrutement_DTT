@@ -1,0 +1,119 @@
+{
+  "nom_complet": "Kevin Nakamura",
+  "email": "kevin.nakamura@example.net",
+  "telephone": "(206) 555-0181",
+  "localisation": "Seattle, WA",
+  "titre_poste": "Software Developer",
+  "synthèse": "Computer engineer and software developer with complete understanding of the software development life cycle, experienced in C#, Python, HTML, SQL, Node.js and REST API design. Has built machine learning projects: a COVID-19 question answering system with BERT and ELMo, a data visualization tool on a 100,000+ record dataset, and a melanoma pre-assessment system using image processing. Fluent in English and Turkish.",
+  "competences": [
+    "C#",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "SQL",
+    "Python",
+    "MatLab",
+    "MongoDB",
+    "Tableau",
+    "Node.js",
+    ".Net",
+    "Devexpress",
+    "TensorFlow",
+    "Keras",
+    "Scikit-learn",
+    "Pandas",
+    "NLTK",
+    "Image processing",
+    "Database development",
+    "System architecture",
+    "REST API",
+    "Search Engine Optimization",
+    "Project management"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Fluent"
+    },
+    {
+      "langue": "Turkish",
+      "niveau": "Native"
+    },
+    {
+      "langue": "Spanish",
+      "niveau": "B1"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Software Developer",
+      "entreprise": null,
+      "secteur_activite": "E-commerce",
+      "date_debut_YYYY-MM": "2015-12",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Designed an internal marketing system using C#, SQL, HTML, .NET and Devexpress, integrating marketplace APIs (Amazon, Walmart, eBay, Shopify) and recording the end-to-end process. Built a scalable architecture for a high-availability internet site. Coordinated database development timelines with project management and modernized old code bases. The launch of these applications enabled company growth of 30%.",
+      "citation_poste": "Software Developer"
+    },
+    {
+      "poste": "Computer Engineer Intern",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2013-06",
+      "date_fin_YYYY-MM_ou_present": "2013-09",
+      "synthèse": "Tested the user interface of a website and provided feedback to increase user satisfaction. Executed performance testing on internal applications, documented results and maintained logs.",
+      "citation_poste": "Computer Engineer Intern"
+    },
+    {
+      "poste": "Computer Engineer Intern",
+      "entreprise": null,
+      "secteur_activite": "Public sector",
+      "date_debut_YYYY-MM": "2012-06",
+      "date_fin_YYYY-MM_ou_present": "2012-09",
+      "synthèse": "Team created an application for the Turkish Patent and Trademark Office using MatLab, C#, SQL and HTML. Developed the FAQ and support part of the website, researched studies and recommended alternate image processing algorithms to increase accuracy and speed, and tested and documented prototypes.",
+      "citation_poste": "Computer Engineer Intern"
+    },
+    {
+      "poste": "Project: Question Answering System",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "As the sole resource on the project, created a Python application for COVID-19 related questions using the BERT and ELMo language models, with Pandas, TensorFlow and NLTK.",
+      "citation_poste": "Question Answering System"
+    },
+    {
+      "poste": "Project: Data Visualization Tool",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Designed and implemented a data visualization tool to analyze communication structures, employee relationships and suspicious transactions on the VAST Challenge 2019 dataset (100,000+ records), with Flask, Pandas and Python. Responsible for data cleansing and data categorization. Gave leadership insight into growth, sales and costs.",
+      "citation_poste": "Data Visualization Tool"
+    },
+    {
+      "poste": "Project: Pre-Assess Melanoma",
+      "entreprise": null,
+      "secteur_activite": "Healthcare",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Created a system to pre-assess malignant melanoma with Matlab and image processing algorithms, trained on images of malignant and healthy skin. Responsible for all development, testing and training.",
+      "citation_poste": "Pre-Assess Melanoma"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Science",
+      "etablissement": "Rowan University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2021-06",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Bachelor of Science in Computer Engineering",
+      "etablissement": "Selcuk University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2015-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+    "nom_complet": "IMANE TALBI",
+    "email": "talbimane255@gmail.com",
+    "telephone": "0681-760222",
+    "localisation": "Oujda, Marocaine",
+    "titre_poste": null,
+    "competences": [
+        "Oracle",
+        "MySQL",
+        "Hbase",
+        "Linux",
+        "Windows",
+        "Eclipse",
+        "Intellij",
+        "Visual Studio Code",
+        "github",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "XML",
+        "Java",
+        "Python",
+        "C",
+        "PLSQL",
+        "SHELL",
+        "React.js",
+        "Spring Boot",
+        "Java EE",
+        "Selenium",
+        "Java Swing",
+        "JavaFX"
+    ],
+    "langues": [
+        {
+            "langue": "Français",
+            "niveau": "Niveau professionnel"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Niveau professionnel"
+        },
+        {
+            "langue": "Arabe",
+            "niveau": "Langue maternelle"
+        }
+    ],
+    "experience": [],
+    "formation": [
+        {
+            "diplome": "Master ingénierie informatique",
+            "etablissement": "Université Mohammed Premier Oujda, Maroc",
+            "annee": "2022"
+        },
+        {
+            "diplome": "Licence sciences mathématiques et informatiques",
+            "etablissement": "Université Mohammed premier Oujda, Maroc",
+            "annee": "2021-2022"
+        },
+        {
+            "diplome": "DEUG en sciences mathématiques et informatiques",
+            "etablissement": "Université Mohammed premier Oujda, Maroc",
+            "annee": "2019-2021"
+        },
+        {
+            "diplome": "Baccalauréat en sciences mathématiques A",
+            "etablissement": "Lycée Laymoune Berkane, Maroc",
+            "annee": "2019"
+        }
+    ],
+    "certifications": []
+}

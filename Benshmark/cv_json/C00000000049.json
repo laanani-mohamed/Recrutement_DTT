@@ -1,0 +1,33 @@
+{
+  "nom_complet": "Khalid Slik",
+  "email": "khalidaslik00@gmail.com",
+  "telephone": "+212643424850",
+  "localisation": "Tetouan, morocco",
+  "titre_poste": "Software developer",
+  "synthèse": null,
+  "competences": [
+    "Creative problem solver",
+    "Effective communicator",
+    "Team player",
+    "Active listener",
+    "Event organization"
+  ],
+  "langues": [],
+  "experience": [],
+  "formation": [
+    {
+      "diplome": "iT ARCHITECT",
+      "etablissement": "1337 coding school",
+      "date_debut_YYYY-MM": "2022",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "bachelor in psychology",
+      "etablissement": "FLDM, USMBA FES",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    }
+  ]
+}

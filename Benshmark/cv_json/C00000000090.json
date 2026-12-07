@@ -1,0 +1,97 @@
+{
+  "nom_complet": "Aisha Rahman",
+  "email": "aisha.rahman@example.com",
+  "telephone": "(404) 555-0130",
+  "localisation": "Atlanta, GA",
+  "titre_poste": "Information Technology and AWS Admin Intern",
+  "synthèse": "Master's graduate in telecommunications and networks, AWS Certified Solutions Architect (Associate) and CCNA, with an internship migrating company infrastructure to AWS. Skilled in IP networking, Linux and Python scripting; seeking full-time opportunities from December 2019.",
+  "competences": [
+    "TCP/IP",
+    "UDP",
+    "HTTP/S",
+    "DHCP",
+    "DNS",
+    "STP",
+    "HSRP",
+    "OSPF",
+    "RIP",
+    "MPLS",
+    "IPsec",
+    "VLAN",
+    "VPN",
+    "Wireshark",
+    "VMware",
+    "Cisco Packet Tracer",
+    "VirtualBox",
+    "Windows Server",
+    "AWS",
+    "Active Directory",
+    "Windows",
+    "Linux",
+    "CentOS",
+    "Ubuntu",
+    "RHEL",
+    "Python",
+    "Bash scripting"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Information Technology and AWS Admin Intern",
+      "entreprise": null,
+      "secteur_activite": "Finance",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2019-04",
+      "synthèse": "Researched and implemented a secure cloud infrastructure for migrating financial data into AWS. Raised overall efficiency by 30% and reduced infrastructure cost tenfold by migrating to AWS. Implemented secure off-site backups with scheduled weekly SSH dumps. Set up a VPC with public and private subnets, security groups, elastic IP and NAT gateway, and created an EC2 instance to host an application. Configured and troubleshot switches, routers and firewalls.",
+      "citation_poste": "INFORMATION TECHNOLOGY AND AWS ADMIN INTERN"
+    },
+    {
+      "poste": "Network Engineer Intern",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2015-10",
+      "synthèse": "Built LAN and WAN for small-scale business enterprises using HTTP, DHCP, DNS, OSPF and VLAN.",
+      "citation_poste": "Network Engineer Intern"
+    },
+    {
+      "poste": "Academic projects: networking and security",
+      "entreprise": null,
+      "secteur_activite": "Academic",
+      "date_debut_YYYY-MM": "2017-09",
+      "date_fin_YYYY-MM_ou_present": "2018-12",
+      "synthèse": "WAN deployment for a multinational organization with Cisco Packet Tracer (DHCP, OSPF, HSRP, RSTP, ACL and port security). Multi-client chat application in Python with socket programming and AES encryption. SDN-based round-robin load balancer with a POX controller and OpenFlow switch. Public-key cryptography client-server application in Python using RSA.",
+      "citation_poste": "Accomplishments"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Science in Telecommunication and Networks",
+      "etablissement": "Northeastern University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2019-12",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Engineering in Electronics and Telecommunications",
+      "etablissement": "Solapur University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2016-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "AWS Certified Solutions Architect - Associate",
+      "etablissement": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2018-10",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Cisco Certified Network Associate (CCNA 200-125)",
+      "etablissement": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2019-08",
+      "status_realisation": "termine"
+    }
+  ]
+}

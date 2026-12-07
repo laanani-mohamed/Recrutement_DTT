@@ -1,0 +1,79 @@
+{
+  "nom_complet": "Yassine El Amrani",
+  "email": "yassine.el.amrani@example.org",
+  "telephone": "06 00 00 64 81",
+  "localisation": "Casablanca, Maroc",
+  "titre_poste": "Chargé de recrutement IT",
+  "synthèse": "Chargé de recrutement spécialisé dans les profils techniques (développeurs, data, infrastructure). Plus de 6 ans d'expérience en cabinet puis en ESN, avec un fort accent sur le sourcing et l'expérience candidat.",
+  "competences": [
+    "Sourcing LinkedIn Recruiter",
+    "Boolean search",
+    "Entretien structuré",
+    "Marque employeur",
+    "Négociation salariale",
+    "ATS Recruitee",
+    "Taleez",
+    "Reporting RH (Power BI)",
+    "Excel",
+    "Intégration des nouveaux arrivants"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B2"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Talent Acquisition Specialist",
+      "entreprise": "Atlas Digital Services",
+      "secteur_activite": "ESN / Services numériques",
+      "date_debut_YYYY-MM": "2021-02",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Gestion de 25 à 30 postes ouverts en parallèle (développeurs Java/.NET, data engineers, DevOps). 90 recrutements en 2024 avec un délai moyen de 38 jours. Mise en place d'un vivier de candidats dans l'ATS et d'un programme de cooptation (30 % des embauches). Animation de 6 forums écoles par an.",
+      "citation_poste": "Talent Acquisition Specialist"
+    },
+    {
+      "poste": "Chargé de recrutement",
+      "entreprise": "Cabinet RecruTech Maroc",
+      "secteur_activite": "Cabinet de recrutement",
+      "date_debut_YYYY-MM": "2018-06",
+      "date_fin_YYYY-MM_ou_present": "2021-01",
+      "synthèse": "Recrutement de profils IT pour des clients banque, télécom et industrie. Rédaction des annonces, présélection téléphonique, présentation de 3 candidats par mission, suivi jusqu'à la période d'essai.",
+      "citation_poste": "Chargé de recrutement"
+    },
+    {
+      "poste": "Stagiaire RH",
+      "entreprise": "Banque du Détroit",
+      "secteur_activite": "Banque",
+      "date_debut_YYYY-MM": "2018-01",
+      "date_fin_YYYY-MM_ou_present": "2018-05",
+      "synthèse": "Appui au recrutement des conseillers de clientèle : tri de CV, planification des entretiens, mise à jour des tableaux de suivi.",
+      "citation_poste": "Stagiaire RH"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Diplôme de l'ENCG – option Ressources Humaines",
+      "etablissement": "ENCG Casablanca",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2018-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat Sciences Économiques",
+      "etablissement": "Lycée Ibn Khaldoun, Casablanca",
+      "date_debut_YYYY-MM": "2012-09",
+      "date_fin_YYYY-MM_ou_present": "2013-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

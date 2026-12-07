@@ -1,0 +1,66 @@
+{
+    "nom_complet": "WAIL BOUYMAJ",
+    "email": "wailbouymaj@gmail.com",
+    "telephone": "+212707141495",
+    "localisation": null,
+    "titre_poste": "SOFTWARE DEVELOPER",
+    "competences": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next",
+        "React Native",
+        "Git",
+        "Axios",
+        "Node",
+        "JQuery",
+        "MySql",
+        "GraphQL",
+        "PostgreSQL",
+        "Mongo",
+        "Express",
+        "Docker",
+        "Frontend",
+        "Backend",
+        "Full-Stack"
+    ],
+    "langues": [
+        {
+            "langue": "English",
+            "niveau": null
+        },
+        {
+            "langue": "French",
+            "niveau": null
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Full-Stack Developer",
+            "entreprise": "Gaming Area Kenitra",
+            "debut": "July 2021",
+            "fin": "December 2022",
+            "description": "Implemented Next.js for server-side rendering and client-side routing, reducing page loading times by 30% for an enhanced user experience. Designed the application with a mobile-first approach using Tailwind CSS, achieving a visually consistent and responsive UI, resulting in a 25% increase in user engagement across different devices. Utilized Sanity's API to dynamically fetch and display content, ensuring real-time updates without manual intervention, leading to a 20% improvement in content freshness and relevance."
+        },
+        {
+            "poste": "WordPress developer",
+            "entreprise": "Techno Drive",
+            "debut": "February 2019",
+            "fin": "March 2020",
+            "description": "Aligned website with brand using a responsive WordPress theme, customizing for a 20% boost in visual appeal. Efficiently transferred content to WordPress, resulting in a 15% speed increase and 25% lower bounce rates. Conducted focused training, reducing onboarding time by 30% and improving content creation efficiency by 25%."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Web development AS",
+            "etablissement": "Pigier technical school",
+            "annee": "2015-2017"
+        },
+        {
+            "diplome": "The complete 2021 web development bootcamp",
+            "etablissement": null,
+            "annee": "2021"
+        }
+    ],
+    "certifications": []
+}

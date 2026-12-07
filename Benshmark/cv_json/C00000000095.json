@@ -1,0 +1,64 @@
+{
+  "nom_complet": "Monica Reyes",
+  "email": "monica.reyes@example.net",
+  "telephone": "(602) 555-0165",
+  "localisation": "Phoenix, AZ",
+  "titre_poste": "HR Employee Relations Specialist",
+  "synthèse": "Dedicated and self-motivated professional providing support to business partners, skilled in tracking details, office management and following up with internal and external partners. Transferable skills in organization, teamwork, timekeeping/payroll and business writing.",
+  "competences": [
+    "ADP payroll system",
+    "Microsoft Office Suite (Word, Excel, Outlook, Publisher, PowerPoint)",
+    "Critical thinking",
+    "Conflict resolution",
+    "Leadership",
+    "Customer service",
+    "Human resource training",
+    "Business writing"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "HR Employee Relations Specialist",
+      "entreprise": null,
+      "secteur_activite": "Retail",
+      "date_debut_YYYY-MM": "2015-02",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Conducted investigations and resolutions of workplace issues from field employees and management. Partnered with managers and employees to ensure application of company policies, created and conducted training for hourly and salaried employees, supported the performance management process and researched and responded to unemployment claims.",
+      "citation_poste": "HR EMPLOYEE RELATIONS SPECIALIST"
+    },
+    {
+      "poste": "Store Operations Associate",
+      "entreprise": null,
+      "secteur_activite": "Retail",
+      "date_debut_YYYY-MM": "2014-02",
+      "date_fin_YYYY-MM_ou_present": "2015-02",
+      "synthèse": "Monitored inventory control, processed physical counts, handled shipping and receiving, investigated and resolved inventory discrepancies, processed customer trade-ins and returns and provided customer service.",
+      "citation_poste": "Store Operations Associate"
+    },
+    {
+      "poste": "Clerical/Staff Associate IV",
+      "entreprise": null,
+      "secteur_activite": "Telecommunications",
+      "date_debut_YYYY-MM": "2001-01",
+      "date_fin_YYYY-MM_ou_present": "2013-01",
+      "synthèse": "Verified and updated business listings in a database using setup forms, reviewed directory listing reports for accuracy, corrected discrepancies between written orders and the database system, input payroll data, trained new hires and created policy and procedure manuals.",
+      "citation_poste": "Clerical/Staff Associate IV"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Bachelor of Science in Network Information & Technology Administration",
+      "etablissement": "Eastern Michigan University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "MBA in Management",
+      "etablissement": "Davenport University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    }
+  ]
+}

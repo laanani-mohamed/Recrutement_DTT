@@ -1,0 +1,75 @@
+{
+  "nom_complet": "Linda Hargrove",
+  "email": "linda.hargrove@example.org",
+  "telephone": "(615) 555-0179",
+  "localisation": "Nashville, TN",
+  "titre_poste": "Teacher",
+  "synthèse": "Early childhood teacher with nearly two decades of classroom experience who develops curriculum around children's biological, cognitive and socio-emotional development, with a Master of Science in Instructional Leadership in Early Childhood Education.",
+  "competences": [
+    "Excellent communication",
+    "Parent-teacher conferences",
+    "Conflict resolution",
+    "Critical thinking",
+    "Instructional design",
+    "Lesson planning",
+    "Teaching",
+    "Time management",
+    "Problem solving",
+    "Classroom management"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Teacher",
+      "entreprise": null,
+      "secteur_activite": "Education",
+      "date_debut_YYYY-MM": "2004-08",
+      "date_fin_YYYY-MM_ou_present": "2014-03",
+      "synthèse": "Developed curriculum with a child's biological, cognitive and socio-emotional processes in mind, committed to the healthy maturation of every child.",
+      "citation_poste": "Teacher"
+    },
+    {
+      "poste": "Teacher",
+      "entreprise": null,
+      "secteur_activite": "Education",
+      "date_debut_YYYY-MM": "2002-08",
+      "date_fin_YYYY-MM_ou_present": "2004-06",
+      "synthèse": "Coordinated parent-teacher conferences, planned and implemented creative lessons following district, state and federal guidelines, observed and evaluated students' performance, behavior and social development, and filed classroom paperwork.",
+      "citation_poste": "Teacher"
+    },
+    {
+      "poste": "Teacher",
+      "entreprise": null,
+      "secteur_activite": "Education",
+      "date_debut_YYYY-MM": "1997-08",
+      "date_fin_YYYY-MM_ou_present": "2002-06",
+      "synthèse": "Established daily routines, gave one-on-one attention while keeping focus on the group, identified signs of emotional and developmental problems and monitored students' educational progress with individual charts and files.",
+      "citation_poste": "Teacher"
+    },
+    {
+      "poste": "Teacher",
+      "entreprise": null,
+      "secteur_activite": "Education",
+      "date_debut_YYYY-MM": "1996-08",
+      "date_fin_YYYY-MM_ou_present": "1997-06",
+      "synthèse": "Fostered reasoning and problem solving through active exploration games, worked with an interdisciplinary team to evaluate children's progress, wrote assessments of student performance and organized monthly parent support group meetings.",
+      "citation_poste": "Teacher"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Science in Instructional Leadership, Early Childhood Education",
+      "etablissement": "Tennessee Technical University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2008",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Science in Early Childhood Education",
+      "etablissement": "Georgia Southwestern University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "1996",
+      "status_realisation": "termine"
+    }
+  ]
+}

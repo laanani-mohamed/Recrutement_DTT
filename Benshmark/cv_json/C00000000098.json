@@ -1,0 +1,47 @@
+{
+  "nom_complet": "Patricia Nolan",
+  "email": "patricia.nolan@example.net",
+  "telephone": "(813) 555-0186",
+  "localisation": "Tampa, FL",
+  "titre_poste": "Healthcare Associate",
+  "synthèse": "Energetic, results-driven healthcare associate working effectively independently and in teams in fast-paced environments, with medical and healthcare knowledge and a BBA in Healthcare Management.",
+  "competences": [
+    "EPIC",
+    "Microsoft Office Suite",
+    "Healthcare systems",
+    "Insurance and billing",
+    "Scheduling",
+    "Health and medical records",
+    "Research",
+    "Reports",
+    "Databases",
+    "Data analysis",
+    "Regulatory compliance",
+    "Patient care support",
+    "Project management",
+    "Risk management",
+    "Time management",
+    "Teamwork"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Healthcare Associate",
+      "entreprise": null,
+      "secteur_activite": "Healthcare",
+      "date_debut_YYYY-MM": "2002-02",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Supports day-to-day hospital unit operations: patient scheduling and discharge, coordinating admission packages, arranging transportation, completing unit work orders, maintaining inventory and preparing the patient unit census. Maintains files, documents, databases and records, and monitors individual performance to ensure high levels of patient service and quality. Recognized by management for anticipating problems and delivering results.",
+      "citation_poste": "Healthcare Associate"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "BBA in Healthcare Management (healthcare finance, risk management, information systems, ethics, policy making)",
+      "etablissement": "American InterContinental University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    }
+  ]
+}

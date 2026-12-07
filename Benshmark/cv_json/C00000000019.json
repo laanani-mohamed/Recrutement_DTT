@@ -1,0 +1,77 @@
+{
+  "nom_complet": "PRÉNOM NOM",
+  "email": "info@cvexemple.com",
+  "telephone": null,
+  "localisation": null,
+  "titre_poste": "Titre du poste recherché",
+  "synthèse": null,
+  "competences": [
+    "Ms office",
+    "Photoshop",
+    "Illustrator",
+    "Wordpress",
+    "Management",
+    "Leadership",
+    "Sérieuse",
+    "Créativité"
+  ],
+  "langues": [
+    {
+      "langue": "Anglais",
+      "niveau": null
+    },
+    {
+      "langue": "Espagnol",
+      "niveau": null
+    },
+    {
+      "langue": "Allemand",
+      "niveau": null
+    }
+  ],
+  "experience": [
+    {
+      "poste": "POSTE OCCUPÉ",
+      "entreprise": "NOM ENTREPRISE",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Décrivez ici les fonctions que vous avez occupé pour ce poste. Décrivez également vos missions et les résultats que vous avez obtenu.",
+      "citation_poste": "POSTE OCCUPÉ"
+    },
+    {
+      "poste": "POSTE OCCUPÉ",
+      "entreprise": "NOM ENTREPRISE",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Décrivez ici les fonctions que vous avez occupé pour ce poste. Décrivez également vos missions et les résultats que vous avez obtenu.",
+      "citation_poste": "POSTE OCCUPÉ"
+    },
+    {
+      "poste": "POSTE OCCUPÉ",
+      "entreprise": "NOM ENTREPRISE",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Décrivez ici les fonctions que vous avez occupé pour ce poste. Décrivez également vos missions et les résultats que vous avez obtenu.",
+      "citation_poste": "POSTE OCCUPÉ"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "DIPLOME",
+      "etablissement": "NOM DE L'UNIVERSITÉ OU ÉCOLE",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "autre"
+    },
+    {
+      "diplome": "DIPLOME",
+      "etablissement": "NOM DE L'UNIVERSITÉ OU ÉCOLE",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "autre"
+    }
+  ]
+}

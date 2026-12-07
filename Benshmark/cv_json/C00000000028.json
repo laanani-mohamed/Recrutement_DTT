@@ -1,0 +1,64 @@
+{
+  "nom_complet": "Prénom NOM",
+  "email": "prenom.nom@mail.com",
+  "telephone": "06 06 06 06 06",
+  "localisation": "Lyon, France",
+  "titre_poste": null,
+  "synthèse": null,
+  "competences": [
+    "Word",
+    "Photoshop",
+    "Excel",
+    "PowerPoint"
+  ],
+  "langues": [
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Allemand",
+      "niveau": "Intermédiaire"
+    },
+    {
+      "langue": "Espagnol",
+      "niveau": "Débutant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Bénévolat",
+      "entreprise": "Banque Alimentaire",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-09",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Accompagnement des personnes en situation précaire, soutien moral, conseil et aide alimentaire. Participation à des rencontres en milieu scolaire pour sensibiliser à la précarité, à la solidarité et au monde associatif. Réalisation du suivi des bénéficiaires, inventaire des stocks de denrées alimentaires et distribution auprès des personnes demandeuses.",
+      "citation_poste": "Bénévolat"
+    },
+    {
+      "poste": "Serveur",
+      "entreprise": "Pizzeria",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-07",
+      "date_fin_YYYY-MM_ou_present": "2021-08",
+      "synthèse": "Préparation des salles et mise en place des tables. Accueil des clients, prise des commande, service à table et encaissement. Débarrassage et nettoyage des tables. Travail en équipe et gestion du stress pendant les rushs.",
+      "citation_poste": "Serveur"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Licence de philosophie",
+      "etablissement": "Université Lyon II",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat littéraire",
+      "etablissement": "Lycée Edouard Herriot",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "status_realisation": "termine"
+    }
+  ]
+}

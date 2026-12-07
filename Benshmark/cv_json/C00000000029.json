@@ -1,0 +1,96 @@
+{
+  "nom_complet": "YOUNESS ELHALLAOUI",
+  "email": "youness.hallaoui18@gmail.com",
+  "telephone": "+212653394653",
+  "localisation": "348 bloc 5 ijanan de Safi",
+  "titre_poste": "Étudiant en génie informatique",
+  "synthèse": null,
+  "competences": [
+    "Frontend développement: Angular, Nextjs, React, HTML/CSS",
+    "Backend développement: SpringBoot, Django, Express",
+    "Gestion de Base de données : Mysql, MongoDb",
+    "Langages de programmation: Java, JavaScript,Typescript, Python,"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Native"
+    },
+    {
+      "langue": "Francais",
+      "niveau": "Bien"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Assez bien"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage PFA",
+      "entreprise": "Ztechengineering",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-09",
+      "synthèse": "Tâche réalisée : Création d'une application web de commerce électronique (le fete Aid Adha). Technologies utilisées : MERN stack (Mongodb, expressjs, react js et node js)",
+      "citation_poste": "Stage PFA"
+    },
+    {
+      "poste": "Stage PFE",
+      "entreprise": "Service d’informatique (EST SAFI)",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-09",
+      "synthèse": "Tâche réalisée: Application web pour la détection des maladies. Technologies utilisées : MEAN stack ,python, Deep Learning et Machine Lesrning",
+      "citation_poste": "Stage PFE"
+    },
+    {
+      "poste": "Stage PFE",
+      "entreprise": "Service d’informatique (EST SAFI)",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-03",
+      "date_fin_YYYY-MM_ou_present": "2021-05",
+      "synthèse": "Tâche réalisée : Création d'une application pour la détection des panneaux routiers. Technologies utilisées : Python, Machine Learning, Deep learning",
+      "citation_poste": "Stage PFE"
+    },
+    {
+      "poste": "Stage initiative",
+      "entreprise": "Tribunal de 1ere instance Safi",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020-03",
+      "date_fin_YYYY-MM_ou_present": "2020-05",
+      "synthèse": "Tâche réalisée : Création d'une application web de gestion des stagiaires. Technologies utilisées : HTML/CSS Javascript, Jquery et SQL",
+      "citation_poste": "Stage initiative"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Formation en cours - Filière : Génie Informatique",
+      "etablissement": "Ecole nationale des sciences appliquées (ENSAS)",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2023",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "License professionnel - Filière : Métier informatique",
+      "etablissement": "Ecole supérieur de technologie de Safi (ESTS)",
+      "date_debut_YYYY-MM": "2020",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Diplôme universitaire de technologie (DUT) - Filière : Genie informatique",
+      "etablissement": "Ecole supérieur de technologie de Safi (ESTS)",
+      "date_debut_YYYY-MM": "2017",
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat - Filière : Science physique",
+      "etablissement": "Lycée Fkih kanouni",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2017-07",
+      "status_realisation": "termine"
+    }
+  ]
+}

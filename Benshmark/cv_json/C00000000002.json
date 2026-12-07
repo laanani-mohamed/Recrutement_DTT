@@ -1,0 +1,147 @@
+{
+  "nom_complet": "WISSAL AMMINE",
+  "email": "wissal.ammine@gmail.com",
+  "telephone": "+212661605924",
+  "localisation": null,
+  "titre_poste": "Data Scientist spécialisé en NLP & LLM",
+  "synthèse": null,
+  "competences": [
+    "Python",
+    "R",
+    "Scikit-learn",
+    "Pandas",
+    "NumPy",
+    "TensorFlow",
+    "Keras",
+    "CNN",
+    "YOLO",
+    "ResNet",
+    "LLaMA",
+    "SQL Server",
+    "MySQL",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "JQuery",
+    "JSON",
+    "PHP",
+    "Bootstrap",
+    "Laravel",
+    "Streamlit",
+    "Flask",
+    "Hadoop",
+    "Power BI",
+    "Tableau",
+    "Matplotlib",
+    "Seaborn"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue Maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Bon niveau"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "AI Engineer (CDI)",
+      "entreprise": "Qalqul Engine, Casablanca",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2025-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Développement et déploiement de systèmes LLM métiers en production (RAG, OCR). Automatisation des processus : TVA (PDF/Excel), GED intelligente, dashboards décisionnels. Intégration de chatbot métier connecté à ERP (Sage X3). Conception de solutions IA pour gestion de CV, documents et analyse de données.",
+      "citation_poste": "AI Engineer (CDI)"
+    },
+    {
+      "poste": "Stage PFE – ChatBot Docteur Cancer du sein",
+      "entreprise": "Qalqul Engine, Casablanca",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2025-02",
+      "date_fin_YYYY-MM_ou_present": "2025-06",
+      "synthèse": "Développement d’un assistant médical virtuel pour le cancer du sein. Analyse d’images mammographiques et IRM + expertise conversationnelle intégrée.",
+      "citation_poste": "Stage PFE – ChatBot Docteur Cancer du sein"
+    },
+    {
+      "poste": "Stage – Développement d'un Chatbot IA pour le secteur de l'Assurance",
+      "entreprise": "Qalqul Engine, Casablanca",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2024-08",
+      "date_fin_YYYY-MM_ou_present": "2025-01",
+      "synthèse": "Création d’un chatbot intelligent pour répondre aux questions clients en temps réel. Intégration LLM OpenAI et modèle local adaptatif.",
+      "citation_poste": "Stage – Développement d'un Chatbot IA pour le secteur de l'Assurance"
+    },
+    {
+      "poste": "Stage – OCR pour Texte Manuscrit dans le secteur de l'Assurance",
+      "entreprise": "Qalqul Engine, Casablanca",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2024-06",
+      "date_fin_YYYY-MM_ou_present": "2024-07",
+      "synthèse": "Développement d’un système OCR pour numériser et traiter des documents manuscrits.",
+      "citation_poste": "Stage – OCR pour Texte Manuscrit dans le secteur de l'Assurance"
+    },
+    {
+      "poste": "Stage – Trésorerie Générale du Royaume",
+      "entreprise": "Trésorerie Générale du Royaume, Ouezzane",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "synthèse": "Découverte des processus financiers et gestion administrative.",
+      "citation_poste": "Stage – Trésorerie Générale du Royaume"
+    },
+    {
+      "poste": "Stage PFE – Conception et Développement d’un Job PDI",
+      "entreprise": "LYDEC, Casablanca",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-04",
+      "date_fin_YYYY-MM_ou_present": "2023-06",
+      "synthèse": "Conception et développement d’un job PDI pour automatiser la génération de rapports.",
+      "citation_poste": "Stage PFE – Conception et Développement d’un Job PDI"
+    },
+    {
+      "poste": "Stage PFE – Développement d’une application Web de gestion de congés",
+      "entreprise": "Entreprise EL HALLOUI , Ouezzane",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-03",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Développement d’une application web pour gérer demandes de congés et approbations.",
+      "citation_poste": "Stage PFE – Développement d’une application Web de gestion de congés"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master, Data science et Intelligence Artificielle",
+      "etablissement": "École d’ingénieur-Université Mundiapolis, Casablanca",
+      "date_debut_YYYY-MM": "2023",
+      "date_fin_YYYY-MM_ou_present": "2025",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence professionnelle , Informatique Appliquée",
+      "etablissement": "École d’ingénieur-Université Mundiapolis, Casablanca",
+      "date_debut_YYYY-MM": "2022",
+      "date_fin_YYYY-MM_ou_present": "2023",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bac+2, Développement Informatique et Multimédia",
+      "etablissement": "OFFPT, Ouezzane",
+      "date_debut_YYYY-MM": "2020",
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat, Science Physique",
+      "etablissement": "Lycée Ibn Zohr, Ouezzane",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    }
+  ]
+}

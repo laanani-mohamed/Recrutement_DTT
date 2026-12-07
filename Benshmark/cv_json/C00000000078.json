@@ -1,0 +1,79 @@
+{
+  "nom_complet": "Nadia Haddad",
+  "email": "nadia.haddad@example.com",
+  "telephone": "06 39 98 46 19",
+  "localisation": "Paris (75016)",
+  "titre_poste": "Analyste Fusions-Acquisitions",
+  "synthèse": "Analyste en banque d'affaires boutique (small & mid cap). 3 ans d'expérience sur des opérations de cession, d'acquisition et de LBO de 20 à 250 M€.",
+  "competences": [
+    "Fusions-acquisitions",
+    "Modélisation financière (LBO, DCF, comparables)",
+    "Due diligence financière",
+    "Rédaction de teasers et de mémorandums d'information",
+    "Valorisation",
+    "Capital IQ",
+    "Pitchbook",
+    "Excel avancé",
+    "PowerPoint",
+    "Coordination de data room"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Arabe",
+      "niveau": "Courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Analyste M&A",
+      "entreprise": "Delcourt Finance",
+      "secteur_activite": "Banque d'affaires",
+      "date_debut_YYYY-MM": "2023-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Participation à 7 mandats (3 cessions, 2 acquisitions, 2 levées de dette) dans l'industrie et les services : modélisation, valorisation, rédaction de teasers et de CIM, gestion de la data room, préparation de réunions avec des fonds de private equity. Deux closings en 2025.",
+      "citation_poste": "Analyste M&A"
+    },
+    {
+      "poste": "Stagiaire M&A",
+      "entreprise": "Delcourt Finance",
+      "secteur_activite": "Banque d'affaires",
+      "date_debut_YYYY-MM": "2023-01",
+      "date_fin_YYYY-MM_ou_present": "2023-06",
+      "synthèse": "Construction de listes d'acquéreurs potentiels, analyse de transactions comparables, mises à jour de modèles.",
+      "citation_poste": "Stagiaire M&A"
+    },
+    {
+      "poste": "Stagiaire en finance d'entreprise",
+      "entreprise": "Cabinet Avanti Transaction Services",
+      "secteur_activite": "Conseil financier",
+      "date_debut_YYYY-MM": "2022-06",
+      "date_fin_YYYY-MM_ou_present": "2022-08",
+      "synthèse": "Appui sur une mission de due diligence financière (retraitement de l'EBITDA et analyse du BFR).",
+      "citation_poste": "Stagiaire en finance d'entreprise"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master 2 Finance d'entreprise et ingénierie financière",
+      "etablissement": "ESCP Business School",
+      "date_debut_YYYY-MM": "2021-09",
+      "date_fin_YYYY-MM_ou_present": "2023-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Classes préparatoires économiques et commerciales",
+      "etablissement": "Lycée Henri IV, Paris",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "2021-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

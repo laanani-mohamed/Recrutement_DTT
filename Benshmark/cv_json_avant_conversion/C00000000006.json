@@ -1,0 +1,60 @@
+{
+    "nom_complet": "Oumaima fekih",
+    "email": "fekihoumaima44@gmail.com",
+    "telephone": "95003253",
+    "localisation": null,
+    "titre_poste": "Stage de fin d'études recherché",
+    "competences": [
+        "Langages de programmation: C, C++, C#, Java, Python, PHP, JavaScript",
+        "Framework web: ReactJs, NodeJs, ExpressJs, Symfony, Spring Boot",
+        "Framework mobile: Flutter",
+        "Base de données: SQL, MySQL, NoSQL",
+        "Autres: Git, UML, Scrum"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "maternelle"
+        },
+        {
+            "langue": "Français",
+            "niveau": "courant"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "courant"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "SSH Engineering | Stage technicien",
+            "entreprise": "SSH Engineering",
+            "debut": "Juillet 2021",
+            "fin": null,
+            "description": "J'ai été chargée de développer un site vitrine d'un nouveau projet « TAXIORA TAB » avec deux chauffeurs propriétaires de taxis qui présente les fonctionnements et les caractéristiques d'un taximètre. Technologies: ReactJs, Express, MongoDB, Nodemailer."
+        },
+        {
+            "poste": "SWATEK | Stage ouvrier",
+            "entreprise": "SWATEK",
+            "debut": "Juillet 2020",
+            "fin": null,
+            "description": "J'ai été chargée de développer une plateforme web de la société qui se compose en deux parties back office qui permet de gérer les composants du site ainsi les contacts et les commentaires en temps réel et front office qui représente les informations descriptives sur le fonctionnement de la société. Technologies: ReactJs, Redux, MongoDB, Material-ui."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Cycle d'ingénieur en génie logiciel",
+            "etablissement": "ISSAT SOUSSE",
+            "annee": "2018 – 2019"
+        },
+        {
+            "diplome": "Baccalauréat mathématiques avec 'mention très bien'",
+            "etablissement": "Lycée abou kacem chebbi chebba mahdia",
+            "annee": "2017 – 2018"
+        }
+    ],
+    "certifications": [
+        "Certificat d'accomplissement de 36H d'une formation complète en ReactJs",
+        "Certificat d'accomplissement de 26H d'une formation complète en NodeJS"
+    ]
+}

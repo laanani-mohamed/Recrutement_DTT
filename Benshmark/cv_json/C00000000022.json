@@ -1,0 +1,43 @@
+{
+  "nom_complet": "SID HATTAB",
+  "email": "HATTABSID7@GMAIL.COM",
+  "telephone": "+213758095207",
+  "localisation": "1 Parc de Lafarre de Tassigny, 92400, COURBEVOIE",
+  "titre_poste": "DIRECTEUR COMMERCIAL GRANDS COMPTES",
+  "synthèse": null,
+  "competences": [
+    "Sens des responsabilités",
+    "Capacité d'analyse",
+    "Management d'équipes commerciales",
+    "Gestion des clients grands comptes",
+    "Elaboration d'une stratégie commerciale",
+    "Aisance relationnelle",
+    "Diplomatie",
+    "Développement d'offres commerciales",
+    "Stratégies commerciales",
+    "Négociations complexes",
+    "Présentations et propositions"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Directeur commercial",
+      "entreprise": "ZIEGLER ALGERIE",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2010-10",
+      "date_fin_YYYY-MM_ou_present": "2019-11",
+      "synthèse": "Apport de nouveaux contrat dans l'industrie pétrolière (pipe) • Contrat à hauteur de 4 mil de dollars en Algérie • Pilotage du déploiement des opérations de promotion, incluant la supervision des campagnes d'information à destinations des équipes commerciales, le suivi des chiffres de vente une fois l'opération lancée. • Pilotage du projet • Encadrement d'une équipe de 45 personnes via un management de proximité, définition de leurs planning et de leurs objectif, • Mise en place d'initiatives stratégiques fondées sur les objectifs de l'entreprise et visant à optimiser la croissance de cette dernière. • Dédouanement de bateaux de JIEL, Skidda , acheminement de pipe à Hassi Messaoud. • Entreposage de la marchandise. • Gerant un flux transports de 90 semi remorque jour.",
+      "citation_poste": "Directeur commercial"
+    },
+    {
+      "poste": "Directeur commercial",
+      "entreprise": "ZIEGLER",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2010-10",
+      "date_fin_YYYY-MM_ou_present": "2012-09",
+      "synthèse": "Mise en place d'initiatives stratégiques fondées sur les objectifs de l'entreprise et visant à optimiser la croissance de cette dernière.",
+      "citation_poste": "Directeur commercial"
+    }
+  ],
+  "formation": []
+}

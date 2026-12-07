@@ -1,0 +1,75 @@
+{
+  "nom_complet": "Michael Tran",
+  "email": "michael.tran@example.org",
+  "telephone": "+1 416 555 0190",
+  "localisation": "Toronto, ON",
+  "titre_poste": "Staff Accountant – Accounts Payable",
+  "synthèse": "Staff accountant with 4 years of experience in accounts payable and general ledger accounting for a mid-sized manufacturer. Completing the CPA professional program.",
+  "competences": [
+    "Accounts payable",
+    "Three-way matching",
+    "General ledger",
+    "Bank and credit card reconciliations",
+    "HST filing",
+    "Month-end close",
+    "QuickBooks Enterprise",
+    "NetSuite",
+    "Excel",
+    "Vendor relations"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Native"
+    },
+    {
+      "langue": "Vietnamese",
+      "niveau": "Conversational"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Staff Accountant",
+      "entreprise": "Lakeshore Fabrication Inc.",
+      "secteur_activite": "Manufacturing",
+      "date_debut_YYYY-MM": "2022-08",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Process and review approx. 1,100 vendor invoices per month with three-way matching, run weekly payment batches, reconcile 5 bank accounts and post accruals and prepaid amortisation. Support the monthly close and the annual review engagement; moved AP approvals into NetSuite workflows.",
+      "citation_poste": "Staff Accountant"
+    },
+    {
+      "poste": "Accounts Payable Clerk",
+      "entreprise": "Lakeshore Fabrication Inc.",
+      "secteur_activite": "Manufacturing",
+      "date_debut_YYYY-MM": "2021-01",
+      "date_fin_YYYY-MM_ou_present": "2022-07",
+      "synthèse": "Coded and entered invoices, resolved vendor queries, prepared expense report audits and filed supporting documents.",
+      "citation_poste": "Accounts Payable Clerk"
+    },
+    {
+      "poste": "Bookkeeping Co-op Student",
+      "entreprise": "Greenfield Property Management",
+      "secteur_activite": "Real estate",
+      "date_debut_YYYY-MM": "2019-05",
+      "date_fin_YYYY-MM_ou_present": "2019-12",
+      "synthèse": "Entered rent receipts and expenses, reconciled bank statements and prepared owner statements.",
+      "citation_poste": "Bookkeeping Co-op Student"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "CPA Professional Education Program (PEP)",
+      "etablissement": "CPA Ontario",
+      "date_debut_YYYY-MM": "2023-09",
+      "date_fin_YYYY-MM_ou_present": "2026-12",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Bachelor of Business Administration – Accounting",
+      "etablissement": "Toronto Metropolitan University",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2020-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

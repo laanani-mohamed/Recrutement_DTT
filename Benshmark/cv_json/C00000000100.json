@@ -1,0 +1,101 @@
+{
+  "nom_complet": "Neha Deshmukh",
+  "email": "neha.deshmukh@example.org",
+  "telephone": "(302) 555-0100",
+  "localisation": "Wilmington, DE",
+  "titre_poste": "Investment Accountant",
+  "synthèse": "Investment accounting professional reconciling mutual fund accounts, with an MBA in Finance and earlier experience in AML compliance and clinical microbiology. Proficient in Excel (pivot tables, macros, lookups), Business Objects and fund accounting platforms; finance coursework included regression analysis of portfolio returns.",
+  "competences": [
+    "MS Excel",
+    "Pivot tables",
+    "Macros",
+    "V-lookup",
+    "MS Word",
+    "PowerPoint",
+    "Outlook",
+    "Business Objects",
+    "Lombardi",
+    "Eagle accounting system",
+    "PEGA",
+    "DRAS",
+    "Workbench",
+    "Account reconciliation",
+    "Variance analysis",
+    "Analytical thinking",
+    "Complex problem solving",
+    "Research",
+    "Time management"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": null
+    },
+    {
+      "langue": "Marathi",
+      "niveau": null
+    },
+    {
+      "langue": "Hindi",
+      "niveau": null
+    },
+    {
+      "langue": "Gujarati",
+      "niveau": null
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Investment Accountant",
+      "entreprise": null,
+      "secteur_activite": "Asset servicing",
+      "date_debut_YYYY-MM": "2012-10",
+      "date_fin_YYYY-MM_ou_present": "2015-11",
+      "synthèse": "Reconciled mutual fund accounts with the custodian and resolved differences in cash, currency and positions using Eagle, Business Objects, Lombardi and Workbench reports. Conducted weekly client meetings, ran daily reports for fund accountants, trained and oversaw an offshore team, and tested platform migration between systems. Received special achievement awards for performance.",
+      "citation_poste": "Investment Accountant"
+    },
+    {
+      "poste": "AML Compliance Officer",
+      "entreprise": null,
+      "secteur_activite": "Banking",
+      "date_debut_YYYY-MM": "2011-11",
+      "date_fin_YYYY-MM_ou_present": "2012-03",
+      "synthèse": "Audited customer bank accounts, performed quality assurance reviews on customer information, reconciled results on spreadsheets and performed background searches on clients.",
+      "citation_poste": "AML Compliance Officer"
+    },
+    {
+      "poste": "Finance projects (university)",
+      "entreprise": null,
+      "secteur_activite": "Academic",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Group simulation of a $1,000,000 investment portfolio: allocated stocks by minimizing the coefficient of variation, graphed daily returns and performed regression analysis on weekly returns. Case analysis testing a price momentum strategy on the US stock market, building best and worst outlook portfolios and comparing them with the S&P 500.",
+      "citation_poste": "Finance Projects"
+    },
+    {
+      "poste": "Medical Technologist",
+      "entreprise": null,
+      "secteur_activite": "Healthcare laboratory",
+      "date_debut_YYYY-MM": "2008-07",
+      "date_fin_YYYY-MM_ou_present": "2012-03",
+      "synthèse": "Clinical microbiology: ordering, processing, plating and culturing patient specimens, performing rapid and confirmatory tests to identify organisms, reading Gram stain slides and running quality control on instruments.",
+      "citation_poste": "Medical Technologist"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Business Administration in Finance",
+      "etablissement": "University of Delaware",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2011",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Science in Medical Technology",
+      "etablissement": "University of Delaware",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2008",
+      "status_realisation": "termine"
+    }
+  ]
+}

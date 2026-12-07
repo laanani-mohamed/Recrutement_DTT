@@ -1,0 +1,39 @@
+{
+    "nom_complet": "SID HATTAB",
+    "email": "HATTABSID7@GMAIL.COM",
+    "telephone": "+213758095207",
+    "localisation": "1 Parc de Lafarre de Tassigny, 92400, COURBEVOIE",
+    "titre_poste": "DIRECTEUR COMMERCIAL GRANDS COMPTES",
+    "competences": [
+        "Sens des responsabilités",
+        "Capacité d'analyse",
+        "Management d'équipes commerciales",
+        "Gestion des clients grands comptes",
+        "Elaboration d'une stratégie commerciale",
+        "Aisance relationnelle",
+        "Diplomatie",
+        "Développement d'offres commerciales",
+        "Stratégies commerciales",
+        "Négociations complexes",
+        "Présentations et propositions"
+    ],
+    "langues": [],
+    "experience": [
+        {
+            "poste": "Directeur commercial",
+            "entreprise": "ZIEGLER ALGERIE",
+            "debut": "10/2010",
+            "fin": "11/2019",
+            "description": "Apport de nouveaux contrat dans l'industrie pétrolière (pipe) • Contrat à hauteur de 4 mil de dollars en Algérie • Pilotage du déploiement des opérations de promotion, incluant la supervision des campagnes d'information à destinations des équipes commerciales, le suivi des chiffres de vente une fois l'opération lancée. • Pilotage du projet • Encadrement d'une équipe de 45 personnes via un management de proximité, définition de leurs planning et de leurs objectif, • Mise en place d'initiatives stratégiques fondées sur les objectifs de l'entreprise et visant à optimiser la croissance de cette dernière. • Dédouanement de bateaux de JIEL, Skidda , acheminement de pipe à Hassi Messaoud. • Entreposage de la marchandise. • Gerant un flux transports de 90 semi remorque jour."
+        },
+        {
+            "poste": "Directeur commercial",
+            "entreprise": "ZIEGLER",
+            "debut": "10/2010",
+            "fin": "09/2012",
+            "description": "Mise en place d'initiatives stratégiques fondées sur les objectifs de l'entreprise et visant à optimiser la croissance de cette dernière."
+        }
+    ],
+    "formation": [],
+    "certifications": []
+}

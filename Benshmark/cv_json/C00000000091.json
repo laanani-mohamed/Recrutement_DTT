@@ -1,0 +1,104 @@
+{
+  "nom_complet": "Steven Kowalczyk",
+  "email": "steven.kowalczyk@example.org",
+  "telephone": "(412) 555-0137",
+  "localisation": "Pittsburgh, PA",
+  "titre_poste": "Consultant",
+  "synthèse": "Consultant for a digital analytics software company supporting Fortune 500 clients through product implementations, technical problem solving and custom automation tools. Earlier career as controller, internal auditor and accountant in finance, automating reporting and accounting processes with SQL, VBA and Excel. Holds an MBA and a CPA.",
+  "competences": [
+    "Visual Basic",
+    "HTML",
+    "JavaScript",
+    "SQL",
+    "XML",
+    "Python",
+    "MVC",
+    "FileMaker",
+    "PHP",
+    "Advanced Excel",
+    "SiteCatalyst",
+    "Relational databases",
+    "Process reengineering",
+    "Systems integration",
+    "Data migration",
+    "Reporting and automation",
+    "Customer relations",
+    "Staff management",
+    "Salesforce.com",
+    "Oracle",
+    "VBA",
+    "QuickBooks",
+    "MS Access"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Consultant",
+      "entreprise": null,
+      "secteur_activite": "Digital analytics software",
+      "date_debut_YYYY-MM": "2010-01",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Supports simultaneous client consulting engagements: product implementations, technical problem solving and ad hoc requests for Fortune 500 clients. Designed and coded custom tools to automate client campaign creation, management and deployment, improving campaign management efficiency by 60% on average and increasing services revenue by 15%. Product expert for web analytics products during acquisition integrations. Supported EMEA clients with implementations and training.",
+      "citation_poste": "Consultant"
+    },
+    {
+      "poste": "Controller",
+      "entreprise": null,
+      "secteur_activite": "Medical coding",
+      "date_debut_YYYY-MM": "2008-01",
+      "date_fin_YYYY-MM_ou_present": "2010-01",
+      "synthèse": "Oversaw all financial functions: audits, monthly statements, cash flow, debt and equity management and forecasts. Automated month-end processes, cutting the close from 15 days to 3 days and reducing G&A cost by 40% annually. Developed a proprietary operational system combining CRM, inventory, financial management, sales and fulfillment with QuickBooks integration.",
+      "citation_poste": "Controller"
+    },
+    {
+      "poste": "Controller",
+      "entreprise": null,
+      "secteur_activite": "Electronic medical records",
+      "date_debut_YYYY-MM": "2007-01",
+      "date_fin_YYYY-MM_ou_present": "2008-01",
+      "synthèse": "Managed financial health, billing, budgeting and forecasting; used Salesforce.com, Oracle, SQL, VBA and Excel to process transactions and report company metrics. Increased customer retention by 54% by monitoring customer usage trends and implemented Salesforce.com.",
+      "citation_poste": "Controller"
+    },
+    {
+      "poste": "Internal Auditor",
+      "entreprise": null,
+      "secteur_activite": "Payment processing",
+      "date_debut_YYYY-MM": "2006-01",
+      "date_fin_YYYY-MM_ou_present": "2007-01",
+      "synthèse": "Monitored and tested financial and IT systems, controls and processes for SOX, COSO and COBIT compliance using HTML, ODBC, VBA, XML and Excel. Automated customer applications, decreasing sales overhead by 15% per year.",
+      "citation_poste": "Internal Auditor"
+    },
+    {
+      "poste": "Accountant",
+      "entreprise": null,
+      "secteur_activite": "Brokerage",
+      "date_debut_YYYY-MM": "2005-01",
+      "date_fin_YYYY-MM_ou_present": "2006-01",
+      "synthèse": "Calculated weekly commissions and managed accounts payable and receivable. Automated commission calculation from 4 days to minutes by integrating existing systems with SQL and built an MS Access system replacing individual spreadsheets.",
+      "citation_poste": "Accountant"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Business Administration",
+      "etablissement": "Westminster College, Gore School of Business",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor in Accounting",
+      "etablissement": "University of Utah, David Eccles School of Business",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Certified Public Accountant (CPA)",
+      "etablissement": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    }
+  ]
+}

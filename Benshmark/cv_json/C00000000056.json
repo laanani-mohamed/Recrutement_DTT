@@ -1,0 +1,86 @@
+{
+  "nom_complet": "Inès Lambert",
+  "email": "ines.lambert@example.net",
+  "telephone": "06 39 98 92 33",
+  "localisation": "Villeneuve-d'Ascq (59650)",
+  "titre_poste": "Assistante RH en alternance",
+  "synthèse": "Étudiante en licence professionnelle RH en alternance, à la recherche d'un CDI en administration du personnel et recrutement à partir de septembre 2027.",
+  "competences": [
+    "Administration du personnel",
+    "Contrats de travail",
+    "DPAE",
+    "Notions de paie (DSN)",
+    "Onboarding",
+    "Lucca",
+    "Excel",
+    "Word",
+    "Accueil téléphonique",
+    "Discrétion"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B2"
+    },
+    {
+      "langue": "Espagnol",
+      "niveau": "Notions"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Assistante RH en alternance",
+      "entreprise": "Mutuelle Nord-Atlantique",
+      "secteur_activite": "Assurance / Mutuelle",
+      "date_debut_YYYY-MM": "2026-09",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Gestion des dossiers d'entrée et de sortie du personnel (120 salariés), rédaction des contrats et avenants, suivi des absences, préparation des éléments de paie, organisation de la journée d'accueil des nouveaux arrivants.",
+      "citation_poste": "Assistante RH en alternance"
+    },
+    {
+      "poste": "Stagiaire RH",
+      "entreprise": "Filatures Delcourt",
+      "secteur_activite": "Industrie textile",
+      "date_debut_YYYY-MM": "2025-05",
+      "date_fin_YYYY-MM_ou_present": "2025-06",
+      "synthèse": "Tri de CV, planification d'entretiens, mise à jour des registres du personnel et classement des dossiers.",
+      "citation_poste": "Stagiaire RH"
+    },
+    {
+      "poste": "Employée polyvalente (job étudiant)",
+      "entreprise": "Supermarché Marché Plus",
+      "secteur_activite": "Distribution",
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2026-08",
+      "synthèse": "Caisse, mise en rayon, accueil clientèle ; poste tenu les week-ends et pendant les vacances.",
+      "citation_poste": "Employée polyvalente (job étudiant)"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Licence Professionnelle Gestion des Ressources Humaines (alternance)",
+      "etablissement": "Université de Lille",
+      "date_debut_YYYY-MM": "2026-09",
+      "date_fin_YYYY-MM_ou_present": "2027-08",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "BTS Support à l'Action Managériale",
+      "etablissement": "Lycée Gaston Berger, Lille",
+      "date_debut_YYYY-MM": "2024-09",
+      "date_fin_YYYY-MM_ou_present": "2026-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat STMG",
+      "etablissement": "Lycée Gaston Berger, Lille",
+      "date_debut_YYYY-MM": "2022-09",
+      "date_fin_YYYY-MM_ou_present": "2024-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

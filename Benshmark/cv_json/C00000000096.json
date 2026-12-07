@@ -1,0 +1,72 @@
+{
+  "nom_complet": "Anthony Russo",
+  "email": "anthony.russo@example.com",
+  "telephone": "(215) 555-0172",
+  "localisation": "Philadelphia, PA",
+  "titre_poste": "Chef",
+  "synthèse": "Chef with more than 25 years in the restaurant business, experienced in every position in the back of the house: soups and sauces, fish, meat and poultry preparation, kitchen management, menu development and cost control.",
+  "competences": [
+    "Safe handling of commercial food service equipment",
+    "Following recipes and guidelines",
+    "Quality and detail in food preparation",
+    "POS data entry",
+    "Food cost calculation",
+    "Broiling",
+    "Braising",
+    "Sauté",
+    "Grilling",
+    "Baking",
+    "Butchering",
+    "Health and safety codes",
+    "Labor and food cost budgeting",
+    "Multitasking"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Chef",
+      "entreprise": null,
+      "secteur_activite": "Restaurant",
+      "date_debut_YYYY-MM": "2015-08",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Line chef in a high-volume restaurant, able to cook and plate up to 90+ lunches unassisted daily.",
+      "citation_poste": "Chef"
+    },
+    {
+      "poste": "Chef",
+      "entreprise": null,
+      "secteur_activite": "Country club",
+      "date_debut_YYYY-MM": "2015-01",
+      "date_fin_YYYY-MM_ou_present": "2015-08",
+      "synthèse": "Cooked on the line at a seasonal country club.",
+      "citation_poste": "Chef"
+    },
+    {
+      "poste": "Chef/Owner",
+      "entreprise": null,
+      "secteur_activite": "Restaurant",
+      "date_debut_YYYY-MM": "2004-04",
+      "date_fin_YYYY-MM_ou_present": "2015-01",
+      "synthèse": "Managed kitchen staff (recruiting, hiring, training, scheduling, supervising), prepared all foods including soups and sauces, developed menus, pricing and special offerings to increase revenue, and handled cost control, sanitation, private dining and catering.",
+      "citation_poste": "Chef/Owner"
+    },
+    {
+      "poste": "Chef/Manager",
+      "entreprise": null,
+      "secteur_activite": "Restaurant",
+      "date_debut_YYYY-MM": "1995-05",
+      "date_fin_YYYY-MM_ou_present": "2004-03",
+      "synthèse": "Managed inventory, cost control, sanitation, menu development, training and recruitment; ordered food and beverage, scheduled back-of-house staff and led shifts while preparing food.",
+      "citation_poste": "Chef/Manager"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "High School Diploma",
+      "etablissement": "Brentwood High School",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    }
+  ]
+}

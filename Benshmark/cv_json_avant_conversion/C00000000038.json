@@ -1,0 +1,58 @@
+{
+    "nom_complet": "SAAD Fatimezzahra",
+    "email": "fatimezzahra.saad01@gmail.com",
+    "telephone": "0623526141",
+    "localisation": "Lot BADR N 321 FKIH BEN SALAH",
+    "titre_poste": "Etudiante en génie informatique",
+    "competences": [
+        "UML & Design Pattern",
+        "Java",
+        "Python",
+        "Javascript",
+        "Html",
+        "Css",
+        "Spring Boot",
+        "React Js",
+        "Node js",
+        "Flutter",
+        "Firebase",
+        "Mysql",
+        "MangoDB"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "langue maternelle"
+        },
+        {
+            "langue": "Français",
+            "niveau": "intermédiaire"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "intermédiaire"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage PFA(2mois)",
+            "entreprise": "Training Edge Consulting",
+            "debut": null,
+            "fin": null,
+            "description": "Réalisation du design d’une application web concernant la vente des produits marocains. Réalisation du Frontend de l’application."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Cycle Ingénieur en génie informatique 5ème année",
+            "etablissement": "Ecole Nationale des Sciences Appliquées",
+            "annee": "2019 - 2024"
+        },
+        {
+            "diplome": "Baccalauréat en sciences mathématiques",
+            "etablissement": "Lycée El-Kindi",
+            "annee": "2019"
+        }
+    ],
+    "certifications": []
+}

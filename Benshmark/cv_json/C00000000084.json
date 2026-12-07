@@ -1,0 +1,119 @@
+{
+  "nom_complet": "Priya Raman",
+  "email": "priya.raman@example.com",
+  "telephone": "(617) 555-0188",
+  "localisation": "Boston, MA",
+  "titre_poste": "R&D Product Development Engineer",
+  "synthèse": "Mechanical and robotics engineer with a Master's from the University of Pennsylvania, working on UAV design and control. Experienced in supervised and unsupervised machine learning (regression, decision trees, neural networks, SVM, clustering, PCA), computer vision and Kalman filtering, with Python, Java, C, MATLAB, R, SQL and statistics software. Prior research assistant experience in large-scale data collection, cleaning and analysis.",
+  "competences": [
+    "C",
+    "Python",
+    "Java",
+    "MATLAB (Simulink)",
+    "R",
+    "Processing",
+    "SQL",
+    "PLC",
+    "LaTeX",
+    "AutoCAD",
+    "Solidworks",
+    "STATA",
+    "SPSS",
+    "SQL Server",
+    "Navicat",
+    "Machine learning",
+    "Supervised learning (regression, decision tree, neural networks, KNN, SVM, naive Bayes)",
+    "Unsupervised learning (clustering, PCA, matrix factorization)",
+    "Computer vision",
+    "Kalman filter",
+    "Robotics",
+    "Control systems",
+    "Data analysis",
+    "Statistics",
+    "Arduino",
+    "Embedded systems",
+    "Test driven development"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": null
+    },
+    {
+      "langue": "Chinese",
+      "niveau": null
+    }
+  ],
+  "experience": [
+    {
+      "poste": "R&D Product Development Engineer",
+      "entreprise": null,
+      "secteur_activite": "Aerospace / UAV",
+      "date_debut_YYYY-MM": "2016-06",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Designs and builds a tail-sitter VTOL unmanned aerial vehicle that takes off and lands vertically and travels horizontally. Main duties: aerodynamics modeling, UAV control system design, mechanical manufacturing, simulation and tuning/experiments.",
+      "citation_poste": "R&D Product Development Engineer"
+    },
+    {
+      "poste": "Research assistant",
+      "entreprise": null,
+      "secteur_activite": "Research",
+      "date_debut_YYYY-MM": "2015-05",
+      "date_fin_YYYY-MM_ou_present": "2016-02",
+      "synthèse": "Research assistant on environmental economics projects about the European Emission Trading System. Large-scale data collection, cleaning, merging, database construction and data analysis, using Java, Python, SQLite (Navicat) and STATA.",
+      "citation_poste": "Research assistant"
+    },
+    {
+      "poste": "Mechanical Technician",
+      "entreprise": null,
+      "secteur_activite": "Automotive",
+      "date_debut_YYYY-MM": "2013-08",
+      "date_fin_YYYY-MM_ou_present": "2013-09",
+      "synthèse": "Checked and reported on reducer components and automobile chassis production, processing and assembly line; trained in mechanical manufacturing fundamentals.",
+      "citation_poste": "Mechanical Technician"
+    },
+    {
+      "poste": "Academic projects: machine learning",
+      "entreprise": null,
+      "secteur_activite": "Academic",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Experience in supervised learning (regression, decision tree, neural networks, KNN, SVM, naive Bayes classifiers) and unsupervised learning (clustering, PCA, matrix factorization). Trained a model combining LASSO logistic regression, linear SVM, intersection kernel SVM and AdaBoost to predict Twitter users' gender from their tweets, profiles and graphic information.",
+      "citation_poste": "Machine Learning"
+    },
+    {
+      "poste": "Academic projects: computer vision, UAV and control",
+      "entreprise": null,
+      "secteur_activite": "Academic",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Dynamic modeling, control and simulation of an autonomous quadrotor, 3D path planning with Dijkstra and A*, Kalman and Extended Kalman filters on real systems with uncertainty. Computer vision: camera model, optical flow, RANSAC, vision-based robot pose and velocity estimation with an error-state Kalman filter.",
+      "citation_poste": "UAV & Quadrotor"
+    },
+    {
+      "poste": "Academic projects: programming",
+      "entreprise": null,
+      "secteur_activite": "Academic",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Efficient in Python and Java with hands-on projects on data structures, algorithms and GUI. Good programming habits including unit tests and test driven development. Over 5 years of C and MATLAB for simulations, analysis and tool-making.",
+      "citation_poste": "Programming"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master of Science in Mechanical Engineering and Applied Mechanics",
+      "etablissement": "University of Pennsylvania, School of Engineering and Applied Science",
+      "date_debut_YYYY-MM": "2014-08",
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Bachelor of Science in Mechanical Design and Automation",
+      "etablissement": "Harbin Institute of Technology",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2010",
+      "status_realisation": "termine"
+    }
+  ]
+}

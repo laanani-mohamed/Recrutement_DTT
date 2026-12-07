@@ -1,0 +1,94 @@
+{
+  "nom_complet": "DAHMAN BRAHIM",
+  "email": "dahmanb996@gmail.com",
+  "telephone": "+212677328200",
+  "localisation": "Casablanca-Settat, Maroc",
+  "titre_poste": "Élève Ingénieur En Génie Informatique",
+  "synthèse": null,
+  "competences": [
+    "Java",
+    "JavaScript",
+    "PHP",
+    "Python",
+    "C/C++",
+    "MatLab",
+    "Spring Boot",
+    "Laravel",
+    "Node.js",
+    "Angular",
+    "AngularJS",
+    "React.JS",
+    "HTML",
+    "CSS",
+    "Bootstrap",
+    "Flutter",
+    "Swift",
+    "UML",
+    "SQL Server",
+    "Oracle",
+    "Firebase",
+    "MySQL",
+    "Cypress",
+    "Robot Framework",
+    "Scrum",
+    "Cycle en V",
+    "WBS"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courante"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Intermédiaire"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage PFA",
+      "entreprise": "ICF",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "synthèse": "Création d'un site de commerce électronique avec Angular et Java Spring Boot.",
+      "citation_poste": "Stage PFA"
+    },
+    {
+      "poste": "Stage PFA",
+      "entreprise": "TASMIM WEB",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2022-09",
+      "synthèse": "Développement frontend sur plusieurs sites web, notamment avec Angular, HTML, CSS, et JavaScript.",
+      "citation_poste": "Stage PFA"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Cycle d’ingénieur en Génie Informatique option Génie Logiciel",
+      "etablissement": "FACULTÉ DES SCIENCES ET TECHNIQUES SETTAT",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "status_realisation": "en cours"
+    },
+    {
+      "diplome": "Diplôme des Etudes Universitaires en Sciences et Techniques en Mathématiques – Informatique – Physiques",
+      "etablissement": "FACULTÉ DES SCIENCES ET TECHNIQUES SETTAT",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat Sciences Physiques",
+      "etablissement": "LYCEE IMAM EL GHAZALI SIDI BENNOUR",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    }
+  ]
+}

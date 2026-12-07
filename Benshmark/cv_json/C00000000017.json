@@ -1,0 +1,74 @@
+{
+  "nom_complet": "Imane KHAY",
+  "email": "lmanekhay05@gmail.com",
+  "telephone": "+212635865675",
+  "localisation": "Casablanca",
+  "titre_poste": "Data and computer science student",
+  "synthèse": null,
+  "competences": [
+    "Java(JDK8/17,JEE,Hibernate,Spring,swing)",
+    "Python(Numpy,Pandas,Seaborn,NLTK,XGboost,OpenCV...)",
+    "C++/C# (ASP.NET,Swagger)",
+    "Machine Learning: Classification, Regression, Computer Vision, Natural Language Processing",
+    "SQL,PL/SQL,Oracle/NoSQL/MongoDB",
+    "Excel, Power BI, Tableau",
+    "HTML, CSS, PHP, React, Flask",
+    "Assembleur 8086, VHDL,Matlab/Simulink, Arduino, Logisim",
+    "Travail d'équipe, polyvalence et attention particulière aux détails",
+    "résolution de problème",
+    "Adaptabilité",
+    "EF SET Certification"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Bilingue"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "C1 Avancé EF SET Certification"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stagiaire en Développement",
+      "entreprise": "LYDEC",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "synthèse": "Lydec a mis en place un modèle de sécurité commun à toutes les applications de l'entreprise. Actuellement, la gestion se fait en utilisant des scripts SQL et des vérifications manuelles, mon rôle était de développer une application web qui vise à automatiser ce processus en utilisant JAVA avec la stack Spring et REACT",
+      "citation_poste": "Stagiaire en Développement"
+    },
+    {
+      "poste": "Stagiaire en Développement",
+      "entreprise": "La Direction Régionale de la météorologie - Centre West",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2022-08",
+      "synthèse": "Développement d'une application web pour les prévisionnistes permettant l'archivage des bulletins météorologiques spéciaux en utilisant le langage PHP",
+      "citation_poste": "Stagiaire en Développement"
+    },
+    {
+      "poste": "Stagiaire en Analyse des données",
+      "entreprise": "GlobalShala sponsorisé par Illinois Institut of Technology",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "En tant qu'analyste de données, j'ai analysé les données de l'équipe marketing de GlobalShala sur les campagnes publicitaires et j'ai réalisé des rapports exploitables pour les futures campagnes.",
+      "citation_poste": "Stagiaire en Analyse des données"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Bac+5 en Ingénierie Informatique",
+      "etablissement": "Institut polytechnique prive de Casablanca",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    }
+  ]
+}

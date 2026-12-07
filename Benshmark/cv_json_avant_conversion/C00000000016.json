@@ -1,0 +1,67 @@
+{
+    "nom_complet": "Yousra El Alami",
+    "email": "elalamiyousra143@gmail.com",
+    "telephone": "0707946679",
+    "localisation": "Lotissement Alqods rue yafa n25 65450 Elaoun Sidi Malouke/oujda",
+    "titre_poste": "étudiant ingénieur",
+    "competences": [
+        "Front-End: HTML,CSS ,Bootstrap, JQuery,JavaScript,Angular",
+        "Back-End : Java , Asp .Net MVC,PHP Symfony ,C , C++ ,C#",
+        "Base de données: MySql ,MogoDb Cassandra",
+        "Analyse et Conception :UML, Merise, Gantt",
+        "Logiciel : SalesForce ,SAP, wordpress"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "langue Maternelle"
+        },
+        {
+            "langue": "Français",
+            "niveau": "Courant"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Intermédiaire"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage",
+            "entreprise": "CHU Oujda au Service informatique",
+            "debut": "2022",
+            "fin": "2022",
+            "description": "Sujet de stage :réalisation d'une web site pour la gestion d'un service réalisé par HTML,CSS,JavaScript,JQuery ."
+        },
+        {
+            "poste": "Stage",
+            "entreprise": "Complexe de Formation oujda",
+            "debut": "2021",
+            "fin": "2021",
+            "description": "Sujet de stage : création d'une application relative à la Gestion du personnelle . Cette application est réaliser en C# est le système de gestion d'une base données SGBD."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "3 ème Année en cycle d’ingénierie en Informatique et Gestion.",
+            "etablissement": "Ecole des Hautes Etudes d’ingénierie , Oujda",
+            "annee": "2021"
+        },
+        {
+            "diplome": "Diplome technicien Spécialisé en Développement Informatique.",
+            "etablissement": "Institut Spécialisé de Technologie Appliquée Lazaret , Oujda",
+            "annee": "2019 - 2021"
+        },
+        {
+            "diplome": "Physique et Chimie.",
+            "etablissement": "Université Mohammed Premier faculté des sciences ,Oujda",
+            "annee": "2018 - 2019"
+        },
+        {
+            "diplome": "BAC Sciences Physique et Chimie.",
+            "etablissement": "Lycée Zaytoune , Elaioune Sidi Malouk",
+            "annee": "2017 - 2018"
+        }
+    ],
+    "certifications": []
+}

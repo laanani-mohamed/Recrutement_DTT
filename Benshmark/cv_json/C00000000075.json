@@ -1,0 +1,79 @@
+{
+  "nom_complet": "Omar Lahlou",
+  "email": "omar.lahlou@example.com",
+  "telephone": "+212 6 00 00 25 80",
+  "localisation": "Casablanca, Maroc",
+  "titre_poste": "Chargé d'affaires Entreprises",
+  "synthèse": "Chargé d'affaires PME en banque de réseau. 9 ans d'expérience en développement commercial et en analyse du risque de crédit. Portefeuille actuel de 85 clients.",
+  "competences": [
+    "Développement commercial PME",
+    "Analyse financière",
+    "Instruction de crédit",
+    "Crédit moyen et long terme",
+    "Financement du commerce international",
+    "Garanties et sûretés",
+    "Scoring et notation",
+    "Gestion de portefeuille",
+    "Négociation",
+    "Excel"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B2"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Chargé d'affaires Entreprises",
+      "entreprise": "Banque Atlas Méditerranée",
+      "secteur_activite": "Banque",
+      "date_debut_YYYY-MM": "2020-01",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Gestion d'un portefeuille de 85 PME (industrie, négoce, BTP) pour un encours de 620 MDH de crédits et 340 MDH de ressources. Analyse financière, montage des dossiers présentés en comité de crédit, cross-selling (change, trade finance, leasing). Taux de sinistralité du portefeuille inférieur à 1,2 %.",
+      "citation_poste": "Chargé d'affaires Entreprises"
+    },
+    {
+      "poste": "Chargé de clientèle Professionnels",
+      "entreprise": "Banque Atlas Méditerranée",
+      "secteur_activite": "Banque",
+      "date_debut_YYYY-MM": "2017-03",
+      "date_fin_YYYY-MM_ou_present": "2019-12",
+      "synthèse": "Portefeuille de 300 clients professionnels et TPE : ouverture de comptes, crédits d'équipement, recouvrement amiable.",
+      "citation_poste": "Chargé de clientèle Professionnels"
+    },
+    {
+      "poste": "Conseiller clientèle particuliers",
+      "entreprise": "Banque Atlas Méditerranée",
+      "secteur_activite": "Banque",
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2017-02",
+      "synthèse": "Accueil, conseil et vente de produits bancaires (comptes, cartes, crédits à la consommation, assurance).",
+      "citation_poste": "Conseiller clientèle particuliers"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master Banque et Finance",
+      "etablissement": "Université Hassan II – FSJES Mohammedia",
+      "date_debut_YYYY-MM": "2013-09",
+      "date_fin_YYYY-MM_ou_present": "2015-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence fondamentale en Économie et Gestion",
+      "etablissement": "Faculté des Sciences Juridiques, Économiques et Sociales Mohammedia",
+      "date_debut_YYYY-MM": "2010-09",
+      "date_fin_YYYY-MM_ou_present": "2013-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

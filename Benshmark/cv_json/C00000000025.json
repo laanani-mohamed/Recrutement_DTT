@@ -1,0 +1,48 @@
+{
+  "nom_complet": "Robert William",
+  "email": "robert.williams@vixuail.com",
+  "telephone": "+191730100339",
+  "localisation": "New Delhi",
+  "titre_poste": "Product Engineer",
+  "synthèse": null,
+  "competences": [
+    "Civil Engineering",
+    "Structural Optimization",
+    "Mining Stresses Analysis",
+    "Product Design",
+    "Mechanical Engineering",
+    "Drilling Geology",
+    "Exploration",
+    "Finite Element Analysis"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Fea Engineer",
+      "entreprise": "POWERTRAIN (FORMER INDUSTRIES INC.)",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2000",
+      "date_fin_YYYY-MM_ou_present": "2008",
+      "synthèse": "Developed structural finite element analysis(FEA) simulations and design optimizations. Managed file translations and drawings updates. Participated in product design on Honda projects. Developed solutions for FEA problems using variety of software applications. Organized structural FEA procedures for Ford flex plate group. Technical expert in stamping, mechanical, CAD and FEA sales. Developed new technologies in order to produce better, safer and less expensive products. Technical counselor on high technical issues for the plants.",
+      "citation_poste": "Fea Engineer"
+    },
+    {
+      "poste": "Product Engineer",
+      "entreprise": "PRODUCTS",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "1995",
+      "date_fin_YYYY-MM_ou_present": "2000",
+      "synthèse": "Developed structural FEA simulations and design optimizations. Worked on-site in Detroit with Jeep Truck Engineering Group on Chrysler K-202 program product design. Brought in jobs for the Company in value of over $1M. Product Engineer tasked to follow up on a new product from its inception, going through subsequent CAD modifications, FEA simulations, to completion as a final product on the plant floor. Update production plans with any changes for a specific product.",
+      "citation_poste": "Product Engineer"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Bachelor of Science, Mechanical Engineering",
+      "etablissement": "University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": null,
+      "status_realisation": "autre"
+    }
+  ]
+}

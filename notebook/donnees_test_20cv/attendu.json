@@ -1,0 +1,203 @@
+{
+  "_note": "Annotation réalisée par l'assistant à partir du texte des CV : À RELIRE ET CORRIGER PAR UN RECRUTEUR. satisfait = démontré dans une expérience, un projet ou une formation ; partiel = seulement listé ou indirect ; absent = rien. Règles : E1 satisfait = master ou plus en informatique/data/maths/IA ; partiel = master ou plus dans un domaine voisin, ou licence dans le bon domaine ; E2 satisfait = apprentissage automatique ET profond démontrés ; E3 satisfait = Python et au moins un framework (TensorFlow, PyTorch, scikit-learn) utilisés dans une expérience ; E8 satisfait = application ou projet IA livré en NLP, vision ou séries temporelles. Correction du 2026-12-06 : A3 E4 satisfait->absent, A3 E6 absent->satisfait, A7 E3 partiel->absent (fautes de saisie de l'annotation initiale).",
+  "A1_ingenieur_petrole_ML": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+  },
+  "A2_manager_electronique_grand_public": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "partiel",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "partiel"
+  },
+  "A3_developpeur_projets_NLP_vision": {
+    "E1": "partiel",
+    "E2": "satisfait",
+    "E3": "satisfait",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "satisfait"
+  },
+  "A4_ingenieur_RD_ML_vision": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "satisfait",
+    "E7": "absent",
+    "E8": "partiel"
+  },
+  "A5_data_analyst_stats": {
+    "E1": "partiel",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "partiel"
+  },
+  "A6_consultant_BI_projets_ML": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "partiel"
+  },
+  "A7_consultant_sante_analytique": {
+    "E1": "satisfait",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "satisfait",
+    "E7": "satisfait",
+    "E8": "absent"
+  },
+  "A8_manager_IT_cloud_streaming": {
+    "E1": "absent",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "satisfait",
+    "E5": "satisfait",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+  },
+  "B1_technicien_support_IT": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+  },
+  "B2_stagiaire_cloud_reseau": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "satisfait",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+  },
+  "B3_consultant_analytique_web_compta": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "absent"
+  },
+  "B4_consultant_infrastructure_IT": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "partiel",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+  },
+  "B5_enseignant_informatique": {
+    "E1": "satisfait",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "absent"
+  },
+  "B6_developpeur_drupal_web": {
+    "E1": "partiel",
+    "E2": "absent",
+    "E3": "partiel",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "satisfait",
+    "E8": "absent"
+  },
+  "C1_rh_relations_employes": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "absent"
+  },
+  "C2_chef_cuisinier": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+  },
+  "C3_enseignante_petite_enfance": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "partiel",
+    "E8": "absent"
+  },
+  "C4_assistante_sante_hopital": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "absent"
+  },
+  "C5_commerciale_immobilier_cosmetique": {
+    "E1": "absent",
+    "E2": "absent",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "absent",
+    "E7": "absent",
+    "E8": "absent"
+  },
+  "C6_comptable_investissement": {
+    "E1": "absent",
+    "E2": "partiel",
+    "E3": "absent",
+    "E4": "absent",
+    "E5": "absent",
+    "E6": "partiel",
+    "E7": "partiel",
+    "E8": "absent"
+  }
+}

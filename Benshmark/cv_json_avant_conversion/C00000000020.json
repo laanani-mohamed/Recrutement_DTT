@@ -1,0 +1,53 @@
+{
+    "nom_complet": "Simon Jeannin",
+    "email": "simon_jeannin@gmail.com",
+    "telephone": "+3381971964",
+    "localisation": "Cahors, France",
+    "titre_poste": "Ingénieur informatique",
+    "competences": [
+        "Maîtrise de HTML, JavaScript et Python",
+        "Developpement de logiciels et sites web",
+        "Adaptation aux nouvelles technologies",
+        "Gestion d'équipe",
+        "Rigueur technologique"
+    ],
+    "langues": [
+        {
+            "langue": "Français",
+            "niveau": "Langue maternelle"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Compétence professionnelle complète"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Responsable informatique",
+            "entreprise": "Epsilon Toulouse",
+            "debut": "Mai 2014",
+            "fin": "Present",
+            "description": "Conception et optimisation de systèmes informatiques\nProjets de développement Web\nProgrammation, automatisation et suivi des tests de validation\nAnalyse et qualification des besoins\nRédaction de rapports"
+        },
+        {
+            "poste": "Ingénieur informatique",
+            "entreprise": "Business Software Consulting Paris",
+            "debut": "Janvier 2011",
+            "fin": "Avril 2014",
+            "description": "Réalisation de développements informatiques\nMaintien des documents digitaux en conditions opérationnelles\nConseils sur les fonctionnalités techniques\nCollecte et analyse des données\nParticipation aux réunions d'avancement des projets"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Master en ingénierie informatique",
+            "etablissement": "Université de Lille 1 Lille",
+            "annee": "1986 - 1988"
+        },
+        {
+            "diplome": "Licence en informatique",
+            "etablissement": "Université Paris Diderot Paris",
+            "annee": "1983 - 1986"
+        }
+    ],
+    "certifications": []
+}

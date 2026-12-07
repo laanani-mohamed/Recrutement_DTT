@@ -1,0 +1,112 @@
+{
+  "nom_complet": "Brandon Ellis",
+  "email": "brandon.ellis@example.com",
+  "telephone": "(713) 555-0167",
+  "localisation": "Houston, TX",
+  "titre_poste": "Engineering Intern",
+  "synthèse": "PhD-level petroleum engineer working on numerical modeling and simulation of particulate flows. Builds statistical and proxy models that replace costly simulations, using Python, scikit-learn and basic TensorFlow. Earlier experience as a process engineer improving manufacturing yield with statistical modeling and process control.",
+  "competences": [
+    "C++",
+    "Python",
+    "MATLAB",
+    "Git",
+    "Bash",
+    "R",
+    "SQL (basic)",
+    "Linux/Unix",
+    "High performance computing clusters",
+    "Machine learning",
+    "Scikit-learn",
+    "Pandas",
+    "Seaborn",
+    "Matplotlib",
+    "TensorFlow (basic)",
+    "XGBoost",
+    "CFD-DEM",
+    "OpenFOAM",
+    "Fluent",
+    "COMSOL",
+    "LAMMPS",
+    "LIGGGHTS",
+    "CMG reservoir simulation",
+    "FracPro",
+    "Saphir",
+    "Regression analysis",
+    "Statistical process control",
+    "Design of experiments",
+    "Optimization",
+    "Simulation",
+    "Modeling"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Engineering Intern",
+      "entreprise": null,
+      "secteur_activite": "Oil and gas",
+      "date_debut_YYYY-MM": "2016-08",
+      "date_fin_YYYY-MM_ou_present": "2016-12",
+      "synthèse": "Developed a solids transport model predicting cuttings bed height during hole-cleaning operations. Unlike conventional CFD models that take several hours to run, the numerical model gives results within a few minutes, enabling timely optimization of the well circulation schedule. Investigated the competitive landscape and designed the commercialization plan for the model, aligning with internal drilling experts and stakeholders.",
+      "citation_poste": "ENGINEERING INTERN"
+    },
+    {
+      "poste": "Engineering Intern",
+      "entreprise": null,
+      "secteur_activite": "Oil and gas",
+      "date_debut_YYYY-MM": "2016-05",
+      "date_fin_YYYY-MM_ou_present": "2016-08",
+      "synthèse": "Optimized the diverter pumping schedule for better production performance after well re-stimulation. Built a simulator modeling proppant, diverter and slurry distribution in plug-and-perf hydraulic fracturing. Derived a simple proxy model replacing time-consuming CFD-DEM simulations, cutting simulation time from over 48 hours to under 1 second, and gave recommendations for pumping schedule design.",
+      "citation_poste": "ENGINEERING INTERN"
+    },
+    {
+      "poste": "Process Engineer",
+      "entreprise": null,
+      "secteur_activite": "Display manufacturing",
+      "date_debut_YYYY-MM": "2012-04",
+      "date_fin_YYYY-MM_ou_present": "2013-05",
+      "synthèse": "Improved display yield through statistical modeling, process control and tool modifications. Increased pre-functional yield by 52% by optimizing a sealing process and raised panel encapsulation station uptime from 73% to 92% by leading two tool-modification projects with a team of 5 equipment engineers. Won a company quality award for yield improvement.",
+      "citation_poste": "PROCESS ENGINEER"
+    },
+    {
+      "poste": "Research project: proppant and diverter transport in horizontal wells",
+      "entreprise": "UT Austin",
+      "secteur_activite": "Research",
+      "date_debut_YYYY-MM": "2014-08",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Evaluated the efficiency of proppant and diverter transport in perforated horizontal wells with a combined CFD-DEM approach. Developed a multivariate statistical model to substitute the traditional CFD model, dropping the computational cost by five orders of magnitude. Accurately predicted field-measured proppant distribution with less than 10% error.",
+      "citation_poste": "PROPPANT/DIVERTER TRANSPORT in HORIZONTAL WELLS"
+    },
+    {
+      "poste": "Research project: design and selection of gravel pack and sand control screens",
+      "entreprise": "UT Austin",
+      "secteur_activite": "Research",
+      "date_debut_YYYY-MM": "2013-06",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Developed analytical, DEM and Monte Carlo models for predicting sand production through gravel packs and sand control screens. Predicted six lab-test results from operators with less than 15% error. Invented a DEM-based approach for extracting the pore throat size distribution of complex packings.",
+      "citation_poste": "DESIGN and SELECTION of GRAVEL PACK and SAND CONTROL SCREENS"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Ph.D. in Petroleum Engineering, Scientific Computation",
+      "etablissement": "UT Austin",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2018-05",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "M.S. in Mechanical Engineering",
+      "etablissement": "National Taiwan University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2010-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "B.S. in Power Mechanical Engineering",
+      "etablissement": "National Tsing Hua University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2008-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

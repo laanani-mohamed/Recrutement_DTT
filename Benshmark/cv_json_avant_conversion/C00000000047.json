@@ -1,0 +1,81 @@
+{
+    "nom_complet": "YASSINE RACHID",
+    "email": "yassine.rachid.info@gmail.com",
+    "telephone": "+212604462376",
+    "localisation": "Settat, Maroc.",
+    "titre_poste": "Développeur Full Stack",
+    "competences": [
+        "Java/ Java EE / Spring Boot",
+        "SQL & PL/SQL",
+        "Python",
+        "C/C++",
+        "Prolog",
+        "Node JS",
+        "Langage Assembleur",
+        "Angular",
+        "PHP",
+        "HTML5",
+        "JavaScript",
+        "CSS3",
+        "Wordpress",
+        "Visual Studio Code",
+        "Intelij IDEA",
+        "Eclipse",
+        "PyCharm",
+        "Android Atudio",
+        "UML",
+        "Compilation",
+        "Machine Learning",
+        "Computer Vision",
+        "Système d’Information",
+        "Réseau",
+        "Linux",
+        "Scrum",
+        "UP/XP",
+        "FDD"
+    ],
+    "langues": [
+        {
+            "langue": "Français",
+            "niveau": "Moyen"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Moyen"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage de PFA en développement",
+            "entreprise": "OASIS CAPITAL Casablanca",
+            "debut": "2023-07-01",
+            "fin": "2023-09-01",
+            "description": "Je développe un site web d’immobilier en utilisant divers langages tels que WordPress, PHP, HTML, etc.., en appliquant les bonnes pratiques de codage. URL : Lexpertimmobilier.com"
+        },
+        {
+            "poste": "Projet de fin d’études",
+            "entreprise": "FSSM Marrakech",
+            "debut": "2022-05-04",
+            "fin": "2022-07-04",
+            "description": "Création d’une application Android de paquet de jeux 2D différents, en utilisant des modèles de Machine Learning (Unity 3D, C#, Python)."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Diplôme Master - Informatique et modélisation des systèmes complexes (IMSC)",
+            "etablissement": "Faculté des Sciences et techniques (FSTS) Settat",
+            "annee": "2022-2024"
+        },
+        {
+            "diplome": "Diplôme Licence - Sciences maths informatiques (SMI)",
+            "etablissement": "Faculté des Sciences Semlalia (FSSM) Marrakech",
+            "annee": "2021-2022"
+        },
+        {
+            "diplome": "Baccalauréat - Sciences maths A",
+            "etablissement": "Lycée El Amria El Kelaa Des Seraghna",
+            "annee": "2018-2019"
+        }
+    ],
+    "certifications": []
+}

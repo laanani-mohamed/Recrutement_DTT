@@ -1,0 +1,65 @@
+{
+  "id": "BNPPARIBAS-DATA-ENGINEER-2026-09",
+  "poste": "Data Engineer sénior (Datalake, cloud, banque)",
+  "source": "Annonce Indeed, BNP Paribas, Casablanca (publiée le 28 septembre 2026) : https://to.indeed.com/aax8y2fx7vzs",
+  "statut": "ouvert",
+  "langue": "français",
+  "description": "Data Engineer sénior, avec : une expérience de plus de 10 ans dans la gestion et exploitation du Datalake, avec une expertise avérée sur le cloud et les solutions basées sur l'intelligence artificielle ; une forte capacité à gérer des projets multidisciplinaires et à délivrer un travail de haute qualité dans les délais et budgets impartis ; ayant une expérience bancaire.\nContexte & enjeux du poste : Dans un environnement où la gestion et l'exploitation des données jouent un rôle stratégique, nous recherchons un Data engineer expert confirmé pour piloter les évolutions de notre Datalake et garantir l'excellence opérationnelle sur le cloud. Ce poste est essentiel pour accompagner la transition vers une architecture optimisée, en intégrant des solutions d'intelligence artificielle pour renforcer la performance et l'innovation.\nMissions : Gestion des évolutions : assimilation du projet Datalake et du contexte préexistant, intégration, modélisation et mise à disposition de nouvelles données, respect du planning. Gestion des incidents : supervision et résolution des incidents liés au Datalake (réactivité, respect des SLA), analyse des causes et actions correctives, collaboration avec les équipes IT et métier, documentation et suivi des indicateurs clés. Conception & optimisation : concevoir et déployer des solutions avancées sur Datalake et le cloud, garantissant performance, fiabilité et évolutivité. Gouvernance des données : mettre en place des stratégies de gestion et de gouvernance pour assurer l'intégrité et la conformité des données. Intelligence artificielle & automatisation : exploiter les technologies d'IA pour automatiser et optimiser le traitement des données, en développant des modèles et algorithmes avancés. Collaboration interdisciplinaire : travailler avec les équipes IT, métier et data science. Innovation & veille technologique : suivre les évolutions en Big Data, IA et cloud. Migration & transformation : participer aux migrations, notamment vers le cloud. Conseil et formation : accompagner les membres de l'équipe dans la montée en compétences sur les outils et méthodologies du Datalake, partager les bonnes pratiques, mettre en place des supports de documentation.\nCompétences requises : Connaissances techniques : maîtrise du langage de programmation Scala ; maîtrise des cadriciels (Hadoop, Spark, Hive, SQL) ; avoir déjà travaillé sur des outils d'intégration continue (Jenkins, Artifactory, Git/GitLab) ; maîtrise de l'ordonnanceur Airflow ; expertise approfondie du cloud ; avoir déjà travaillé en mode Release automation et avec une toolchain. Connaissances fonctionnelles : bonne connaissance des domaines et produits bancaires ; méthodologie Scrum/Agile. Compétences stratégiques & soft skills : capacité à piloter des projets innovants et à influencer les décisions stratégiques liées aux données ; forte capacité à comprendre les enjeux métiers et à proposer des solutions adaptées ; capacité à fédérer autour des projets.",
+  "exigences": [
+    {
+      "id": "E1",
+      "categorie": "must_have",
+      "texte": "Data engineer sénior avec plus de 10 ans d'expérience dans la gestion et l'exploitation d'un Datalake."
+    },
+    {
+      "id": "E2",
+      "categorie": "must_have",
+      "texte": "Maîtrise du langage de programmation Scala."
+    },
+    {
+      "id": "E3",
+      "categorie": "must_have",
+      "texte": "Maîtrise des cadriciels Hadoop, Spark, Hive et SQL."
+    },
+    {
+      "id": "E4",
+      "categorie": "must_have",
+      "texte": "Maîtrise de l'ordonnanceur Airflow."
+    },
+    {
+      "id": "E5",
+      "categorie": "must_have",
+      "texte": "Expertise approfondie du cloud et des solutions basées sur l'intelligence artificielle."
+    },
+    {
+      "id": "E6",
+      "categorie": "must_have",
+      "texte": "Expérience des outils d'intégration continue (Jenkins, Artifactory, Git/GitLab), du mode Release automation et d'une toolchain."
+    },
+    {
+      "id": "E7",
+      "categorie": "must_have",
+      "texte": "Gestion des incidents du Datalake : supervision, analyse des causes, actions correctives et respect des SLA."
+    },
+    {
+      "id": "E8",
+      "categorie": "must_have",
+      "texte": "Mise en place de stratégies de gestion et de gouvernance des données (intégrité et conformité)."
+    },
+    {
+      "id": "E9",
+      "categorie": "must_have",
+      "texte": "Expérience bancaire et bonne connaissance des domaines et produits bancaires."
+    },
+    {
+      "id": "E10",
+      "categorie": "must_have",
+      "texte": "Méthodologie Scrum/Agile."
+    },
+    {
+      "id": "E11",
+      "categorie": "nice_to_have",
+      "texte": "Capacité à accompagner l'équipe dans la montée en compétences et à documenter les bonnes pratiques."
+    }
+  ]
+}

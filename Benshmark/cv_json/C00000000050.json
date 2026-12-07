@@ -1,0 +1,103 @@
+{
+  "nom_complet": "LABNINE Mohamed",
+  "email": "mohamedlabnine1@gmail.com",
+  "telephone": "0612859252",
+  "localisation": null,
+  "titre_poste": "Ingénieur informatique d'État Full Stack",
+  "synthèse": null,
+  "competences": [
+    "Php + OOP",
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "C#",
+    "Laravel",
+    "Angular",
+    "Spring framework",
+    "React",
+    "JavaFx",
+    "Mockito",
+    "JUnit",
+    "NGXS",
+    "Redux",
+    "Linux",
+    "MacOs",
+    "MongoDb",
+    "MySQL",
+    "PostgreSql",
+    "Docker",
+    "kubernetes",
+    "maven",
+    "Git",
+    "Flyway",
+    "Cypress",
+    "Java OOP : Coursera",
+    "Cloud computing basic : Coursera"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue Maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Compétence Professionnelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Compétence Professionnelle"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage PFA",
+      "entreprise": "ZEL IT France",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-10",
+      "synthèse": "initialisation d’une architecture micro-service ( application web Back-end et Front-end ) en utilisant les technologie : Spring framework & Angular & flyway , JUnit , Mockito , bitbucket ci/cd , spring cloud",
+      "citation_poste": "Stage PFA"
+    },
+    {
+      "poste": "Stage PFA",
+      "entreprise": "TYBASOFT SARL casablanca",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-10",
+      "synthèse": "Maintenir une application web ( CRM ) en utilisant Spring et Angular et ajoute d’autre fonctionnalités",
+      "citation_poste": "Stage PFA"
+    },
+    {
+      "poste": "Stage d’observation",
+      "entreprise": "Direction du Ministère de l'Equipement et de l'Eau à Safi",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2022-08",
+      "synthèse": "Maintenir une application desktop en utilisant bibliothèque de java ( javaFx )\nDévelopper une plateforme web de la gestion des demandes en utilisant laravel",
+      "citation_poste": "Stage d’observation"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Génie informatique",
+      "etablissement": "ENSA Safi",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Classe préparatoire",
+      "etablissement": "ENSA Safi",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "bac Sciences Physiques Physique Mention Très Bien",
+      "etablissement": "Baccalauréat",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    }
+  ]
+}

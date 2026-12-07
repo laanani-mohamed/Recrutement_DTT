@@ -1,0 +1,75 @@
+{
+    "nom_complet": "AYOUB MCHIMACH",
+    "email": "mchimecha0@gmail.com",
+    "telephone": "0658896719",
+    "localisation": "Casablanca",
+    "titre_poste": "ÉLÈVE INGÉNIEUR EN GÉNIE INFORMATIQUE",
+    "competences": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "Java",
+        "Laravel",
+        "Angular",
+        "jQuery",
+        "Ajax",
+        "Spring Boot",
+        "XML",
+        "JSON",
+        "React js",
+        "C#",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "GitHub Actions",
+        "Calcul en AWS",
+        "Stockage en AWS",
+        "Bases de données en AWS",
+        "Services d'orchestration",
+        "Sécurité en AWS",
+        "Serverless en AWS"
+    ],
+    "langues": [],
+    "experience": [
+        {
+            "poste": "Stage en développement web",
+            "entreprise": "OCP Group",
+            "debut": "Aout - 2022",
+            "fin": null,
+            "description": "J'ai créé une application web basée sur Laravel pour la gestion efficace des détails d'un hackathon, englobant les intervenants, les organisateurs et les plannings de l'événement. Cela a simplifié l'accessibilité et l'organisation pour toutes les parties prenantes impliquées."
+        },
+        {
+            "poste": "Stage en développement web",
+            "entreprise": "Media Verse SARL",
+            "debut": "Juillet - 2022",
+            "fin": "Octobre - 2022",
+            "description": "J'ai activement contribué au développement de plusieurs applications web, démontrant ma compétence tant en développement front-end qu'en développement back-end. En utilisant Laravel, j'ai joué un rôle essentiel dans la création de solutions dynamiques et riches en fonctionnalités, répondant aux besoins évolutifs des clients. Ce stage m'a permis d'élargir mon ensemble de compétences techniques et de développer une compréhension globale du processus de développement web."
+        },
+        {
+            "poste": "Consultant Technico-Fonctionnel",
+            "entreprise": "BC SKILLS GROUP",
+            "debut": "Avril - 2022",
+            "fin": "Mai - 2022",
+            "description": "En tant que stagiaire, j'ai joué un rôle clé dans la mise en œuvre réussie du système ERP (Business Suite) au sein de l'entreprise. Mes principales tâches comprenaient la configuration et la mise en place des modules des ressources humaines et de la paie, en veillant à une conformité totale avec la législation marocaine. Cette expérience m'a permis de développer une expertise pratique dans le déploiement des ERP et la conformité réglementaire."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "3ème année du cycle d'ingénieur - GÉNIE INFORMATIQUE",
+            "etablissement": "ENSA SAFI",
+            "annee": "2022 - 2024"
+        },
+        {
+            "diplome": "Licence Professionnelles Informatique et Mathématiques Appliquées.",
+            "etablissement": "Faculté polydisciplinaire sidibennour",
+            "annee": "2021 - 2022"
+        },
+        {
+            "diplome": "Diplôme de Techniciens Spécialisés en Développement Informatique.",
+            "etablissement": "ISTA NTIC SAFI",
+            "annee": "2019 - 2021"
+        }
+    ],
+    "certifications": []
+}

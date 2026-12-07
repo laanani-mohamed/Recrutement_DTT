@@ -1,0 +1,64 @@
+{
+    "nom_complet": "ALI SBAI",
+    "email": "Ali.sbai.96@gmail.com",
+    "telephone": "+212697013703",
+    "localisation": null,
+    "titre_poste": "Développeur Web",
+    "competences": [
+        "Java",
+        "Spring/Spring Boot",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Git"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "Langue maternelle"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Avancé"
+        },
+        {
+            "langue": "Français",
+            "niveau": "Intermédiaire"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage en développement web",
+            "entreprise": "NEARTECH",
+            "debut": "10/2023",
+            "fin": "01/2024",
+            "description": "Affichage des données récupérées depuis le back end à l'aide du React.js ; Développement d’un système de suivi de données collectées de terrain liées aux industries en Java (Spring Boot) et les services webREST; Analyse et étude de besoin; Rédaction des documents de conception technique spécifications détaillées; Stack: HTML, CSS, JavaScript, React.js, Java, Spring Boot, Git."
+        },
+        {
+            "poste": "Chargé de clientèle",
+            "entreprise": "MAJOREL MOROCCO",
+            "debut": "01/2020",
+            "fin": "09/2023",
+            "description": "Accueillir les clients, leur présente les services de l'entreprise et propose des produits ; Travailler avec les services commercial et marketing ; Detecter les besoins des clients et de leur proposer les solutions adéquates ; Assurer le suivi des dossiers client."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Licence universitaire professionnelle de conception et de developpement d'applications",
+            "etablissement": "FST Settat",
+            "annee": "09/2022 - 07/2023"
+        },
+        {
+            "diplome": "Diplôme Technicien Spécialisé en électromécanique des systèmes automatisés",
+            "etablissement": "ISTA-IE OFFPT",
+            "annee": "09/2016 - 06/2018"
+        },
+        {
+            "diplome": "Baccalauréat scientifique",
+            "etablissement": "lycée Ibnou Mandour",
+            "annee": "09/2014 - 06/2015"
+        }
+    ],
+    "certifications": []
+}

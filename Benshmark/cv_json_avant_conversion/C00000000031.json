@@ -1,0 +1,84 @@
+{
+    "nom_complet": "DAHMAN BRAHIM",
+    "email": "dahmanb996@gmail.com",
+    "telephone": "+212677328200",
+    "localisation": "Casablanca-Settat, Maroc",
+    "titre_poste": "Élève Ingénieur En Génie Informatique",
+    "competences": [
+        "Java",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "C/C++",
+        "MatLab",
+        "Spring Boot",
+        "Laravel",
+        "Node.js",
+        "Angular",
+        "AngularJS",
+        "React.JS",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "Flutter",
+        "Swift",
+        "UML",
+        "SQL Server",
+        "Oracle",
+        "Firebase",
+        "MySQL",
+        "Cypress",
+        "Robot Framework",
+        "Scrum",
+        "Cycle en V",
+        "WBS"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "Langue maternelle"
+        },
+        {
+            "langue": "Français",
+            "niveau": "Courante"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Intermédiaire"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage PFA",
+            "entreprise": "ICF",
+            "debut": "Juillet 2023",
+            "fin": "Août 2023",
+            "description": "Création d'un site de commerce électronique avec Angular et Java Spring Boot."
+        },
+        {
+            "poste": "Stage PFA",
+            "entreprise": "TASMIM WEB",
+            "debut": "Juillet 2022",
+            "fin": "Septembre 2022",
+            "description": "Développement frontend sur plusieurs sites web, notamment avec Angular, HTML, CSS, et JavaScript."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Cycle d’ingénieur en Génie Informatique option Génie Logiciel",
+            "etablissement": "FACULTÉ DES SCIENCES ET TECHNIQUES SETTAT",
+            "annee": "2021 – présent"
+        },
+        {
+            "diplome": "Diplôme des Etudes Universitaires en Sciences et Techniques en Mathématiques – Informatique – Physiques",
+            "etablissement": "FACULTÉ DES SCIENCES ET TECHNIQUES SETTAT",
+            "annee": "2019 – 2021"
+        },
+        {
+            "diplome": "Baccalauréat Sciences Physiques",
+            "etablissement": "LYCEE IMAM EL GHAZALI SIDI BENNOUR",
+            "annee": "2018 – 2019"
+        }
+    ],
+    "certifications": []
+}

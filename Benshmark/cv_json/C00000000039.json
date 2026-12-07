@@ -1,0 +1,97 @@
+{
+  "nom_complet": "FARAH EL BIAD",
+  "email": "farahelbiad2@gmail.com",
+  "telephone": "0648792773",
+  "localisation": null,
+  "titre_poste": "ÉLÈVE INGÉNIEURE EN INFORMATIQUE (5eme année)",
+  "synthèse": null,
+  "competences": [
+    "Java/JavaEE",
+    "JavaScript",
+    "SpringBoot",
+    "ReactJs",
+    "Git",
+    "MySQL",
+    "PostgreSQL",
+    "UML",
+    "MERISE",
+    "Travail en équipe",
+    "Flexibilité",
+    "Resolution de problèmes"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "B2"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "B2"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stage PFA",
+      "entreprise": "LA SOCIETE 1TRAV",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-03",
+      "date_fin_YYYY-MM_ou_present": "2023-05",
+      "synthèse": "Développement d'un chatbot WhatsApp pour la détection des maladies de plantes avec Django/React/Tailwind CSS",
+      "citation_poste": "Stage PFA"
+    },
+    {
+      "poste": "Stage d'observation",
+      "entreprise": "LA DGI",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-08",
+      "date_fin_YYYY-MM_ou_present": "2021-08",
+      "synthèse": "Observation des systèmes informatiques et des technologies fiscales. Numérisation des dossiers fiscaux",
+      "citation_poste": "Stage d'observation"
+    },
+    {
+      "poste": "Secrétaire général",
+      "entreprise": "APPSClub",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "synthèse": "Préparation de rapports périodiques sur les activités, réalisations et défis du club. Participation active au processus de prise de décisions",
+      "citation_poste": "Secrétaire général"
+    },
+    {
+      "poste": "Membre actif (bénévolat)",
+      "entreprise": "CLUB SOCIAL",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2020",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "synthèse": "Connexion sociale. Service et impact",
+      "citation_poste": "Membre actif (bénévolat)"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Diplôme d'ingénieur en informatique",
+      "etablissement": "ENSA AGADIR",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2024",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Première année de géologie appliquée",
+      "etablissement": "IMM",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "baccalauréat sciences physique",
+      "etablissement": "LYCEE ALMAGHREB ALARABI",
+      "date_debut_YYYY-MM": "2017",
+      "date_fin_YYYY-MM_ou_present": "2018",
+      "status_realisation": "termine"
+    }
+  ]
+}

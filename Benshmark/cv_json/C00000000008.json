@@ -1,0 +1,86 @@
+{
+  "nom_complet": "DRIDI MAHER",
+  "email": "dridimaher01@gmail.com",
+  "telephone": "+216 99512961",
+  "localisation": "Ariana, Tunisie",
+  "titre_poste": "Élève ingénieur en microélectronique et systèmes embarqués",
+  "synthèse": null,
+  "competences": [
+    "Langages de programmation: C/C++, Embedded C, python,Matlab ,VHDL",
+    "Environnement de développements: STM32CubeIDE,STM32CubeMX,TouchGFX, Visual studio,Androida,LabVIEW,airwall, ISE,Modelsim, keil",
+    "Cartes de développements embarqués : Arduino,Raspberry Pi,Pi32,STM32,FRGA",
+    "Logiciels de conceptions et simulations : Proteus ISIS /ARES, Advanced Design System (ADS),tracert",
+    "Systèmes d’exploitation: windows,linux(Ubuntu),FreeRTOS",
+    "Systèmes de communications : i2c ,SPI,UART,TCP/IP,CAN"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": null
+    },
+    {
+      "langue": "Français",
+      "niveau": null
+    },
+    {
+      "langue": "Anglais",
+      "niveau": null
+    },
+    {
+      "langue": "Russe",
+      "niveau": null
+    }
+  ],
+  "experience": [
+    {
+      "poste": "stage d’ingénieur",
+      "entreprise": "Monastir Heptacrons",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-08",
+      "date_fin_YYYY-MM_ou_present": "2021-09",
+      "synthèse": "Environnement de classe intelligent via IOT à l'aide de stm32\nCommunication entre la STM32 et la Raspberry Pi\nMots-clés: STM32 ,Raspberry Pi ,STM32CubeIDE,IOT",
+      "citation_poste": "stage d’ingénieur"
+    },
+    {
+      "poste": "stage d’ingénieur",
+      "entreprise": "Monastir",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2021-07",
+      "date_fin_YYYY-MM_ou_present": "2021-08",
+      "synthèse": "Icôles et réalisation d’un contrôleur d’irrigation sans fil\nMots-clés :ThingsBoard ,Raspberry Pi ,ISIS Proteus ,c/c++ ,IOT",
+      "citation_poste": "stage d’ingénieur"
+    },
+    {
+      "poste": "stage d’initiation",
+      "entreprise": "Siliana",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2018-07",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "MIR, MICRO INFORMATIQUE & RESEAUX\n-Installation des cadres de surveillance\n-Dépannage et maintenance des ordinateurs",
+      "citation_poste": "stage d’initiation"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Diplôme d’ingénieur en Électronique spécialité microélectronique et systèmes embarqué",
+      "etablissement": "Institut Supérieur d’Informatique et de Mathématiques Monastir",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence fondamentale en Sciences et technologies d’information et de la communication",
+      "etablissement": "Institut Supérieur d’Informatique et de Mathématiques Monastir",
+      "date_debut_YYYY-MM": "2017",
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat en mathématiques",
+      "etablissement": "Lycée route Tunis bargou",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2016-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

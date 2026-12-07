@@ -1,0 +1,51 @@
+{
+  "nom_complet": "HAGUI MAHER",
+  "email": "haguiimahier@yahoo.fr",
+  "telephone": "+21650525309",
+  "localisation": "14 Rue de Medine 2062 cité ibn Khaldoun-TUNIS",
+  "titre_poste": "Ingénieur en Génie Civil",
+  "synthèse": null,
+  "competences": [
+    "Pilotage du chantier",
+    "Gestion des moyens humains et financiers",
+    "Gestion des achats",
+    "Coordination entre les différents intervenants",
+    "Préparation des attachements",
+    "Permis de conduire: TypeB depuis 2010"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "INGENIEUR",
+      "entreprise": "TRAVAUX POUR L'ENERGIE ET L'ENVIRONNEMENT et IMMOBILIERE ALSCE",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2013",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "PILOTAGE ET SUIVI DES ETUDES ET DE REALISATION DES TRAVAUX DE CONSTRUCTION D'UN IMMEUBLE RESIDENTIEL R+3 AVEC SOUS-SOL A EL KRAM",
+      "citation_poste": "INGENIEUR"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Diplôme National d’ingénieur en Génie Civil",
+      "etablissement": "Ecole Nationale d'Ingénieurs de Tunis (ENIT)",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2011",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Génie Civil",
+      "etablissement": "Institut Supérieur des Études Technologiques de Radès",
+      "date_debut_YYYY-MM": "2005",
+      "date_fin_YYYY-MM_ou_present": "2008",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat, section Mathématiques",
+      "etablissement": "Lycée El Manner Kasserine",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2005",
+      "status_realisation": "termine"
+    }
+  ]
+}

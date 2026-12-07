@@ -1,0 +1,75 @@
+{
+    "nom_complet": "Omar El BOUAISSI",
+    "email": "elbouaissioo@gmail.com",
+    "telephone": "+212618144238",
+    "localisation": "Rue Cherif Idrissi, MAARIF Casablanca",
+    "titre_poste": null,
+    "competences": [
+        "ANALYSE ET CONCEPTION: UML, MERISE",
+        "LANGAGES DE DEVELOPEMENT: JAVA, JEE, C, C++, PYTHON",
+        "SYSTEM D'EXPLOITATION: WINDOWS, LINUX",
+        "LANGAGES BASE DE DONNÉES: SQL SERVER, SQL, ORACLE",
+        "LANGAGES DEVELOPEMENT WEB: HTML, CSS3, JAVASCRIPT",
+        "FRAMEWORKS ET OUTILS DEV: SPRINGBOOT, REACTJS, NODEJS"
+    ],
+    "langues": [
+        {
+            "langue": "Français",
+            "niveau": "Courant (B2)"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Intermédiaire"
+        },
+        {
+            "langue": "Arabe",
+            "niveau": "Maternelle"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stagiaire Développeur Full Stack",
+            "entreprise": "6SOLUTIONS",
+            "debut": "Juillet 2023",
+            "fin": "Octobre 2023",
+            "description": "Développement d'INSTAGRAM CLONE : HTML, CSS, JAVASCRIPT, MySQL\nFramework: REACT JS, Spring Boot, NODEJS, TAILWIND"
+        },
+        {
+            "poste": "Stagiaire Développeur WEB",
+            "entreprise": "Project Up",
+            "debut": "Août 2022",
+            "fin": "September 2022",
+            "description": "Développement de la partie RFID Morocco offrant des services permettant une mise en œuvre optimale de l'identification intelligente dans vos mécanismes opérationnels.\nRéférence: https://rfidmorocco.com/"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Diplôme Ingénieur d'état en Informatique et réseaux option MIAGE",
+            "etablissement": "École Marocaine des Sciences de l'Ingénieur, EMSI",
+            "annee": "2021 - 2024"
+        },
+        {
+            "diplome": "1ère et 2ème Années Préparatoires",
+            "etablissement": "École Marocaine des Sciences de l'Ingénieur, EMSI",
+            "annee": "2019 - 2021"
+        },
+        {
+            "diplome": "BACCALaurÉAT INTERNATIONAL OPTION SCIENCE PHYSIQUE",
+            "etablissement": "LYCÉE MOHAMMED V / ESSAOUIRA",
+            "annee": "2018 - 2019"
+        },
+        {
+            "diplome": "Diplôme en Langue Français niveau B2",
+            "etablissement": "l'Institut Français d' Essaouira",
+            "annee": "2015 - 2016"
+        }
+    ],
+    "certifications": [
+        "Data Collection and Processing with Python/ University of Michigan/ Coursera",
+        "Developing Back-End Apps with Node.js and Express/ IBM",
+        "Advanced React/ META",
+        "Java For Android/ Vanderbilt University",
+        "Introduction to Agile Development and Scrum/ IBM",
+        "DevOps, Cloud and Agile Foundations/ IBM"
+    ]
+}

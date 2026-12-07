@@ -1,0 +1,951 @@
+{
+ "statistiques": {
+  "RH": {
+   "verdicts": {
+    "C": 94,
+    "A": 2,
+    "B": 4
+   },
+   "score>0": 21,
+   "scores_moy_passe1": 6.3,
+   "scores_moy_final": 6.7,
+   "cellules_modifiees": 9
+  },
+  "CDG": {
+   "verdicts": {
+    "C": 93,
+    "B": 5,
+    "A": 2
+   },
+   "score>0": 30,
+   "scores_moy_passe1": 9.9,
+   "scores_moy_final": 10.2,
+   "cellules_modifiees": 9
+  },
+  "COMPTA": {
+   "verdicts": {
+    "C": 81,
+    "B": 13,
+    "A": 6
+   },
+   "score>0": 55,
+   "scores_moy_passe1": 16.4,
+   "scores_moy_final": 18.5,
+   "cellules_modifiees": 39
+  },
+  "DEV": {
+   "verdicts": {
+    "C": 88,
+    "B": 9,
+    "A": 3
+   },
+   "score>0": 51,
+   "scores_moy_passe1": 24.5,
+   "scores_moy_final": 23.5,
+   "cellules_modifiees": 25
+  },
+  "DATA": {
+   "verdicts": {
+    "C": 99,
+    "B": 1
+   },
+   "score>0": 44,
+   "scores_moy_passe1": 4.2,
+   "scores_moy_final": 4.8,
+   "cellules_modifiees": 17
+  }
+ },
+ "modifications": [
+  {
+   "offre": "DEV",
+   "cv": "C00000000034",
+   "exigence": "E3",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M7",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000094",
+   "exigence": "E3",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M7",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000094",
+   "exigence": "E7",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000082",
+   "exigence": "E3",
+   "avant": "partiel",
+   "apres": "absent",
+   "motif": "M3",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000001",
+   "exigence": "E4",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000002",
+   "exigence": "E4",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000003",
+   "exigence": "E4",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000002",
+   "exigence": "E5",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000003",
+   "exigence": "E5",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000003",
+   "exigence": "E6",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000040",
+   "exigence": "E4",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000040",
+   "exigence": "E5",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000040",
+   "exigence": "E6",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000043",
+   "exigence": "E6",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000046",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M6",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000037",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M6",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000035",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M6",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000045",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M6",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000090",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M6",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000083",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M6",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000020",
+   "exigence": "E8",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000082",
+   "exigence": "E8",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000050",
+   "exigence": "E2",
+   "avant": "partiel",
+   "apres": "absent",
+   "motif": "M5",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000003",
+   "exigence": "E2",
+   "avant": "partiel",
+   "apres": "absent",
+   "motif": "M5",
+   "source": "manuel"
+  },
+  {
+   "offre": "DEV",
+   "cv": "C00000000084",
+   "exigence": "E7",
+   "avant": "partiel",
+   "apres": "absent",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000002",
+   "exigence": "E1",
+   "avant": "partiel",
+   "apres": "absent",
+   "motif": "M5",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000086",
+   "exigence": "E8",
+   "avant": "partiel",
+   "apres": "absent",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000009",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "satisfait",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000006",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000015",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000031",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000033",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000035",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000042",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000043",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000047",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000048",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000082",
+   "exigence": "E10",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000015",
+   "exigence": "E5",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000014",
+   "exigence": "E6",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000015",
+   "exigence": "E6",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "DATA",
+   "cv": "C00000000076",
+   "exigence": "E3",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000002",
+   "exigence": "E5",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000013",
+   "exigence": "E5",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000035",
+   "exigence": "E5",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000053",
+   "exigence": "E5",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000059",
+   "exigence": "E5",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000061",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M8",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000065",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M8",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000067",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M8",
+   "source": "manuel"
+  },
+  {
+   "offre": "CDG",
+   "cv": "C00000000070",
+   "exigence": "E8",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M8",
+   "source": "manuel"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000002",
+   "exigence": "E9",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000010",
+   "exigence": "E9",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000033",
+   "exigence": "E9",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000046",
+   "exigence": "E9",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000016",
+   "exigence": "E9",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M3",
+   "source": "manuel"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000053",
+   "exigence": "E9",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M9",
+   "source": "manuel"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000092",
+   "exigence": "E9",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M3",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000026",
+   "exigence": "E4",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000061",
+   "exigence": "E4",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000063",
+   "exigence": "E4",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000064",
+   "exigence": "E4",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000068",
+   "exigence": "E4",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000069",
+   "exigence": "E4",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000073",
+   "exigence": "E4",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M2",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000058",
+   "exigence": "E2",
+   "avant": "partiel",
+   "apres": "satisfait",
+   "motif": "M4",
+   "source": "manuel"
+  },
+  {
+   "offre": "RH",
+   "cv": "C00000000057",
+   "exigence": "E3",
+   "avant": "partiel",
+   "apres": "absent",
+   "motif": "M1",
+   "source": "manuel"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000001",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "satisfait",
+   "motif": "M2",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000002",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "satisfait",
+   "motif": "M2",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000004",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000005",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "satisfait",
+   "motif": "M2",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000013",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "satisfait",
+   "motif": "M2",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000014",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000016",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000017",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000019",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000026",
+   "exigence": "E7",
+   "avant": "partiel",
+   "apres": "absent",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000027",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000028",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000032",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000035",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "satisfait",
+   "motif": "M2",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000047",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000051",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000052",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000053",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000055",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000056",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000057",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000058",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000059",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000075",
+   "exigence": "E7",
+   "avant": "partiel",
+   "apres": "satisfait",
+   "motif": "M2",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000077",
+   "exigence": "E7",
+   "avant": "satisfait",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000085",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000087",
+   "exigence": "E7",
+   "avant": "partiel",
+   "apres": "satisfait",
+   "motif": "M2",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000089",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000092",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000095",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000097",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  },
+  {
+   "offre": "COMPTA",
+   "cv": "C00000000098",
+   "exigence": "E7",
+   "avant": "absent",
+   "apres": "partiel",
+   "motif": "M1",
+   "source": "règle"
+  }
+ ]
+}

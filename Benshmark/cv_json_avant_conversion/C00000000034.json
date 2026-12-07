@@ -1,0 +1,72 @@
+{
+    "nom_complet": "EL MEHDI ARGAB",
+    "email": "mehdi.argab@gmail.com",
+    "telephone": "+212644701220",
+    "localisation": "SALE, MAROC",
+    "titre_poste": "Ingénieur en Développement Web et Mobile",
+    "competences": [
+        "Modélisation : UML et Merise",
+        "SGBD : SQLServer, MySQL, Oracle, MongoDB",
+        "BackEnd : .Net(ADO.NET, ASP.NET core), PHP(Laravel, symfony), JAVA(JEE, Spring Boot), Python, Json, Xml(xsd, dtd, XPath)",
+        "FronEnd : HTML, CSS, Bootstrap, JavaScript, jQuery, Angular",
+        "Mobile : Android (JAVA), Flutter"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": null
+        },
+        {
+            "langue": "Anglais",
+            "niveau": null
+        },
+        {
+            "langue": "Français",
+            "niveau": null
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stagiaire en Développement web",
+            "entreprise": "ALTEN Rabat",
+            "debut": "juillet 2023",
+            "fin": "août 2023",
+            "description": "Conception et développement d'une application web dédiée à la gestion des congés des consultants au sein de l'entreprise. Outils : Nodejs express, google API, Microsoft graph API, SQLite"
+        },
+        {
+            "poste": "Stagiaire en Développement web",
+            "entreprise": "MARIT Rabat",
+            "debut": "juillet 2022",
+            "fin": "septembre 2022",
+            "description": "Conception et développement d'une application web dédiée à la réservation de moteurs et circuits. Outils : Laravel, bootstrap, HTML, CSS, jQuery, MySQL"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Ingénierie en développement web et mobile",
+            "etablissement": "Institut supérieur d'ingénierie et des affaires (ISGA) Rabat",
+            "annee": "De 2021 à juin 2024"
+        },
+        {
+            "diplome": "Technicien spécialisé en techniques de developpement informatique",
+            "etablissement": "ISTA Sala Al Jadida Salé",
+            "annee": "De 2018 à 2020"
+        },
+        {
+            "diplome": "Formation en conception et dessin assistée par ordinateur (CAO/DAO)",
+            "etablissement": "ISTA Hay Salam Salé",
+            "annee": "De 2016 à 2017"
+        },
+        {
+            "diplome": "Technicien Spécialisé en électromécanique des systèmes Automatisés",
+            "etablissement": "ISTA Hay Salam Salé",
+            "annee": "De 2014 à 2016"
+        },
+        {
+            "diplome": "Baccalauréat - Science de la vie et de la terre",
+            "etablissement": "Rabat",
+            "annee": "De 2013 à 2014"
+        }
+    ],
+    "certifications": []
+}

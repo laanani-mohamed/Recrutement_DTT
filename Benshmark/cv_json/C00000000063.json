@@ -1,0 +1,76 @@
+{
+  "nom_complet": "Thierry Blanchard",
+  "email": "thierry.blanchard@example.com",
+  "telephone": "+33 6 39 98 41 24",
+  "localisation": "Paris La Défense (92)",
+  "titre_poste": "Chef comptable",
+  "synthèse": "Chef comptable de groupe avec 18 ans d'expérience dans l'immobilier et l'industrie. Responsable des clôtures, de la consolidation statutaire et de la relation avec les commissaires aux comptes.",
+  "competences": [
+    "Management d'équipe comptable",
+    "Clôtures mensuelles et annuelles",
+    "Consolidation",
+    "Normes IFRS et French GAAP",
+    "Relation avec les commissaires aux comptes",
+    "Contrôle interne",
+    "Sage X3",
+    "SAP FI",
+    "Magnitude",
+    "Fiscalité des sociétés",
+    "Excel avancé"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant professionnel"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Chef comptable groupe",
+      "entreprise": "Groupe Aurélys Immobilier",
+      "secteur_activite": "Immobilier",
+      "date_debut_YYYY-MM": "2016-06",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Encadrement de 8 comptables (12 sociétés, 1,2 Md€ d'actifs). Responsable de la production des comptes sociaux et consolidés en IFRS, de la liasse fiscale et de la relation avec 2 commissaires aux comptes. Passage du premier arrêté comptable de J+25 à J+15 et migration de la comptabilité vers Sage X3.",
+      "citation_poste": "Chef comptable groupe"
+    },
+    {
+      "poste": "Responsable comptable",
+      "entreprise": "Établissements Dumas & Fils",
+      "secteur_activite": "Industrie / Négoce de matériaux",
+      "date_debut_YYYY-MM": "2010-03",
+      "date_fin_YYYY-MM_ou_present": "2016-05",
+      "synthèse": "Responsable d'une équipe de 4 personnes. Clôtures, reporting mensuel au siège, mise en place d'un plan de contrôle interne, gestion de la fiscalité (IS, TVA, CVAE).",
+      "citation_poste": "Responsable comptable"
+    },
+    {
+      "poste": "Comptable",
+      "entreprise": "Imprimerie Gaillard",
+      "secteur_activite": "Imprimerie",
+      "date_debut_YYYY-MM": "2006-09",
+      "date_fin_YYYY-MM_ou_present": "2010-02",
+      "synthèse": "Comptable unique puis comptable général : tenue complète de la comptabilité, paie en comptabilité, relation avec l'expert-comptable.",
+      "citation_poste": "Comptable"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "DSCG – Diplôme supérieur de comptabilité et de gestion",
+      "etablissement": "INTEC – CNAM, Paris",
+      "date_debut_YYYY-MM": "2007-09",
+      "date_fin_YYYY-MM_ou_present": "2010-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "DCG – Diplôme de comptabilité et de gestion",
+      "etablissement": "Lycée Jacques Decour, Paris",
+      "date_debut_YYYY-MM": "2004-09",
+      "date_fin_YYYY-MM_ou_present": "2007-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

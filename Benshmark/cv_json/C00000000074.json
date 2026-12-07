@@ -1,0 +1,75 @@
+{
+  "nom_complet": "Claire Dumont",
+  "email": "claire.dumont@example.net",
+  "telephone": "06 39 98 18 67",
+  "localisation": "Lyon (69002)",
+  "titre_poste": "Trésorière d'entreprise",
+  "synthèse": "Trésorière d'un groupe de distribution spécialisée (CA 1,1 Md€). 10 ans d'expérience en trésorerie corporate : gestion de la liquidité, financement, couverture de change et de taux.",
+  "competences": [
+    "Gestion de trésorerie",
+    "Cash pooling",
+    "Prévisions de trésorerie",
+    "Couverture de change et de taux",
+    "Financement bancaire et covenants",
+    "SWIFT / EBICS",
+    "Kyriba",
+    "Relations bancaires",
+    "Reporting au CFO",
+    "Excel"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Courant"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Trésorière",
+      "entreprise": "Groupe Savoie Équipement",
+      "secteur_activite": "Distribution spécialisée",
+      "date_debut_YYYY-MM": "2019-04",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Gestion de la liquidité de 22 sociétés dans 5 pays : cash pooling notionnel, prévisions à 12 mois et suivi quotidien des positions. Négociation d'un crédit syndiqué de 150 M€ avec 5 banques, suivi des covenants. Mise en place de Kyriba et de la couverture du risque de change USD (swaps et achats à terme).",
+      "citation_poste": "Trésorière"
+    },
+    {
+      "poste": "Trésorière adjointe",
+      "entreprise": "Groupe Savoie Équipement",
+      "secteur_activite": "Distribution spécialisée",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2019-03",
+      "synthèse": "Paiements internationaux, rapprochements, gestion des cautions et garanties, reporting de la dette nette.",
+      "citation_poste": "Trésorière adjointe"
+    },
+    {
+      "poste": "Gestionnaire de trésorerie",
+      "entreprise": "Banque Régionale du Rhône (service Corporate)",
+      "secteur_activite": "Banque",
+      "date_debut_YYYY-MM": "2014-09",
+      "date_fin_YYYY-MM_ou_present": "2016-08",
+      "synthèse": "Suivi des comptes de clients entreprises, instruction de demandes de financement court terme et préparation des dossiers de crédit.",
+      "citation_poste": "Gestionnaire de trésorerie"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master Banque Finance Assurance – spécialité Trésorerie d'entreprise",
+      "etablissement": "Université Lyon 3 – IAE",
+      "date_debut_YYYY-MM": "2012-09",
+      "date_fin_YYYY-MM_ou_present": "2014-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence Économie-Gestion",
+      "etablissement": "Université Lyon 2",
+      "date_debut_YYYY-MM": "2009-09",
+      "date_fin_YYYY-MM_ou_present": "2012-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+    "nom_complet": "SAID EL ARISS EL IDRISSI",
+    "email": "saidariss3@gmail.com",
+    "telephone": "+212706163014",
+    "localisation": "IMM 46 APPT 132 RIAD BEN CHAIB BERRECHID",
+    "titre_poste": "ÉLÈVE INGÉNIEUR EN GÉNIE INFORMATIQUE à l’EHTP",
+    "competences": [
+        "Java",
+        "Javascript",
+        "Typescript",
+        "Angular",
+        "React",
+        "JEE",
+        "SpringBoot",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Oracle",
+        "Git",
+        "Github",
+        "Docker",
+        "Kubernetes",
+        "Docker Swarm",
+        "AGILE ENVIRONMENT (Scrum)"
+    ],
+    "langues": [],
+    "experience": [
+        {
+            "poste": "Stage en Développement Web",
+            "entreprise": "Leyton",
+            "debut": "Juillet 2022",
+            "fin": null,
+            "description": "Implémentation d’une solution de visite guidée simple et personnalisable pour guider les utilisateurs à utiliser d’une façon rapide l’application ."
+        },
+        {
+            "poste": "Stage en Développement IoT",
+            "entreprise": "ABA technology",
+            "debut": "Juillet 2023",
+            "fin": "Août 2023",
+            "description": "Dans le cadre d’un projet visant à développer une plateforme IoT adaptable aux besoins spécifiques de chaque client, ma mission consistait à mettre en place un service de notification ."
+        },
+        {
+            "poste": "Chef du pôle conseil",
+            "entreprise": "EHTP CONSULTING CLUB",
+            "debut": "2022",
+            "fin": "2023",
+            "description": null
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "ÉLÈVE INGÉNIEUR EN GÉNIE INFORMATIQUE",
+            "etablissement": "ÉCOLE HASSANIA DES TRAVAUX PUBLICS",
+            "annee": "2021 – présent"
+        },
+        {
+            "diplome": "CLASSES PRÉPARATOIRES AUX GRANDES ÉCOLES",
+            "etablissement": "LYCÉE MOHAMMED 5",
+            "annee": "Sep 2018 – Juin 2020"
+        },
+        {
+            "diplome": "BACCALaurÉAT EN SCIENCE MATHÉMATIQUES",
+            "etablissement": "LYCÉE OULED HRIZ",
+            "annee": "Juin 2018"
+        }
+    ],
+    "certifications": []
+}

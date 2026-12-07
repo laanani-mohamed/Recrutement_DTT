@@ -1,0 +1,108 @@
+{
+  "nom_complet": "Ghizlane GHAYA",
+  "email": "ghayaghizlane2@gmail.com",
+  "telephone": "+212629177260",
+  "localisation": "Khouribga, Morocco",
+  "titre_poste": "Étudiante ambitieuse en 3ème année du cycle d'ingénieur en Génie Logiciel",
+  "synthèse": null,
+  "competences": [
+    "Merise",
+    "UML",
+    "Python",
+    "Java",
+    "JEE",
+    "JavaScript",
+    "C",
+    "C++",
+    "C#",
+    "Html",
+    "Css",
+    "PHP",
+    "ReactJS",
+    "Angular",
+    "Spring boot",
+    "Node.JS",
+    "Bootstrap",
+    "ElectronJs",
+    "Express",
+    "React native",
+    "Swift",
+    "Bases de données relationnelles",
+    "Oracle",
+    "Mysql",
+    "Postgresql",
+    "Mongodb",
+    "Hbase",
+    "Neo4j",
+    "Github",
+    "Docker",
+    "Jenkins",
+    "Kubernetes",
+    "IBM Introduction to DevOps Coursera",
+    "Complete your knowledge of Angular openclassrooms"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "8/8"
+    },
+    {
+      "langue": "Français",
+      "niveau": "6/8"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "5/8"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Developeur full-stack",
+      "entreprise": "UM6P BENGUERIR",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "synthèse": "conception et développement d'une application web innovante axée sur la détection en temps réel des équipements de protection individuelle (EPI). Technologies : Python (Flask) , Java script (React) , Deep learning (Yolo-nas)",
+      "citation_poste": "Developeur full-stack"
+    },
+    {
+      "poste": "Développeur full stack",
+      "entreprise": "pôle mines groupe OCP khouribga",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-08",
+      "date_fin_YYYY-MM_ou_present": null,
+      "synthèse": "Développement d'une application desktop pour la gestion des Conventions de stage. Technologies : Javascript , Electron js",
+      "citation_poste": "Développeur full stack"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Cycle d'Ingénieur :Génie Logiciel",
+      "etablissement": "École nationale des sciences appliquées de Khouribga",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "1337 Future is Loading | 42 Network",
+      "etablissement": "1337 Khouribga, Morocco",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Cycle Préparatoire",
+      "etablissement": "École nationale des sciences appliquées de Khouribga",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat scientifique",
+      "etablissement": "Anas Bno Malik El Kelaa des Srarhna, Morocco",
+      "date_debut_YYYY-MM": "2017",
+      "date_fin_YYYY-MM_ou_present": "2018",
+      "status_realisation": "termine"
+    }
+  ]
+}

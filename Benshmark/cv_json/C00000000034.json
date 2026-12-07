@@ -1,0 +1,86 @@
+{
+  "nom_complet": "EL MEHDI ARGAB",
+  "email": "mehdi.argab@gmail.com",
+  "telephone": "+212644701220",
+  "localisation": "SALE, MAROC",
+  "titre_poste": "Ingénieur en Développement Web et Mobile",
+  "synthèse": null,
+  "competences": [
+    "Modélisation : UML et Merise",
+    "SGBD : SQLServer, MySQL, Oracle, MongoDB",
+    "BackEnd : .Net(ADO.NET, ASP.NET core), PHP(Laravel, symfony), JAVA(JEE, Spring Boot), Python, Json, Xml(xsd, dtd, XPath)",
+    "FronEnd : HTML, CSS, Bootstrap, JavaScript, jQuery, Angular",
+    "Mobile : Android (JAVA), Flutter"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": null
+    },
+    {
+      "langue": "Anglais",
+      "niveau": null
+    },
+    {
+      "langue": "Français",
+      "niveau": null
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Stagiaire en Développement web",
+      "entreprise": "ALTEN Rabat",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2023-07",
+      "date_fin_YYYY-MM_ou_present": "2023-08",
+      "synthèse": "Conception et développement d'une application web dédiée à la gestion des congés des consultants au sein de l'entreprise. Outils : Nodejs express, google API, Microsoft graph API, SQLite",
+      "citation_poste": "Stagiaire en Développement web"
+    },
+    {
+      "poste": "Stagiaire en Développement web",
+      "entreprise": "MARIT Rabat",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2022-07",
+      "date_fin_YYYY-MM_ou_present": "2022-09",
+      "synthèse": "Conception et développement d'une application web dédiée à la réservation de moteurs et circuits. Outils : Laravel, bootstrap, HTML, CSS, jQuery, MySQL",
+      "citation_poste": "Stagiaire en Développement web"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Ingénierie en développement web et mobile",
+      "etablissement": "Institut supérieur d'ingénierie et des affaires (ISGA) Rabat",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2024-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Technicien spécialisé en techniques de developpement informatique",
+      "etablissement": "ISTA Sala Al Jadida Salé",
+      "date_debut_YYYY-MM": "2018",
+      "date_fin_YYYY-MM_ou_present": "2020",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Formation en conception et dessin assistée par ordinateur (CAO/DAO)",
+      "etablissement": "ISTA Hay Salam Salé",
+      "date_debut_YYYY-MM": "2016",
+      "date_fin_YYYY-MM_ou_present": "2017",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Technicien Spécialisé en électromécanique des systèmes Automatisés",
+      "etablissement": "ISTA Hay Salam Salé",
+      "date_debut_YYYY-MM": "2014",
+      "date_fin_YYYY-MM_ou_present": "2016",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat - Science de la vie et de la terre",
+      "etablissement": "Rabat",
+      "date_debut_YYYY-MM": "2013",
+      "date_fin_YYYY-MM_ou_present": "2014",
+      "status_realisation": "termine"
+    }
+  ]
+}

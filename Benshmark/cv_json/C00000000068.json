@@ -1,0 +1,70 @@
+{
+  "nom_complet": "Sara Ouazzani",
+  "email": "sara.ouazzani@example.net",
+  "telephone": "06 00 00 76 89",
+  "localisation": "Marrakech, Maroc",
+  "titre_poste": "Comptable en cabinet d'expertise comptable",
+  "synthèse": "Comptable en cabinet depuis 5 ans, en charge de la tenue de la comptabilité et des déclarations fiscales d'une quarantaine de sociétés (commerce, services, hôtellerie).",
+  "competences": [
+    "Tenue de comptabilité",
+    "Déclaration de TVA",
+    "Impôt sur les sociétés (IS)",
+    "Liasse fiscale",
+    "Déclarations CNSS",
+    "Bilans et situations intermédiaires",
+    "CGNC",
+    "Sage Comptabilité",
+    "Excel",
+    "Relation clients"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Moyen"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Comptable",
+      "entreprise": "Cabinet d'expertise comptable Hakim & Associés",
+      "secteur_activite": "Expertise comptable",
+      "date_debut_YYYY-MM": "2021-06",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Tenue de la comptabilité de 40 sociétés, déclarations mensuelles de TVA, acomptes d'IS, déclarations CNSS, établissement des bilans et des liasses fiscales. Interface avec les clients pour la collecte des pièces et la présentation des comptes.",
+      "citation_poste": "Comptable"
+    },
+    {
+      "poste": "Comptable stagiaire puis comptable",
+      "entreprise": "Fiduciaire Atlas Gestion",
+      "secteur_activite": "Expertise comptable",
+      "date_debut_YYYY-MM": "2019-09",
+      "date_fin_YYYY-MM_ou_present": "2021-05",
+      "synthèse": "Stage de 6 mois puis CDI : saisie, lettrage, déclarations de TVA, préparation des dossiers de bilan.",
+      "citation_poste": "Comptable stagiaire puis comptable"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Licence professionnelle Comptabilité – Fiscalité",
+      "etablissement": "Faculté des Sciences Juridiques, Économiques et Sociales de Marrakech",
+      "date_debut_YYYY-MM": "2018-09",
+      "date_fin_YYYY-MM_ou_present": "2019-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Technicien Spécialisé en Comptabilité",
+      "etablissement": "OFPPT Marrakech",
+      "date_debut_YYYY-MM": "2016-09",
+      "date_fin_YYYY-MM_ou_present": "2018-07",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "nom_complet": "Salma Idrissi",
+  "email": "salma.idrissi@example.net",
+  "telephone": "06 00 00 34 11",
+  "localisation": "Casablanca, Maroc",
+  "titre_poste": "Aide-comptable – comptabilité fournisseurs",
+  "synthèse": "Jeune comptable avec 2 ans d'expérience en comptabilité fournisseurs, rigoureuse et à l'aise avec les outils informatiques. Souhaite évoluer vers la comptabilité générale.",
+  "competences": [
+    "Comptabilité fournisseurs",
+    "Saisie et contrôle des factures",
+    "Lettrage",
+    "Rapprochement bancaire",
+    "Plan comptable CGNC",
+    "TVA",
+    "Sage Comptabilité 100c",
+    "Excel",
+    "Esprit d'équipe"
+  ],
+  "langues": [
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    },
+    {
+      "langue": "Français",
+      "niveau": "Courant"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Intermédiaire"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Aide-comptable",
+      "entreprise": "Distribution Atlas Négoce",
+      "secteur_activite": "Négoce / Distribution",
+      "date_debut_YYYY-MM": "2024-10",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Saisie et imputation de 400 factures fournisseurs par mois, lettrage des comptes, préparation des règlements (chèques, virements), rapprochement avec les relevés fournisseurs et traitement des litiges avec les achats.",
+      "citation_poste": "Aide-comptable"
+    },
+    {
+      "poste": "Stagiaire comptable",
+      "entreprise": "Fiduciaire Chraibi & Associés",
+      "secteur_activite": "Expertise comptable",
+      "date_debut_YYYY-MM": "2024-03",
+      "date_fin_YYYY-MM_ou_present": "2024-08",
+      "synthèse": "Saisie comptable de 15 dossiers clients, déclaration de TVA mensuelle, classement et archivage des pièces.",
+      "citation_poste": "Stagiaire comptable"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Licence fondamentale en Sciences Économiques et Gestion – option Comptabilité",
+      "etablissement": "Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebaâ, Casablanca",
+      "date_debut_YYYY-MM": "2021-09",
+      "date_fin_YYYY-MM_ou_present": "2024-06",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat Sciences Économiques",
+      "etablissement": "Lycée Al Massira, Casablanca",
+      "date_debut_YYYY-MM": "2020-09",
+      "date_fin_YYYY-MM_ou_present": "2021-06",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "_note": "Index de provenance de cv_json/. Les 100 fichiers sont nommés C + 11 chiffres (C00000000001 … C00000000100), même formule que APP_/process_queue.py. C…001–050 : CV déjà présents (renommés depuis N.json), convertis au gabarit APP_ (voir 'conversion'). C…051–080 : 30 CV fictifs écrits à la main (10 RH, 10 comptabilité, 10 finance), identités fictives (emails @example.*, téléphones de plages réservées à la fiction ou de forme improbable). C…081–100 : les 20 CV de notebook/donnees_test_20cv (contenu identique, identité fictive ajoutée ; 'ancien_id' = identifiant utilisé dans attendu.json et resultats_20cv.json). schema 'APP_' = APP_/schemas.py (SCHEMA_CV) ; 'legacy' = poste/entreprise/debut/fin/description, formation/annee, certifications. Conversion legacy -> APP_ : debut/fin -> date_debut_YYYY-MM / date_fin_YYYY-MM_ou_present (normalisées, année seule conservée telle quelle, année masquée 20xx -> null) ; description -> synthèse ; citation_poste = poste ; secteur_activite et synthèse globale = null (absents du CV d'origine) ; annee -> dates de formation ; status_realisation déduit des dates (présent ou date future -> 'en cours', date passée -> 'termine', sans date -> 'autre') ; certifications ajoutées à la fin de competences.",
+  "cv": {
+    "C00000000001": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "C00000000001.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "training fusionné dans formation ; dates des expériences normalisées"
+    },
+    "C00000000002": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "C00000000002.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000003": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "C00000000003.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000004": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "4.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000005": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "5.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000006": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "6.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000007": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "7.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000008": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "8.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000009": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "9.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000010": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "10.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000011": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "11.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000012": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "12.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000013": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "13.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000014": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "14.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000015": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "15.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000016": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "16.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000017": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "17.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000018": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "18.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000019": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "19.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000020": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "20.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000021": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "21.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000022": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "22.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000023": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "23.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000024": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "24.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000025": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "25.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000026": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "26.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000027": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "27.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000028": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "28.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000029": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "29.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000030": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "30.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000031": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "31.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000032": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "32.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000033": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "33.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000034": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "34.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000035": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "35.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000036": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "36.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000037": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "37.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000038": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "38.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000039": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "39.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000040": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "40.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000041": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "41.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000042": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "42.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000043": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "43.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000044": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "44.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000045": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "45.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000046": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "46.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000047": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "47.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000048": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "48.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000049": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "49.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000050": {
+      "origine": "existant (cv_json d'origine)",
+      "ancien_nom": "50.json",
+      "schema": "APP_",
+      "domaine": null,
+      "langue": null,
+      "conversion": "converti du format legacy vers APP_ (original conservé dans cv_json_avant_conversion/)"
+    },
+    "C00000000051": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000052": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000053": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000054": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000055": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000056": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000057": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000058": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000059": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000060": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "RH",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000061": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000062": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000063": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000064": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000065": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000066": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000067": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000068": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000069": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000070": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "comptabilité",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000071": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000072": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000073": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000074": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000075": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000076": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000077": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000078": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "fr",
+      "schema": "APP_"
+    },
+    "C00000000079": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000080": {
+      "origine": "synthétique (fictif, écrit à la main)",
+      "domaine": "finance",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000081": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "A1_ingenieur_petrole_ML",
+      "ancien_fichier": "cv_A1_ingenieur_petrole_ML.json",
+      "groupe_benchmark": "A",
+      "domaine": "data / IA",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000082": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "A2_manager_electronique_grand_public",
+      "ancien_fichier": "cv_A2_manager_electronique_grand_public.json",
+      "groupe_benchmark": "A",
+      "domaine": "data / IA",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000083": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "A3_developpeur_projets_NLP_vision",
+      "ancien_fichier": "cv_A3_developpeur_projets_NLP_vision.json",
+      "groupe_benchmark": "A",
+      "domaine": "data / IA",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000084": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "A4_ingenieur_RD_ML_vision",
+      "ancien_fichier": "cv_A4_ingenieur_RD_ML_vision.json",
+      "groupe_benchmark": "A",
+      "domaine": "data / IA",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000085": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "A5_data_analyst_stats",
+      "ancien_fichier": "cv_A5_data_analyst_stats.json",
+      "groupe_benchmark": "A",
+      "domaine": "data / IA",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000086": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "A6_consultant_BI_projets_ML",
+      "ancien_fichier": "cv_A6_consultant_BI_projets_ML.json",
+      "groupe_benchmark": "A",
+      "domaine": "data / IA",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000087": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "A7_consultant_sante_analytique",
+      "ancien_fichier": "cv_A7_consultant_sante_analytique.json",
+      "groupe_benchmark": "A",
+      "domaine": "data / IA",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000088": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "A8_manager_IT_cloud_streaming",
+      "ancien_fichier": "cv_A8_manager_IT_cloud_streaming.json",
+      "groupe_benchmark": "A",
+      "domaine": "data / IA",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000089": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "B1_technicien_support_IT",
+      "ancien_fichier": "cv_B1_technicien_support_IT.json",
+      "groupe_benchmark": "B",
+      "domaine": "informatique voisine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000090": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "B2_stagiaire_cloud_reseau",
+      "ancien_fichier": "cv_B2_stagiaire_cloud_reseau.json",
+      "groupe_benchmark": "B",
+      "domaine": "informatique voisine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000091": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "B3_consultant_analytique_web_compta",
+      "ancien_fichier": "cv_B3_consultant_analytique_web_compta.json",
+      "groupe_benchmark": "B",
+      "domaine": "informatique voisine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000092": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "B4_consultant_infrastructure_IT",
+      "ancien_fichier": "cv_B4_consultant_infrastructure_IT.json",
+      "groupe_benchmark": "B",
+      "domaine": "informatique voisine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000093": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "B5_enseignant_informatique",
+      "ancien_fichier": "cv_B5_enseignant_informatique.json",
+      "groupe_benchmark": "B",
+      "domaine": "informatique voisine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000094": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "B6_developpeur_drupal_web",
+      "ancien_fichier": "cv_B6_developpeur_drupal_web.json",
+      "groupe_benchmark": "B",
+      "domaine": "informatique voisine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000095": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "C1_rh_relations_employes",
+      "ancien_fichier": "cv_C1_rh_relations_employes.json",
+      "groupe_benchmark": "C",
+      "domaine": "hors domaine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000096": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "C2_chef_cuisinier",
+      "ancien_fichier": "cv_C2_chef_cuisinier.json",
+      "groupe_benchmark": "C",
+      "domaine": "hors domaine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000097": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "C3_enseignante_petite_enfance",
+      "ancien_fichier": "cv_C3_enseignante_petite_enfance.json",
+      "groupe_benchmark": "C",
+      "domaine": "hors domaine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000098": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "C4_assistante_sante_hopital",
+      "ancien_fichier": "cv_C4_assistante_sante_hopital.json",
+      "groupe_benchmark": "C",
+      "domaine": "hors domaine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000099": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "C5_commerciale_immobilier_cosmetique",
+      "ancien_fichier": "cv_C5_commerciale_immobilier_cosmetique.json",
+      "groupe_benchmark": "C",
+      "domaine": "hors domaine",
+      "langue": "en",
+      "schema": "APP_"
+    },
+    "C00000000100": {
+      "origine": "repris de notebook/donnees_test_20cv",
+      "ancien_id": "C6_comptable_investissement",
+      "ancien_fichier": "cv_C6_comptable_investissement.json",
+      "groupe_benchmark": "C",
+      "domaine": "hors domaine",
+      "langue": "en",
+      "schema": "APP_"
+    }
+  }
+}

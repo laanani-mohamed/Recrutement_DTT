@@ -1,0 +1,78 @@
+{
+  "nom_complet": "Tyler Brooks",
+  "email": "tyler.brooks@example.net",
+  "telephone": "(614) 555-0123",
+  "localisation": "Columbus, OH",
+  "titre_poste": "IT Technology Specialist",
+  "synthèse": "IT analyst and field service technician with extensive experience in hardware and software troubleshooting, desktop and network support, and project management. Skilled in Windows server installation, Active Directory, TCP/IP networking and cabling; basic web development with HTML and Python.",
+  "competences": [
+    "TCP/IP",
+    "Network monitoring",
+    "Storage management",
+    "Desktop support",
+    "Active Directory",
+    "Windows Server 2000/2003/2008",
+    "Microsoft Office",
+    "Windows XP/Vista/7/8",
+    "Network security",
+    "Network cabling and fiber optic installation",
+    "Routers",
+    "Domino Server",
+    "Web development (HTML, Python)",
+    "Tier 1-3 support",
+    "Project management"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "IT Technology Specialist",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2015-09",
+      "date_fin_YYYY-MM_ou_present": "2016-04",
+      "synthèse": "Monitored multiple databases to keep track of company inventory, led key projects, provided onsite training and Tier 1, 2 and 3 support. Serviced, repaired and installed system hardware, software, PCs and POS equipment, installed network cable and managed the telecom phone system.",
+      "citation_poste": "IT Technology Specialist"
+    },
+    {
+      "poste": "Field Service Tech",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2014-03",
+      "date_fin_YYYY-MM_ou_present": "2015-04",
+      "synthèse": "Provided Tier 1 and Tier 2 support and Tier 3 support to customers on operational and maintenance aspects of system equipment.",
+      "citation_poste": "Field Service Tech"
+    },
+    {
+      "poste": "Information Technology Specialist",
+      "entreprise": null,
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2006-09",
+      "date_fin_YYYY-MM_ou_present": "2010-08",
+      "synthèse": "Provided hardware, software and OS support for PCs and laptops, managed Active Directory requests, network IDs, email accounts and remote desktop support. Analyzed network issues leading to the installation of a T1 line, set up and maintained a LAN with cable and fiber optic connections, configured routers and servers, developed internet access and antivirus policies and trained end users.",
+      "citation_poste": "Information Technology Specialist"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Bachelor of Science in Business Management",
+      "etablissement": "National American University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2005-08",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Associate Degree in Business Computer Programming",
+      "etablissement": "Robeson Community College",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "1992-05",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "CompTIA Network+ and CompTIA A+ certifications",
+      "etablissement": null,
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2014-02",
+      "status_realisation": "termine"
+    }
+  ]
+}

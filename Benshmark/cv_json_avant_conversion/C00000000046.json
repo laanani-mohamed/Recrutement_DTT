@@ -1,0 +1,112 @@
+{
+    "nom_complet": "WALID AHDOUF",
+    "email": "ahdoufwalid@gmail.com",
+    "telephone": "+212606695961",
+    "localisation": "Casablanca, Morocco",
+    "titre_poste": "Software Engineering Student (Looking for PFE Internship)",
+    "competences": [
+        "C",
+        "C++",
+        "Java",
+        "Python",
+        "Javascript",
+        "Typescript",
+        "PHP",
+        "MySQL",
+        "Oracle PL/SQL",
+        "Firebase",
+        "Postgresql",
+        "Postgis",
+        "Redis",
+        "Neo4j",
+        "MongoDB",
+        "Spring Boot",
+        "JavaFX",
+        "JEE",
+        "Next.JS",
+        "React.js",
+        "Node.js",
+        "Angular",
+        "Flutter",
+        "Android",
+        "Bash",
+        "Docker",
+        "Git",
+        "Github actions",
+        "kafka",
+        "LaTeX"
+    ],
+    "langues": [
+        {
+            "langue": "Arabic",
+            "niveau": "Native Language"
+        },
+        {
+            "langue": "French",
+            "niveau": "Professional Working Proficiency"
+        },
+        {
+            "langue": "English",
+            "niveau": "Professional Working Proficiency"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "End of Year Internship (PFA)",
+            "entreprise": "Nevada IT Solutions",
+            "debut": "04/2023",
+            "fin": "07/2023",
+            "description": "Revamped Cartography Solution (Cartonova.xyz). Full-rewrite with Next.js 13 and Express.js. Enhanced UX using Tailwind CSS, integrated new map providers. Upgraded Android app to support Android 34."
+        },
+        {
+            "poste": "Full-Stack Developer",
+            "entreprise": "Fiverr.com",
+            "debut": "01/2020",
+            "fin": "03/2023",
+            "description": "Providing full-stack development and bug fixes services. Collaborated with clients to optimize and troubleshoot web solutions, meeting their specific requirements."
+        },
+        {
+            "poste": "End of Study Internship",
+            "entreprise": "Storactive Infogerance",
+            "debut": "06/2021",
+            "fin": "07/2021",
+            "description": "Developed Intern Management System (Spring Boot). Created a Spring Boot web application for intern management and implemented task assignments for interns."
+        },
+        {
+            "poste": "End of Study Internship",
+            "entreprise": "Atner Energy",
+            "debut": "05/2021",
+            "fin": null,
+            "description": "Conducted ERP Migration: Sage 100C to Dolibarr. Compared and configured Dolibarr ERP, executed data migration using Node.js scripts. Simulated real-use cases for comprehensive testing."
+        },
+        {
+            "poste": "End of Study Internship",
+            "entreprise": "Higher School of Technology - Meknes",
+            "debut": "06/2020",
+            "fin": null,
+            "description": "Developed Android App for Nursery Management. Created an Android app for nursery management with invoice generation and features for plant statistics."
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Engineering Degree, Software Engineering and Informatics Systems Integration",
+            "etablissement": "Faculty of Science and Technology - Mohammedia",
+            "annee": "2021 - Present"
+        },
+        {
+            "diplome": "Professional Bachelor (LP), Development of Information and Communication Systems",
+            "etablissement": "Higher School of Technology - Meknes",
+            "annee": "2020 - 2021"
+        },
+        {
+            "diplome": "DUT, Software Engineering",
+            "etablissement": "Higher School of Technology - Meknes",
+            "annee": "2018 - 2020"
+        }
+    ],
+    "certifications": [
+        "Building Scalable Java Microservices with Spring Boot and Spring Cloud (09/2022)",
+        "Open-Tech for Africa (INJAZ AL-Maghrib and IBM) (04/2021)",
+        "Working in a Digital World: Professional Skills"
+    ]
+}

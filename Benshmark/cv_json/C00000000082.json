@@ -1,0 +1,105 @@
+{
+  "nom_complet": "Lauren Mitchell",
+  "email": "lauren.mitchell@example.org",
+  "telephone": "(408) 555-0174",
+  "localisation": "San Jose, CA",
+  "titre_poste": "Engineering Manager",
+  "synthèse": "Engineering manager in consumer electronics, set-top boxes and Blu-ray players, with over 20 years of embedded and middleware software leadership. Interested in personalized experiences based on machine learning; familiar with logistic regression, neural networks, TensorFlow, DL4J and OpenCV, with a Master's thesis in adaptive control and a Coursera machine learning course.",
+  "competences": [
+    "Linux",
+    "Embedded Linux",
+    "RTOS (OS9, VxWorks)",
+    "C",
+    "C++",
+    "Java",
+    "JVM",
+    "Device drivers",
+    "Assembly",
+    "Embedded systems",
+    "Content protection systems",
+    "HTML5",
+    "JSON",
+    "REST",
+    "SOAP",
+    "XML",
+    "SNMP",
+    "TR069",
+    "DVB",
+    "MPEG",
+    "H.264",
+    "HLS",
+    "MP4",
+    "Matlab",
+    "Octave",
+    "Control theory",
+    "Mathematical modeling",
+    "Familiarity with machine learning (logistic regression, neural networks)",
+    "TensorFlow",
+    "DL4J",
+    "OpenCV",
+    "CUDA",
+    "Computer vision",
+    "Agile methodologies",
+    "Scrum",
+    "SDLC",
+    "Project planning and management",
+    "Leadership",
+    "Team building",
+    "Mentoring",
+    "Managing offshore teams",
+    "Customer and vendor interfacing"
+  ],
+  "langues": [],
+  "experience": [
+    {
+      "poste": "Engineering Manager",
+      "entreprise": null,
+      "secteur_activite": "Consumer electronics / digital TV",
+      "date_debut_YYYY-MM": "2010-11",
+      "date_fin_YYYY-MM_ou_present": "2016-05",
+      "synthèse": "Managed multiple work streams and teams for platform software of set-top boxes, interacting with customers, vendors and cross-functional groups. Led development of a new middleware for OTT and multimedia playback driven by JSON APIs, and of a set-top software solution with HTML5 UI, home networking, DVR, content protection and DRM. Optimized the stack for low latency in resource management and channel changes. Led ports of the Comcast RDK platform to several SoCs.",
+      "citation_poste": "Engineering Manager"
+    },
+    {
+      "poste": "Engineering Manager, Architect",
+      "entreprise": null,
+      "secteur_activite": "Consumer electronics",
+      "date_debut_YYYY-MM": "2004-01",
+      "date_fin_YYYY-MM_ou_present": "2010-11",
+      "synthèse": "Led a team of engineers developing the BD-J stack for Blu-ray players, including the security framework, graphics subsystem and certifications. Played a critical role in the architecture of the OCAP middleware. Developed an advanced media player with network-enhanced playback and music recommendation features on the client device with the help of a remote server in the cloud.",
+      "citation_poste": "Engineering Manager, Architect"
+    },
+    {
+      "poste": "Senior Software Engineer",
+      "entreprise": null,
+      "secteur_activite": "Interactive TV",
+      "date_debut_YYYY-MM": "2000-04",
+      "date_fin_YYYY-MM_ou_present": "2004-01",
+      "synthèse": "Developed technologies for interactive TV set-top boxes in different markets: compact client development, an inband IP data client with DSM-CC session protocol implementation, Java-based TV guide, VOD and micro-browser clients, tuner and MPEG Java APIs.",
+      "citation_poste": "Senior Software Engineer"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "M.Tech in Control Systems",
+      "etablissement": "Indian Institute of Technology",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "1988",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "B.E. in Electrical Engineering",
+      "etablissement": "Devi Ahilya University",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "1987",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Course: Machine learning",
+      "etablissement": "Coursera - Stanford",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2016",
+      "status_realisation": "termine"
+    }
+  ]
+}

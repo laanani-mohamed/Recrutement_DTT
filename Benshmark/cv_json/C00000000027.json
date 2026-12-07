@@ -1,0 +1,83 @@
+{
+  "nom_complet": "Aron Smith",
+  "email": "info@buzzcv.com",
+  "telephone": "+337624123456",
+  "localisation": "89 E 42nd St, New York 10017",
+  "titre_poste": "Head of marketing",
+  "synthèse": null,
+  "competences": [
+    "Marketing",
+    "Communication",
+    "Project management",
+    "Leadership",
+    "Google AdWords certification"
+  ],
+  "langues": [
+    {
+      "langue": "English",
+      "niveau": "Native"
+    },
+    {
+      "langue": "Spanish",
+      "niveau": "Fluent"
+    },
+    {
+      "langue": "French",
+      "niveau": "Basic skills"
+    }
+  ],
+  "experience": [
+    {
+      "poste": "Head of marketing",
+      "entreprise": "Online marketing Company",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2015",
+      "date_fin_YYYY-MM_ou_present": "present",
+      "synthèse": "Responsibilities include building the marketing organisation and managing the brand image and marketing for seven countries. Additional duties: negotiation and procurement of radio advertising, project management of the new front-end platform, cost analysis.",
+      "citation_poste": "Head of marketing"
+    },
+    {
+      "poste": "Country manager",
+      "entreprise": "Webstation",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2013",
+      "date_fin_YYYY-MM_ou_present": "2015",
+      "synthèse": "Tasked with the reorganisation and restructuring of the head office; this included increasing productivity, budgeting, contract negotiation as well as staff management and recruitment.",
+      "citation_poste": "Country manager"
+    },
+    {
+      "poste": "Marketing manager",
+      "entreprise": "The standard",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2011",
+      "date_fin_YYYY-MM_ou_present": "2013",
+      "synthèse": "Marketing manager for the UK markets. Major projects included drafting of the marketing plan, which was heavily focused on ROI, as well as strategising to achieve expansion on a limited budget.",
+      "citation_poste": "Marketing manager"
+    },
+    {
+      "poste": "Operating Officer",
+      "entreprise": "Springfly",
+      "secteur_activite": null,
+      "date_debut_YYYY-MM": "2009",
+      "date_fin_YYYY-MM_ou_present": "2011",
+      "synthèse": "Responsibilities included customer service, cash management, and development of the UK market, as well as trial-and-error marketing, investor relationship management, and customer service.",
+      "citation_poste": "Operating Officer"
+    }
+  ],
+  "formation": [
+    {
+      "diplome": "Master in business",
+      "etablissement": "University of excellence",
+      "date_debut_YYYY-MM": "2002",
+      "date_fin_YYYY-MM_ou_present": "2008",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": null,
+      "etablissement": "Mount Saint Vincent University",
+      "date_debut_YYYY-MM": "2008",
+      "date_fin_YYYY-MM_ou_present": "2009",
+      "status_realisation": "termine"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "nom_complet": "NAWAL GUETTAF",
+  "email": "guenawal9@gmail.com",
+  "telephone": "+212706671160",
+  "localisation": "Oujda",
+  "titre_poste": "Étudiante en Deuxième Année de Master en Ingénierie Informatique à la recherche d’un Stage en Informatique",
+  "synthèse": null,
+  "competences": [
+    "Spring Boot",
+    "React.js",
+    "Vue.js",
+    "Jakarta EE",
+    "Java Fx",
+    "Java Swing",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "XML",
+    "Java",
+    "Python",
+    "C",
+    "SHELL",
+    "MySQL",
+    "Oracle",
+    "Docker",
+    "Git",
+    "Trello",
+    "Jira",
+    "Github",
+    "Windows",
+    "Linux"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "Niveau Professionnel"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "Niveau Professionnel"
+    },
+    {
+      "langue": "Arabe",
+      "niveau": "Langue maternelle"
+    }
+  ],
+  "experience": [],
+  "formation": [
+    {
+      "diplome": "Master Ingénierie Informatique",
+      "etablissement": "Université Mohammed Premier Oujda, Maroc",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Licence sciences mathématiques et informatique",
+      "etablissement": "Université Mohammed premier Oujda, Maroc",
+      "date_debut_YYYY-MM": "2021",
+      "date_fin_YYYY-MM_ou_present": "2022",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "DEUG en sciences mathématiques et informatique",
+      "etablissement": "Université Mohammed premier Oujda, Maroc",
+      "date_debut_YYYY-MM": "2019",
+      "date_fin_YYYY-MM_ou_present": "2021",
+      "status_realisation": "termine"
+    },
+    {
+      "diplome": "Baccalauréat Série Sciences Mathématiques A",
+      "etablissement": "Lycée El Fath Taourirt, Maroc",
+      "date_debut_YYYY-MM": null,
+      "date_fin_YYYY-MM_ou_present": "2019",
+      "status_realisation": "termine"
+    }
+  ]
+}

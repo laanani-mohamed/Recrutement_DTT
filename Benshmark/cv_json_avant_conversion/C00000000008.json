@@ -1,0 +1,74 @@
+{
+    "nom_complet": "DRIDI MAHER",
+    "email": "dridimaher01@gmail.com",
+    "telephone": "+216 99512961",
+    "localisation": "Ariana, Tunisie",
+    "titre_poste": "Élève ingénieur en microélectronique et systèmes embarqués",
+    "competences": [
+        "Langages de programmation: C/C++, Embedded C, python,Matlab ,VHDL",
+        "Environnement de développements: STM32CubeIDE,STM32CubeMX,TouchGFX, Visual studio,Androida,LabVIEW,airwall, ISE,Modelsim, keil",
+        "Cartes de développements embarqués : Arduino,Raspberry Pi,Pi32,STM32,FRGA",
+        "Logiciels de conceptions et simulations : Proteus ISIS /ARES, Advanced Design System (ADS),tracert",
+        "Systèmes d’exploitation: windows,linux(Ubuntu),FreeRTOS",
+        "Systèmes de communications : i2c ,SPI,UART,TCP/IP,CAN"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": null
+        },
+        {
+            "langue": "Français",
+            "niveau": null
+        },
+        {
+            "langue": "Anglais",
+            "niveau": null
+        },
+        {
+            "langue": "Russe",
+            "niveau": null
+        }
+    ],
+    "experience": [
+        {
+            "poste": "stage d’ingénieur",
+            "entreprise": "Monastir Heptacrons",
+            "debut": "Aout 2021",
+            "fin": "septembre 2021",
+            "description": "Environnement de classe intelligent via IOT à l'aide de stm32\nCommunication entre la STM32 et la Raspberry Pi\nMots-clés: STM32 ,Raspberry Pi ,STM32CubeIDE,IOT"
+        },
+        {
+            "poste": "stage d’ingénieur",
+            "entreprise": "Monastir",
+            "debut": "Juillet 2021",
+            "fin": "Aout 2021",
+            "description": "Icôles et réalisation d’un contrôleur d’irrigation sans fil\nMots-clés :ThingsBoard ,Raspberry Pi ,ISIS Proteus ,c/c++ ,IOT"
+        },
+        {
+            "poste": "stage d’initiation",
+            "entreprise": "Siliana",
+            "debut": "Juillet 2018",
+            "fin": null,
+            "description": "MIR, MICRO INFORMATIQUE & RESEAUX\n-Installation des cadres de surveillance\n-Dépannage et maintenance des ordinateurs"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Diplôme d’ingénieur en Électronique spécialité microélectronique et systèmes embarqué",
+            "etablissement": "Institut Supérieur d’Informatique et de Mathématiques Monastir",
+            "annee": "De 2019 à 2022"
+        },
+        {
+            "diplome": "Licence fondamentale en Sciences et technologies d’information et de la communication",
+            "etablissement": "Institut Supérieur d’Informatique et de Mathématiques Monastir",
+            "annee": "De 2017 à 2019"
+        },
+        {
+            "diplome": "Baccalauréat en mathématiques",
+            "etablissement": "Lycée route Tunis bargou",
+            "annee": "Juin 2016"
+        }
+    ],
+    "certifications": []
+}

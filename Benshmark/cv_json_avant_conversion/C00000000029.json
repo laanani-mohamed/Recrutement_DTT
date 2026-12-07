@@ -1,0 +1,80 @@
+{
+    "nom_complet": "YOUNESS ELHALLAOUI",
+    "email": "youness.hallaoui18@gmail.com",
+    "telephone": "+212653394653",
+    "localisation": "348 bloc 5 ijanan de Safi",
+    "titre_poste": "Étudiant en génie informatique",
+    "competences": [
+        "Frontend développement: Angular, Nextjs, React, HTML/CSS",
+        "Backend développement: SpringBoot, Django, Express",
+        "Gestion de Base de données : Mysql, MongoDb",
+        "Langages de programmation: Java, JavaScript,Typescript, Python,"
+    ],
+    "langues": [
+        {
+            "langue": "Arabe",
+            "niveau": "Native"
+        },
+        {
+            "langue": "Francais",
+            "niveau": "Bien"
+        },
+        {
+            "langue": "Anglais",
+            "niveau": "Assez bien"
+        }
+    ],
+    "experience": [
+        {
+            "poste": "Stage PFA",
+            "entreprise": "Ztechengineering",
+            "debut": "Juillet 2023",
+            "fin": "September 2023",
+            "description": "Tâche réalisée : Création d'une application web de commerce électronique (le fete Aid Adha). Technologies utilisées : MERN stack (Mongodb, expressjs, react js et node js)"
+        },
+        {
+            "poste": "Stage PFE",
+            "entreprise": "Service d’informatique (EST SAFI)",
+            "debut": "Juillet 2023",
+            "fin": "September 2023",
+            "description": "Tâche réalisée: Application web pour la détection des maladies. Technologies utilisées : MEAN stack ,python, Deep Learning et Machine Lesrning"
+        },
+        {
+            "poste": "Stage PFE",
+            "entreprise": "Service d’informatique (EST SAFI)",
+            "debut": "Mars 2021",
+            "fin": "Mai 2021",
+            "description": "Tâche réalisée : Création d'une application pour la détection des panneaux routiers. Technologies utilisées : Python, Machine Learning, Deep learning"
+        },
+        {
+            "poste": "Stage initiative",
+            "entreprise": "Tribunal de 1ere instance Safi",
+            "debut": "Mars 2020",
+            "fin": "Mai 2020",
+            "description": "Tâche réalisée : Création d'une application web de gestion des stagiaires. Technologies utilisées : HTML/CSS Javascript, Jquery et SQL"
+        }
+    ],
+    "formation": [
+        {
+            "diplome": "Formation en cours - Filière : Génie Informatique",
+            "etablissement": "Ecole nationale des sciences appliquées (ENSAS)",
+            "annee": "2021 - 2023"
+        },
+        {
+            "diplome": "License professionnel - Filière : Métier informatique",
+            "etablissement": "Ecole supérieur de technologie de Safi (ESTS)",
+            "annee": "2020 - 2021"
+        },
+        {
+            "diplome": "Diplôme universitaire de technologie (DUT) - Filière : Genie informatique",
+            "etablissement": "Ecole supérieur de technologie de Safi (ESTS)",
+            "annee": "2017-2020"
+        },
+        {
+            "diplome": "Baccalauréat - Filière : Science physique",
+            "etablissement": "Lycée Fkih kanouni",
+            "annee": "Juillet 2017"
+        }
+    ],
+    "certifications": []
+}
