@@ -1,4 +1,4 @@
-"""Moteur NuExtract3 (GGUF, CPU) : texte d'un PDF -> JSON selon un gabarit."""
+"""Moteur NuExtract3 (GGUF, CPU) : texte (CV ou offre) -> JSON selon un gabarit."""
 
 import json
 import re
@@ -95,13 +95,14 @@ class NuExtract:
     def _raise(msg):
         raise Exception(msg)
 
-    def extraire(self, texte, schema, max_tokens=None):
+    def extraire(self, texte, schema, max_tokens=None, instructions=None, temperature=0.2):
         """Renvoie (data, stats). Lève ValueError si le texte dépasse le contexte."""
         max_tokens = max_tokens or config.MAX_TOKENS
         t0 = time.perf_counter()
         prompt = self.gabarit_chat.render(
             messages=[{"role": "user", "content": [{"type": "text", "text": texte}]}],
             template=json.dumps(schema, indent=4, ensure_ascii=False),
+            instructions=instructions,
             enable_thinking=False,
             add_generation_prompt=True,
         )
@@ -113,7 +114,7 @@ class NuExtract:
         grammar = (LlamaGrammar.from_json_schema(json.dumps(_to_schema(schema)), verbose=False)
                    if config.USE_GRAMMAR else None)
         out = self.llm.create_completion(prompt, max_tokens=max_tokens,
-                                         temperature=0.2, grammar=grammar)
+                                         temperature=temperature, grammar=grammar)
 
         if out["choices"][0]["finish_reason"] == "length":
             raise ValueError("Sortie coupée (max_tokens atteint) : JSON incomplet.")

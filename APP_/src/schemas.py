@@ -26,3 +26,16 @@ SCHEMA_CV = {
         "status_realisation": ["en cours", "termine", "abandonne", "autre"],
     }],
 }
+
+# Partie 3.1 : exigences d'une offre (variante « V3 reformulation + consignes » de
+# Benshmark/Exigences_NuExtract3_CPU.ipynb)
+SCHEMA_OFFRE = {"must_have": ["string"], "nice_to_have": ["string"]}
+
+CONSIGNES_OFFRE = (
+    "The document is a job offer. Extract the requirements a candidate must satisfy: degree, years of experience, "
+    "technical skills, tools, methods, knowledge and personal qualities. "
+    "must_have: required or expected requirements. nice_to_have: only those the offer presents as optional, "
+    "for example 'apprécié', 'souhaitable', 'un atout', 'un plus', 'si disponible', 'would be an advantage'. "
+    "One requirement per list item. Do not include company presentation, benefits, contract type, location, "
+    "salary or application instructions. Do not invent anything. Keep the language of the offer."
+)

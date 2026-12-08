@@ -1,4 +1,4 @@
-"""Chemins et paramètres de la partie 1 : inbox -> queue -> JSON."""
+"""Chemins et paramètres : CV (partie 1), demandes (partie 2), matching (partie 3)."""
 
 import os
 from pathlib import Path
@@ -18,6 +18,18 @@ DEMANDES_ARCHIVE = STORAGE / "demandes_archive"          # demandes_archive/<YYY
 DEMANDES_QUARANTAINE = STORAGE / "demandes_quarantaine"  # fichier en erreur + <nom>.json.erreur.txt
 JOB_DESC = STORAGE / "job_desc"                          # job_desc/<id>.json : état courant de chaque demande
 
+# Partie 3 : matching
+JOB_SPEC = STORAGE / "job_spec"      # job_spec/<id>.json : exigences d'une demande, à relire ("valide": true)
+VECTEURS = STORAGE / "vecteurs"      # un .npz par CV candidat, calculé une seule fois
+REFERENCE = STORAGE / "reference"    # CV (JSON) du groupe figé qui sert de comparaison (z-scores)
+MATCHING = STORAGE / "matching"      # matching/<id>/ : CV retenus + _resume.json
+
+MODELE_EMBEDDING = "ibm-granite/granite-embedding-311m-multilingual-r2"
+T1 = 1.0        # satisfait : z du meilleur passage démontré >= T1   (PROVISOIRE, à calibrer)
+T2 = 0.5        # partiel : z démontré ou listé >= T2                (PROVISOIRE, à calibrer)
+TOP_K = 15      # nombre maximal de CV livrés par demande
+SCORE_MIN = 0   # un CV n'est retenu que si son score est strictement supérieur
+
 # Un fichier modifié depuis moins de N secondes est considéré comme encore en cours de copie.
 STABILITE_S = 5
 
@@ -35,5 +47,6 @@ PAGES = "all"        # "all", "1-2", "1,3"
 
 def creer_dossiers() -> None:
     for d in (INBOX, QUEUE, CANDIDATS, QUARANTAINE,
-              DEMANDES, DEMANDES_ARCHIVE, DEMANDES_QUARANTAINE, JOB_DESC):
+              DEMANDES, DEMANDES_ARCHIVE, DEMANDES_QUARANTAINE, JOB_DESC,
+              JOB_SPEC, VECTEURS, REFERENCE, MATCHING):
         d.mkdir(parents=True, exist_ok=True)

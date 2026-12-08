@@ -1,7 +1,7 @@
 # Matching CV / demande de poste : conception et exemple
 
-> **Statut : conception validée par des tests, pas encore implémentée.**
-> Rien dans ce document n'est du code existant dans `APP_` (les parties 1 et 2 sont décrites dans le [README](README.md), [extraction_cv.md](extraction_cv.md) et [extraction_demande.md](extraction_demande.md)).
+> **Statut : implémentée dans `APP_` (§9), vérifiée avec de faux modèles, pas encore lancée avec les vrais.**
+> (Les parties 1 et 2 sont décrites dans le [README](README.md), [extraction_cv.md](extraction_cv.md) et [extraction_demande.md](extraction_demande.md)).
 > Les **chiffres de l'exemple de la section 5 sont illustratifs** (inventés pour expliquer le calcul). Les chiffres de la section 6 viennent des tests réalisés dans les notebooks.
 
 ## 1. Objectif
@@ -77,9 +77,9 @@ Demande (job_desc)                       CV (candidats)
 | **Statut** | **satisfait** si le signal démontré ≥ t1 ; **partiel** si le signal démontré ou listé ≥ t2 ; sinon **absent**. |
 | **Vérification par mots-clés** | Si l'exigence nomme un outil (dbt, Airflow, Spark…), le mot doit apparaître dans le CV (ou être contenu dans un mot du CV : « spark » dans « PySpark ») ; sinon le statut est abaissé à *absent*. |
 | **Score** | Formule du scoring actuel : poids de catégorie indispensable 3 / souhaitable 1 ; poids de statut satisfait 1 / partiel 0,5 / absent 0 ; score = 100 × Σ(poids × statut) / Σ poids. |
-| **Sélection** | Les ~15 meilleurs au-dessus d'un score minimum (moins de 15 si peu passent le seuil). |
+| **Sélection** | Au plus 15 CV, parmi ceux dont le score est strictement positif. |
 
-Les seuils **t1 et t2** ne sont pas fixés : ils seront calibrés sur des CV annotés (étape 3.3). Les valeurs de l'exemple (t1 = 1,0 ; t2 = 0,5) sont arbitraires.
+Les seuils **t1 et t2** ne sont pas calibrés (étape 3.3). `config.py` contient les valeurs de l'exemple (t1 = 1,0 ; t2 = 0,5), qui sont arbitraires et **provisoires**.
 
 ## 5. Exemple complet, étape par étape
 
@@ -131,7 +131,7 @@ Le CV, `Storage/candidats/2026-12-04/C00000000012.json` (produit par NuExtract) 
 
 ### Étape 1 : transformer la description en exigences (une seule fois par demande)
 
-Un modèle lit la description et en tire des phrases courtes, rangées en *indispensable* ou *souhaitable*. Résultat dans `Storage/job_spec/DEM-2026-017.json` (fichier modifiable à la main) :
+NuExtract3 lit la description et en tire des phrases courtes, rangées en *indispensable* (`must_have`) ou *souhaitable* (`nice_to_have`). Résultat dans `Storage/job_spec/DEM-2026-017.json` (fichier modifiable à la main) :
 
 | id | Catégorie | Exigence |
 |---|---|---|
@@ -256,7 +256,7 @@ Début de `C00000000012.json` :
 }
 ```
 
-`_resume.json` contient le classement, le modèle et sa version, les seuils utilisés, et la liste des CV déjà évalués, pour ne traiter que les nouveaux au prochain passage.
+`_resume.json` contient le classement de tous les CV évalués, le modèle et les seuils utilisés. Les vecteurs des CV sont conservés : au passage suivant, seuls les nouveaux CV sont vectorisés, et les scores sont recalculés.
 
 ## 6. Choix du modèle : ce que les tests ont montré
 
@@ -388,7 +388,7 @@ Dans le benchmark à 20 CV, les CV sont répartis en trois groupes (à ne pas co
 - **4 offres exploitables** : le verdict ne vaut pas pour d'autres métiers sans nouveau test.
 - **CV déjà au format JSON** : l'extraction par NuExtract et les CV en image ne sont pas mesurés ; le schéma `APP_` n'a pas de champ « certifications ».
 - Les seuils t1 et t2 sont choisis automatiquement dans le notebook (un CV de côté) mais **ni figés ni validés** pour la production.
-- La vérification par mots-clés et la structuration des exigences (étape 1) ne sont **pas encore testées**.
+- La vérification par mots-clés n'est **pas évaluée**. La structuration des exigences a été essayée sur 5 offres (`Benshmark/Exigences_NuExtract3_CPU.ipynb`) : les exigences écrites dans le profil sont bien retrouvées, les **missions ne le sont pas**, et les qualités personnelles sont découpées une par une.
 
 Étapes prévues :
 
@@ -420,7 +420,7 @@ Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement
 7. **Situer le CV parmi les autres.** Z-score par exigence, sur l'ensemble des CV évalués.
 8. **Statut.** *Satisfait* si le signal démontré ≥ t1 ; *partiel* si le signal démontré ou listé ≥ t2 ; sinon *absent*. Si l'exigence nomme un outil (dbt, Airflow, Spark…), le mot doit apparaître dans le CV, sinon le statut passe à *absent*.
 9. **Score.** `100 × Σ(poids × statut) / Σ poids`, avec poids de catégorie 3 (indispensable) / 1 (souhaitable) et poids de statut 1 (satisfait) / 0,5 (partiel) / 0 (absent).
-10. **Classement et écriture.** Garder les ~15 meilleurs au-dessus d'un score minimum et écrire `Storage/matching/<id_demande>/` : copie du PDF, JSON enrichi (`matching.verdicts`) et `_resume.json` (modèle et version, seuils, CV déjà évalués pour ne traiter que les nouveaux au prochain passage).
+10. **Classement et écriture.** Garder les ~15 meilleurs au-dessus d'un score minimum et écrire `Storage/matching/<id_demande>/` : copie du PDF, JSON enrichi (`matching.verdicts`) et `_resume.json` (modèle, seuils, classement de tous les CV évalués).
 
 ## 8. Notebooks et données de test
 
@@ -438,3 +438,26 @@ Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement
 | `Matching_benchmark_100cv_GPU.ipynb` | Benchmark à **100 CV et 5 offres** sur GPU : verdict du §6. |
 | `cv_json/`, `demande_json/`, `annotation/` | 100 CV au gabarit `APP_`, 5 offres, référence annotée (voir `annotation/LISEZMOI.md`). |
 | `cv_pdf/`, `cv_json_avant_conversion/` | CV d'origine. **Données personnelles de tiers : ne pas versionner ni diffuser** (c'est aussi le cas des 50 premiers fichiers de `cv_json/`). |
+
+## 9. Implémentation dans `APP_` (8 décembre 2026)
+
+| Étape | Fichier | Rôle |
+|---|---|---|
+| 3.0 | `passages.py` | Retire identité, dates, balises et caractères invisibles ; découpe en passages typés. |
+| 3.1 | `structurer_demandes.py` | `job_desc/` → `job_spec/` avec NuExtract3 (`must_have` / `nice_to_have` seulement), `valide: false`. |
+| 3.2 | `matching.py` | Vecteurs Granite (cache), z-scores, statuts, mots-clés, score, `matching/<id>/`. |
+| contrôle | `test_matching.py` | Toute la chaîne avec de faux modèles. |
+
+**Choix faits à l'implémentation**
+
+- **Relecture obligatoire :** pas de matching tant que `valide` n'est pas à `true`. Un `job_spec` existant n'est jamais réécrit.
+- **Groupe de référence figé** (`Storage/reference/`, 30 CV au minimum) : la moyenne et l'écart-type viennent de ce groupe, pas des CV reçus. Le score d'un CV ne change donc pas quand d'autres CV arrivent.
+- **Passage « Langues »** ajouté (type listé). Il n'était pas dans le benchmark, et une exigence de langue ne peut atteindre que *partiel*, sauf si une expérience ou une formation la démontre.
+- **Aucun passage, aucun statut :** un CV sans liste de compétences ne reçoit rien par le signal listé.
+- **Ex æquo :** nombre d'indispensables satisfaits, puis position moyenne pondérée (z démontré), puis identifiant. Non évalué.
+- **Dossier de résultats régénéré** à chaque exécution ; un dossier sans `_resume.json` n'est jamais effacé.
+
+**Vérifié sans modèle :** découpage identique à celui du benchmark sur les 100 CV (hors passage « Langues ») ; statuts et scores identiques à ceux du notebook sur des vecteurs aléatoires ; demande envoyée à NuExtract identique à la variante testée.
+
+**Pas vérifié :** exécution avec NuExtract3 et Granite, temps et mémoire sur la machine cible, qualité avec les exigences produites par NuExtract (le benchmark du §6 utilisait des exigences structurées par l'assistant).
+

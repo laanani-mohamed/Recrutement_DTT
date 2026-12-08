@@ -1,6 +1,6 @@
-# APP_ — Pipeline de recrutement local (parties 1 et 2)
+# APP_ — Pipeline de recrutement local (parties 1 à 3)
 
-> **Statut :** parties 1 (CV → JSON) et 2 (demandes de poste) en place ; partie 3 (matching) **conçue et testée en notebook, pas encore implémentée**.
+> **Statut :** parties 1 (CV → JSON) et 2 (demandes de poste) en place ; partie 3 (matching) **codée et vérifiée avec de faux modèles, pas encore lancée avec les vrais** (§10).
 > Ce document est mis à jour à chaque nouvelle partie
 > (voir [Historique](#historique-des-modifications) et [Suite prévue](#11-suite-prévue)).
 
@@ -54,6 +54,10 @@ APP_/
 ├── process_queue.py     étape 2 : queue -> candidats / quarantaine
 ├── consume_demandes.py  partie 2 : demandes de poste -> job_desc
 ├── nuextract.py         moteur : lecture du PDF + appel du modèle NuExtract
+├── structurer_demandes.py  partie 3.1 : job_desc -> job_spec (exigences à relire)
+├── passages.py          partie 3.0 : nettoyage et découpage d'un CV
+├── matching.py          partie 3.2 : vecteurs, statuts, score -> matching/<id>/
+├── test_matching.py     contrôle de la partie 3, sans modèle ni réseau
 ├── requirements.txt     dépendances Python
 ├── .gitignore           exclut Storage/ (données personnelles)
 └── Storage/             créé automatiquement, jamais versionné
@@ -65,7 +69,11 @@ APP_/
     ├── demandes/        dépôt des fichiers JSON de demandes de poste (partie 2)
     ├── demandes_archive/      fichiers de demandes traités sans erreur, par date
     ├── demandes_quarantaine/  fichiers de demandes en erreur, par date
-    └── job_desc/        une demande = un JSON : état courant (voir §9)
+    ├── job_desc/        une demande = un JSON : état courant (voir §9)
+    ├── job_spec/        exigences d'une demande, à relire (voir §10)
+    ├── reference/       CV JSON du groupe de comparaison figé (à remplir une fois)
+    ├── vecteurs/        vecteurs des CV, calculés une seule fois
+    └── matching/        résultats : un dossier par demande
 ```
 
 > `Storage/` contient des CV, donc des **données personnelles**. Il est exclu de git
@@ -285,14 +293,37 @@ python consume_demandes.py
 # [demandes] ma_demande.json -> demandes_archive/2026-12-03
 ```
 
-*(Le statut `cloture` servira aux parties suivantes : une demande clôturée ne sera plus proposée de
-nouveaux candidats. Cela n'est pas encore implémenté.)*
+*(Une demande `cloture` n'est plus traitée par le matching ; son dossier de résultats existant est conservé.)*
 
-## 10. Partie 3 — Matching CV / demande (conception, non implémenté)
+## 10. Partie 3 — Matching CV / demande
 
-> **Rien de cette section n'existe encore en code dans `APP_`.** Le détail complet (principe des modèles,
-> exemple pas à pas avec un JSON de demande et un JSON de CV, résultats des tests) est dans
+> Le code existe et a été vérifié avec de **faux modèles** (`python test_matching.py`). Il n'a **pas encore été lancé
+> avec NuExtract3 ni avec Granite**. Le détail (principe, exemple pas à pas, résultats des tests) est dans
 > **[MATCHING.md](MATCHING.md)**.
+
+### Utilisation
+
+```bash
+cd APP_
+pip install -r requirements.txt            # ajoute numpy et sentence-transformers
+
+# une seule fois : le groupe de CV qui sert de point de comparaison (30 au minimum)
+mkdir -p Storage/reference && cp ../Benshmark/cv_json/*.json Storage/reference/
+
+python structurer_demandes.py              # 3.1 : job_desc -> job_spec
+# relire Storage/job_spec/<id>.json, corriger, puis mettre "valide": true
+python matching.py                         # 3.2 : Storage/matching/<id>/
+```
+
+Au premier lancement, les modèles absents du cache sont téléchargés par leurs bibliothèques.
+Pour l'interdire : `HF_HUB_OFFLINE=1 python matching.py` (le script s'arrête alors si le modèle manque).
+
+| Script | Entrée | Sortie |
+|---|---|---|
+| `structurer_demandes.py` | `job_desc/<id>.json` ouvert | `job_spec/<id>.json` : exigences `must_have` / `nice_to_have`, `mots_cles`, `valide` |
+| `matching.py` | `job_spec/` validés, `candidats/`, `reference/` | `matching/<id>/` : au plus 15 CV (PDF, JSON enrichi) et `_resume.json` |
+
+Réglages dans `config.py` : `T1`, `T2` (**provisoires**), `TOP_K`, `SCORE_MIN`, `MODELE_EMBEDDING`.
 
 ### But
 
@@ -302,7 +333,7 @@ et une **preuve** (l'extrait du CV qui justifie le statut). Tout en local, sur C
 
 ### Principe en bref
 
-1. La description de la demande est transformée **une seule fois** en exigences (*indispensable* / *souhaitable*).
+1. La description de la demande est transformée **une seule fois** par NuExtract3 en exigences (*indispensable* / *souhaitable*), puis relue par un recruteur.
 2. Chaque CV est **assaini** (nom, email, téléphone et lieu retirés), **découpé en passages typés**
    (expérience, compétence, formation, profil) et chaque passage est transformé en **vecteur** par un modèle
    d'embeddings (une liste de nombres qui représente le sens du texte). Les vecteurs sont calculés **une seule
@@ -311,11 +342,11 @@ et une **preuve** (l'extrait du CV qui justifie le statut). Tout en local, sur C
    passage **démontré** (expérience ou formation) et le meilleur passage **listé** (compétences).
 4. On situe chaque CV **par rapport aux autres CV** pour la même exigence (décision relative, pas de seuil absolu).
 5. Le **statut** dépend du type de passage : une preuve dans une expérience donne *satisfait*, une simple mention dans
-   la liste de compétences donne *partiel*. Les outils nommés dans l'exigence (dbt, Airflow…) sont **vérifiés par
-   mots-clés** dans le texte du CV.
+   la liste de compétences donne *partiel*. Les `mots_cles` ajoutés à une exigence par le recruteur (dbt, Airflow…)
+   sont **vérifiés** dans le texte du CV.
 6. Le **score** est calculé en Python avec la formule du scoring actuel (indispensable ×3, souhaitable ×1 ;
    satisfait 1, partiel 0,5, absent 0).
-7. Résultats attendus dans `Storage/matching/<id_demande>/` : copie du PDF, copie du JSON enrichi (`id_demande`,
+7. Résultats dans `Storage/matching/<id_demande>/` : copie du PDF, copie du JSON enrichi (`id_demande`,
    score, rang, verdicts avec preuves) et `_resume.json`. Le JSON d'origine reste inchangé.
 
 ### Modèle retenu après les tests
@@ -328,7 +359,7 @@ multilingual-e5-small (méthode du plan). Il est plus coûteux sur CPU. Voir
 
 ### Ce qui est testé et ce qui ne l'est pas
 
-| Testé (notebooks `notebook/Matching_*.ipynb` et `Benshmark/`) | Pas encore testé |
+| Testé (notebooks `notebook/Matching_*.ipynb` et `Benshmark/`) | Pas encore testé avec les vrais modèles |
 |---|---|
 | Temps de chargement, temps par CV, RAM de plusieurs modèles | Structuration des exigences d'une demande |
 | Classement de 100 CV face à 5 offres réelles | Seuils de décision figés et validés |
@@ -343,10 +374,8 @@ avant la mise en production.
 À réaliser partie par partie (l'ordre peut évoluer) :
 
 1. Tâche planifiée qui enchaîne l'étape 1, l'étape 2 et la consommation des demandes.
-2. **Matching** (conception en §10 et dans [MATCHING.md](MATCHING.md)) : adapter l'assainissement et
-   le score aux champs du JSON `APP_` (3.0), structurer les exigences d'une demande (3.1), présélection par
-   embeddings avec statuts, score et dossier `matching/<id_demande>/` (3.2), évaluation sur CV annotés et calibration
-   des seuils (3.3).
+2. **Matching** (§10 et [MATCHING.md](MATCHING.md)) : le code des étapes 3.0 à 3.2 est écrit ; il reste à le lancer
+   avec les vrais modèles, puis à évaluer sur des CV annotés par un recruteur et à calibrer les seuils (3.3).
 3. Codification des champs selon le système RH et injection en base.
 
 ## Historique des modifications
@@ -359,3 +388,4 @@ avant la mise en production.
 | 2026-12-04 | Documentation des parties 1 et 2 (`extraction_cv.md`, `extraction_demande.md`) et déplacement du README dans `docs/`. |
 | 2026-12-07 | Benchmark à 100 CV et 5 offres : le matching utilisera Granite R2 311M à la place de multilingual-e5-small (verdict dans `MATCHING.md` §6). |
 | 2026-12-04 | Documentation de la partie 3 (matching) : conception, exemple pas à pas et résultats des tests (`docs/MATCHING.md`, §10). Aucun code de matching dans `APP_`. |
+| 2026-12-08 | Partie 3 codée : `structurer_demandes.py`, `passages.py`, `matching.py`, `test_matching.py`. Exigences limitées à `must_have` / `nice_to_have`. Vérifiée sans modèle. |

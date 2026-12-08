@@ -5,7 +5,7 @@
 > Les exemples ci-dessous ont été produits en **exécutant le vrai code sur des fichiers fictifs** : toutes les sorties
 > de ce document sont marquées **[exécuté]**. Ici, **aucun modèle d'IA n'intervient** : c'est de la lecture, de la
 > validation et de la mise à jour de fichiers. La transformation de la description en exigences est une étape
-> **ultérieure** (étape 3.1 du [matching](MATCHING.md)), pas encore implémentée.
+> **ultérieure** (étape 3.1 du [matching](MATCHING.md), script `structurer_demandes.py`).
 >
 > Voir aussi : [README](README.md) (vue d'ensemble), [extraction_cv.md](extraction_cv.md) (CV),
 > [MATCHING.md](MATCHING.md) (suite : comparaison CV / demande).
@@ -198,8 +198,8 @@ Plusieurs erreurs sur un même élément sont réunies sur une ligne (voir le pa
 ## 8. Comment ces fichiers servent ensuite
 
 - Le **statut** décidera quelles demandes sont traitées par le matching : seules les demandes `ouvert` seront
-  comparées aux CV (fonctionnement prévu, **non implémenté**).
-- La **description** sera transformée **une seule fois** en liste d'exigences (indispensables / souhaitables) :
+  comparées aux CV (`matching.py`).
+- La **description** est transformée **une seule fois** en liste d'exigences (indispensables / souhaitables) :
   étape 1 de l'[exemple de matching](MATCHING.md#étape-1--transformer-la-description-en-exigences-une-seule-fois-par-demande).
   Comme la description ne change jamais, ce calcul n'aura jamais à être refait.
 
