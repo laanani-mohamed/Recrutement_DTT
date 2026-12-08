@@ -1,6 +1,6 @@
 # Extraction des CV : du PDF au JSON (partie 1)
 
-> **Statut : implémenté** (`consume_inbox.py`, `process_queue.py`, `nuextract.py`, `schemas.py`).
+> **Statut : implémenté** (`etapes/cv_reception.py`, `etapes/cv_extraction.py`, `commun/nuextract.py`, `commun/schemas.py`, dans `src/`).
 >
 > Les exemples ci-dessous ont été produits en **exécutant le vrai code sur un PDF fictif**, avec une exception importante :
 > le modèle NuExtract n'a **pas** été lancé pour rédiger cette documentation. Le JSON de l'étape 5 est **écrit à la main**
@@ -44,7 +44,7 @@ Gabarit JSON (schemas.py)   ─┘
 4. À chaque token, la **grammaire** ne laisse choisir que ce qui garde le JSON valide et conforme au gabarit.
 5. Un champ introuvable vaut `null` ; une liste sans élément vaut `[]`.
 
-**Types du gabarit utilisés** (voir [schemas.py](../schemas.py)) :
+**Types du gabarit utilisés** (voir [schemas.py](../src/commun/schemas.py)) :
 
 | Type | Sens |
 |---|---|
@@ -61,10 +61,10 @@ exécuté par `llama-cpp-python`. Il est téléchargé automatiquement au premie
 ## 3. Vue d'ensemble du traitement
 
 ```
- Storage/inbox/            consume_inbox.py              Storage/queue/<date>/
+ Storage/inbox/            cv_reception.py               Storage/queue/<date>/
  cv.pdf  ───────────────►  (PDF stables seulement)  ───► 152845_cv.pdf
                                                                 │
-                                                                ▼   process_queue.py (ordre alphabétique = ordre d'arrivée)
+                                                                ▼   cv_extraction.py (ordre alphabétique = ordre d'arrivée)
                                       texte du PDF ──► NuExtract + gabarit ──► JSON ──► contrôles
                                                                 │                          │
                                                        (erreur) │                          │ (succès)
@@ -83,7 +83,10 @@ exécuté par `llama-cpp-python`. Il est téléchargé automatiquement au premie
 On copie les deux PDF dans `Storage/inbox/`. Ils doivent rester **5 secondes sans être modifiés** (`STABILITE_S`),
 sinon le script considère qu'ils sont encore en cours de copie et les ignore jusqu'au prochain passage.
 
-### Étape 1 : `python consume_inbox.py` : de l'inbox à la queue
+> Les deux étapes se lancent avec `python src/main.py cv`. Les sorties ci-dessous ont été produites avant la
+> réorganisation du code ; les messages des étapes n'ont pas changé (`main.py` ajoute un résumé à la fin).
+
+### Étape 1 (`cv_reception.py`) : de l'inbox à la queue
 
 **[exécuté]**
 ```
@@ -95,7 +98,7 @@ sinon le script considère qu'ils sont encore en cours de copie et les ignore ju
 Chaque PDF est déplacé vers `queue/<date du jour>/` avec l'heure `HHMMSS` en préfixe. Les fichiers sont pris du plus ancien
 au plus récent ; l'ordre alphabétique du préfixe correspond donc à l'ordre d'arrivée.
 
-### Étape 2 : `python process_queue.py` : lire le texte du PDF
+### Étape 2 (`cv_extraction.py`) : lire le texte du PDF
 
 Le script liste `queue/*/*.pdf` par ordre alphabétique (date, puis heure). S'il n'y a rien, il s'arrête **sans charger le modèle**.
 Sinon, il charge NuExtract **une seule fois**, puis traite chaque PDF. Le texte est lu page par page (`PAGES = "all"` par défaut).
@@ -295,14 +298,15 @@ numérotation. Pour retraiter un CV mis en quarantaine, on remet le PDF dans `St
   Ne jamais supprimer `compteur_id.txt` (la numérotation repartirait à 1 et pourrait écraser d'anciens fichiers).
 - **Dépendance PyMuPDF** : `nuextract.py` utilise `import fitz` ; avec une version récente de PyMuPDF, ce nom est signalé
   comme obsolète au profit de `import pymupdf` (simple avertissement observé à l'installation d'une version récente).
-- **Pas de planification** : les deux scripts se lancent à la main.
+- **Pas de planification installée** : `python src/main.py cv` se lance à la main.
 
 ## 8. Fichiers du code
 
 | Fichier | Rôle |
 |---|---|
-| [consume_inbox.py](../consume_inbox.py) | Étape 1 : inbox → `queue/<date>/`. |
-| [process_queue.py](../process_queue.py) | Étape 2 : lit la queue, appelle le modèle, attribue l'identifiant, range en `candidats/` ou `quarantaine/`. |
-| [nuextract.py](../nuextract.py) | Lecture du PDF (PyMuPDF), chargement du modèle, conversion du gabarit en grammaire, génération. |
-| [schemas.py](../schemas.py) | `SCHEMA_CV` : le gabarit du JSON produit. |
-| [config.py](../config.py) | Chemins et paramètres. |
+| [main.py](../src/main.py) | Orchestrateur : enchaîne les étapes (`python src/main.py cv`). |
+| [cv_reception.py](../src/etapes/cv_reception.py) | Étape 1 : inbox → `queue/<date>/`. |
+| [cv_extraction.py](../src/etapes/cv_extraction.py) | Étape 2 : lit la queue, appelle le modèle, attribue l'identifiant, range en `candidats/` ou `quarantaine/`. |
+| [nuextract.py](../src/commun/nuextract.py) | Lecture du PDF (PyMuPDF), chargement du modèle, conversion du gabarit en grammaire, génération. |
+| [schemas.py](../src/commun/schemas.py) | `SCHEMA_CV` : le gabarit du JSON produit. |
+| [config.py](../src/config.py) | Chemins et paramètres. |

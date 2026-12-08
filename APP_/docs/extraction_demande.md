@@ -1,11 +1,11 @@
 # Extraction des demandes de poste : du fichier JSON à `job_desc` (partie 2)
 
-> **Statut : implémenté** (`consume_demandes.py`).
+> **Statut : implémenté** (`src/etapes/demande_reception.py`).
 >
 > Les exemples ci-dessous ont été produits en **exécutant le vrai code sur des fichiers fictifs** : toutes les sorties
 > de ce document sont marquées **[exécuté]**. Ici, **aucun modèle d'IA n'intervient** : c'est de la lecture, de la
 > validation et de la mise à jour de fichiers. La transformation de la description en exigences est une étape
-> **ultérieure** (étape 3.1 du [matching](MATCHING.md), script `structurer_demandes.py`).
+> **ultérieure** (étape 3.1 du [matching](MATCHING.md), module `etapes/demande_exigences.py`).
 >
 > Voir aussi : [README](README.md) (vue d'ensemble), [extraction_cv.md](extraction_cv.md) (CV),
 > [MATCHING.md](MATCHING.md) (suite : comparaison CV / demande).
@@ -72,7 +72,7 @@ Un objet **ou** une liste d'objets, avec 4 champs :
 ## 5. Vue d'ensemble du traitement
 
 ```
- Storage/demandes/          consume_demandes.py                Storage/job_desc/<id>.json
+ Storage/demandes/          demande_reception.py               Storage/job_desc/<id>.json
  fichier.json  ──────────►  1. lire le fichier (objet ou liste)  ──►  créée / statut mis à jour / inchangée
  (stable depuis > 5 s)      2. valider chaque élément
                             3. appliquer chaque élément valide
@@ -98,7 +98,8 @@ Fichier `demandes_2026-12-04.json` déposé dans `Storage/demandes/` :
 ]
 ```
 
-Commande : `python consume_demandes.py`
+Commande : `python src/main.py demandes`. Elle enchaîne la réception (décrite ici, sans modèle) puis la préparation
+des exigences (NuExtract). Les sorties ci-dessous datent d'avant la réorganisation ; les messages de réception n'ont pas changé.
 
 **[exécuté]**
 ```
@@ -198,7 +199,7 @@ Plusieurs erreurs sur un même élément sont réunies sur une ligne (voir le pa
 ## 8. Comment ces fichiers servent ensuite
 
 - Le **statut** décidera quelles demandes sont traitées par le matching : seules les demandes `ouvert` seront
-  comparées aux CV (`matching.py`).
+  comparées aux CV (`etapes/matching.py`).
 - La **description** est transformée **une seule fois** en liste d'exigences (indispensables / souhaitables) :
   étape 1 de l'[exemple de matching](MATCHING.md#étape-1--transformer-la-description-en-exigences-une-seule-fois-par-demande).
   Comme la description ne change jamais, ce calcul n'aura jamais à être refait.
@@ -221,6 +222,6 @@ Plusieurs erreurs sur un même élément sont réunies sur une ligne (voir le pa
 
 | Fichier | Rôle |
 |---|---|
-| [consume_demandes.py](../consume_demandes.py) | Lecture, validation, mise à jour de `job_desc`, rangement des fichiers sources. |
-| [config.py](../config.py) | Chemins (`DEMANDES`, `DEMANDES_ARCHIVE`, `DEMANDES_QUARANTAINE`, `JOB_DESC`) et délai de stabilité (`STABILITE_S`). |
-| [consume_inbox.py](../consume_inbox.py) | Fournit `est_stable()`, réutilisée pour ignorer les fichiers encore en cours de copie. |
+| [demande_reception.py](../src/etapes/demande_reception.py) | Lecture, validation, mise à jour de `job_desc`, rangement des fichiers sources. |
+| [config.py](../src/config.py) | Chemins (`DEMANDES`, `DEMANDES_ARCHIVE`, `DEMANDES_QUARANTAINE`, `JOB_DESC`) et délai de stabilité (`STABILITE_S`). |
+| [fichiers.py](../src/commun/fichiers.py) | Fournit `est_stable()`, utilisée pour ignorer les fichiers encore en cours de copie. |

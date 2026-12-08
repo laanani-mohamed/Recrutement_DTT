@@ -1,16 +1,15 @@
 """Étape 2 : lit la queue dans l'ordre (date puis heure d'arrivée) et génère un JSON par CV.
 
-Succès  : Storage/candidats/<date>/C00000000001.pdf + .json   (<date> = date de dépôt dans la queue)
-Échec   : Storage/quarantaine/<date>/<nom>.pdf + <nom>.pdf.erreur.txt
-
-Usage : python process_queue.py
+Succès : Storage/candidats/<date>/C00000000001.pdf + .json   (<date> = date de dépôt dans la queue)
+Échec  : Storage/quarantaine/<date>/<nom>.pdf + <nom>.pdf.erreur.txt
 """
 
-import json
 import shutil
 
 import config
-from schemas import SCHEMA_CV
+from commun.contrat import Resultat
+from commun.fichiers import ecrire_json
+from commun.schemas import SCHEMA_CV
 
 
 def prochain_id() -> str:
@@ -34,15 +33,15 @@ def _en_quarantaine(pdf, raison: str) -> None:
     print(f"[queue] {pdf.name} -> quarantaine/{dossier.name} ({raison})")
 
 
-def traiter() -> None:
-    config.creer_dossiers()
+def executer(contexte, entrees) -> Resultat:
     pdfs = sorted(config.QUEUE.glob("*/*.pdf"))  # YYYY-MM-DD/HHMMSS_nom : ordre alphabétique = ordre d'arrivée
     if not pdfs:
         print("[queue] vide")
-        return
+        return Resultat()
 
-    from nuextract import NuExtract, texte_pdf  # import tardif : le modèle n'est chargé que s'il y a du travail
-    modele = NuExtract()
+    modele = contexte.nuextract()
+    from commun.nuextract import texte_pdf
+    produits, erreurs = [], []
 
     for pdf in pdfs:
         try:
@@ -52,22 +51,17 @@ def traiter() -> None:
             data, stats = modele.extraire(texte, SCHEMA_CV)
         except Exception as e:  # un CV en échec ne doit pas bloquer le reste de la queue
             _en_quarantaine(pdf, f"{type(e).__name__}: {e}")
+            erreurs.append(f"{pdf.name} : {type(e).__name__}: {e}")
             continue
 
         # L'id n'est attribué qu'en cas de succès : pas de trou dans la numérotation.
         id_cv = prochain_id()
         dossier = config.CANDIDATS / pdf.parent.name
         dossier.mkdir(parents=True, exist_ok=True)
-
-        # JSON écrit en .tmp puis renommé : jamais de fichier tronqué visible.
-        cible_json = dossier / f"{id_cv}.json"
-        tmp = cible_json.with_suffix(".json.tmp")
-        tmp.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
-        tmp.replace(cible_json)
+        ecrire_json(dossier / f"{id_cv}.json", data)
         shutil.move(str(pdf), str(dossier / f"{id_cv}.pdf"))
+        produits.append(id_cv)
         print(f"[queue] {pdf.name} -> candidats/{dossier.name}/{id_cv} | {stats['tokens_prompt']} tok entrée, "
               f"{stats['tokens_sortie']} tok sortie, {stats['temps_s']} s")
 
-
-if __name__ == "__main__":
-    traiter()
+    return Resultat.de(produits, erreurs)

@@ -1,82 +1,31 @@
-"""Partie 3.2 : classe les CV pour chaque demande ouverte dont les exigences sont validées.
+"""Étape 6 : classe les CV pour chaque demande ouverte dont les exigences sont validées.
 
 Entrées : Storage/job_spec/<id>.json ("valide": true) et Storage/job_desc/<id>.json (statut ouvert)
-          Storage/candidats/<date>/C….json
-          Storage/reference/*.json : groupe de CV figé qui sert de point de comparaison (z-scores)
+          Storage/vecteurs/            : le stock produit par l'étape « vectorisation »
+          Storage/reference/vecteurs/  : groupe de CV figé, point de comparaison (z-scores)
 Sortie  : Storage/matching/<id>/ : au plus TOP_K CV (PDF + JSON enrichi) et _resume.json
           Le dossier est régénéré à chaque exécution. Les CV d'origine ne sont jamais modifiés.
 
-Les vecteurs de chaque CV sont calculés une seule fois (cache .npz) ; les scores, rapides, à chaque fois.
-
-Usage : python matching.py
+Le JSON et le PDF d'un CV ne sont relus que s'il est retenu.
 """
 
-import hashlib
-import json
 import re
 import shutil
 from datetime import datetime
-from functools import lru_cache
 
 import numpy as np
 
 import config
-from passages import decouper, normaliser
+from commun.contrat import Resultat
+from commun.fichiers import ecrire_json, lire_json
+from commun.passages import normaliser
+from etapes import vectorisation
 
 POIDS = {"must_have": 3, "nice_to_have": 1}
 VALEUR = {"satisfait": 1.0, "partiel": 0.5, "absent": 0.0}
 DEMONTRE = ("experience", "formation")
 LISTE = ("competence", "langue")
-MAX_SEQ = 512
 REFERENCE_MIN = 30   # en dessous, la moyenne et l'écart-type du groupe de référence ne veulent rien dire
-
-
-# ---------------------------------------------------------------- vecteurs
-
-@lru_cache(maxsize=1)
-def _modele():
-    from sentence_transformers import SentenceTransformer  # import tardif : lourd
-    modele = SentenceTransformer(config.MODELE_EMBEDDING, device="cpu")
-    modele.max_seq_length = MAX_SEQ
-    return modele
-
-
-def encoder(textes: list[str]) -> np.ndarray:
-    """Vecteurs normalisés (le produit scalaire est le cosinus). Granite : aucun préfixe."""
-    return np.asarray(_modele().encode(textes, normalize_embeddings=True, show_progress_bar=False),
-                      dtype=np.float32)
-
-
-def charger(fichiers, cache) -> list[dict]:
-    """CV JSON -> [{id, chemin, cv, passages, V}], en réutilisant les vecteurs déjà calculés."""
-    lot = []
-    cache.mkdir(parents=True, exist_ok=True)
-    for chemin in fichiers:
-        try:
-            cv = json.loads(chemin.read_text(encoding="utf-8"))
-            passages = decouper(cv)
-        except (OSError, ValueError, AttributeError, TypeError) as e:  # un CV illisible ne bloque pas les autres
-            print(f"[matching] {chemin.name} ignoré : {type(e).__name__}: {e}")
-            continue
-        if not passages:
-            print(f"[matching] {chemin.name} ignoré : aucun texte exploitable")
-            continue
-
-        # Recalcul seulement si le texte des passages ou le modèle a changé.
-        empreinte = hashlib.sha256(json.dumps([config.MODELE_EMBEDDING, MAX_SEQ, passages]).encode()).hexdigest()
-        fichier = cache / f"{chemin.stem}.npz"
-        V = None
-        if fichier.exists():
-            with np.load(fichier) as d:
-                if str(d["empreinte"]) == empreinte:
-                    V = d["V"]
-        if V is None:
-            V = encoder([texte for _, texte in passages])
-            tmp = cache / f"{chemin.stem}.tmp.npz"
-            np.savez(tmp, V=V, empreinte=empreinte)
-            tmp.replace(fichier)
-        lot.append({"id": chemin.stem, "chemin": chemin, "cv": cv, "passages": passages, "V": V})
-    return lot
 
 
 # ---------------------------------------------------------------- calcul
@@ -127,7 +76,7 @@ def contient(texte_cv: str, mot: str) -> bool:
 
 def evaluer(exigences, lot, reference) -> list[dict]:
     """Score de chaque CV, trié du meilleur au moins bon."""
-    Q = encoder([e["texte"] for e in exigences])
+    Q = vectorisation.encoder([e["texte"] for e in exigences])
     Dref, _, Lref, _ = signaux(Q, reference)
     D, iD, L, iL = signaux(Q, lot)
     zD, zL = zscore(D, Dref), zscore(L, Lref)
@@ -175,29 +124,41 @@ def lire_exigences(spec: dict) -> list[dict]:
     return exigences
 
 
-def demandes_a_traiter() -> list[tuple]:
-    demandes = []
+def demandes_a_traiter() -> tuple[list[tuple], list[str]]:
+    """Renvoie ([(nom, spec, exigences)] des demandes prêtes, erreurs)."""
+    demandes, erreurs = [], []
     for fichier in sorted(config.JOB_SPEC.glob("*.json")):
         try:
-            etat = json.loads((config.JOB_DESC / fichier.name).read_text(encoding="utf-8"))
-            if etat["statut"] != "ouvert":
+            if lire_json(config.JOB_DESC / fichier.name)["statut"] != "ouvert":
                 continue
-            spec = json.loads(fichier.read_text(encoding="utf-8-sig"))
+            spec = lire_json(fichier)
             if spec.get("valide") is not True:
                 print(f'[matching] {fichier.stem} : exigences pas encore validées ("valide": true)')
                 continue
             demandes.append((fichier.stem, spec, lire_exigences(spec)))
         except (OSError, ValueError, KeyError, AttributeError) as e:
             print(f"[matching] {fichier.stem} ignorée : {type(e).__name__}: {e}")
-    return demandes
+            erreurs.append(f"{fichier.stem} : {type(e).__name__}: {e}")
+    return demandes, erreurs
 
 
-def _json(chemin, data) -> None:
-    chemin.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+def charger_stock(stock) -> list[dict]:
+    """Vecteurs stockés -> [{id, V, passages, chemin}]. Écarte ceux d'un autre modèle ou d'un CV supprimé."""
+    lot = []
+    for fichier in sorted(stock.glob("*.npz")):
+        lu = vectorisation.lire_vecteurs(fichier)
+        if lu is None or lu[1]["modele"] != config.MODELE_EMBEDDING:
+            print(f"[matching] {fichier.name} écarté : illisible ou produit par un autre modèle")
+            continue
+        V, meta = lu
+        chemin = config.STORAGE / meta["source"]
+        if chemin.exists():
+            lot.append({"id": fichier.stem, "V": V, "passages": meta["passages"], "chemin": chemin})
+    return lot
 
 
-def ecrire(nom: str, spec: dict, resultats: list[dict], n_reference: int) -> int:
-    """Écrit matching/<nom>/ et renvoie le nombre de CV retenus."""
+def ecrire(nom: str, spec: dict, resultats: list[dict], n_reference: int) -> list[str]:
+    """Écrit matching/<nom>/ et renvoie les identifiants des CV retenus."""
     dossier = config.MATCHING / nom
     if dossier.exists() and not (dossier / "_resume.json").exists():
         raise ValueError(f"{dossier} existe sans _resume.json : non écrasé")
@@ -211,11 +172,11 @@ def ecrire(nom: str, spec: dict, resultats: list[dict], n_reference: int) -> int
         pdf = c["chemin"].with_suffix(".pdf")
         if pdf.exists():
             shutil.copy2(pdf, tmp / pdf.name)
-        _json(tmp / f"{c['id']}.json", {"id_demande": spec.get("id", nom), **c["cv"],
-                                        "matching": {"rang": rang, "score": r["score"], "verdicts": r["verdicts"]}})
+        ecrire_json(tmp / f"{c['id']}.json", {"id_demande": spec.get("id", nom), **lire_json(c["chemin"]),
+                                              "matching": {"rang": rang, "score": r["score"], "verdicts": r["verdicts"]}})
 
     n_must = sum(e["categorie"] == "must_have" for e in spec["exigences"])
-    _json(tmp / "_resume.json", {
+    ecrire_json(tmp / "_resume.json", {
         "id_demande": spec.get("id", nom),
         "poste": spec.get("poste"),
         "date": datetime.now().isoformat(timespec="seconds"),
@@ -231,38 +192,38 @@ def ecrire(nom: str, spec: dict, resultats: list[dict], n_reference: int) -> int
 
     shutil.rmtree(dossier, ignore_errors=True)
     tmp.rename(dossier)
-    return len(retenus)
+    return [r["cv"]["id"] for r in retenus]
 
 
-def matcher() -> None:
-    config.creer_dossiers()
-    demandes = demandes_a_traiter()
+def executer(contexte, entrees) -> Resultat:
+    demandes, erreurs = demandes_a_traiter()
     if not demandes:
         print("[matching] aucune demande ouverte et validée")
-        return
-    cvs = sorted(config.CANDIDATS.glob("*/C*.json"))
-    if not cvs:
-        print("[matching] aucun CV dans candidats/")
-        return
-    references = sorted(config.REFERENCE.glob("*.json"))
-    if len(references) < REFERENCE_MIN:
-        print(f"[matching] groupe de référence insuffisant : {len(references)} CV dans {config.REFERENCE} "
-              f"(minimum {REFERENCE_MIN}). Y copier des CV au format JSON, par exemple ceux de Benshmark/cv_json/.")
-        return
+        return Resultat.de(erreurs=erreurs)
+    lot = charger_stock(config.VECTEURS)
+    if not lot:
+        print("[matching] aucun CV dans le stock de vecteurs")
+        return Resultat.de(erreurs=erreurs, message="stock vide")
+    reference = charger_stock(config.REFERENCE / "vecteurs")
+    if len(reference) < REFERENCE_MIN:
+        message = (f"groupe de référence insuffisant : {len(reference)} CV dans {config.REFERENCE} "
+                   f"(minimum {REFERENCE_MIN}). Y copier des CV au format JSON, par exemple ceux de Benshmark/cv_json/.")
+        print(f"[matching] {message}")
+        return Resultat.de(erreurs=erreurs, message=message)
 
-    # Les identifiants de la référence peuvent être les mêmes que ceux des candidats : caches séparés.
-    reference = charger(references, config.REFERENCE / "vecteurs")
-    lot = charger(cvs, config.VECTEURS)
-    if not lot or len(reference) < REFERENCE_MIN:
-        print("[matching] pas assez de CV exploitables")
-        return
-
+    # Résultat de l'étape précédente : les CV vectorisés pendant ce lancement.
+    nouveaux = set(entrees["vectorisation"].produits) if "vectorisation" in entrees else set()
+    produits = []
     for nom, spec, exigences in demandes:
-        resultats = evaluer(exigences, lot, reference)
-        n = ecrire(nom, spec, resultats, len(reference))
-        print(f"[matching] {nom} : {len(lot)} CV évalués, {n} retenus -> matching/{nom}/"
-              + ("" if n else " (aucun CV au-dessus du score minimum)"))
+        try:
+            retenus = ecrire(nom, spec, evaluer(exigences, lot, reference), len(reference))
+        except (ValueError, OSError) as e:  # une demande en échec ne bloque pas les suivantes
+            print(f"[matching] {nom} : échec ({type(e).__name__}: {e})")
+            erreurs.append(f"{nom} : {type(e).__name__}: {e}")
+            continue
+        produits.append({"demande": nom, "retenus": len(retenus),
+                         "nouveaux_retenus": [i for i in retenus if i in nouveaux]})
+        print(f"[matching] {nom} : {len(lot)} CV évalués, {len(retenus)} retenus -> matching/{nom}/"
+              + ("" if retenus else " (aucun CV au-dessus du score minimum)"))
 
-
-if __name__ == "__main__":
-    matcher()
+    return Resultat.de(produits, erreurs)

@@ -1,4 +1,4 @@
-"""Partie 3.1 : transforme la description de chaque demande ouverte en exigences.
+"""Étape 4 : transforme la description de chaque demande ouverte en exigences.
 
 Entrée : Storage/job_desc/<id>.json
 Sortie : Storage/job_spec/<id>.json = {id, poste, valide, modele, date_generation, exigences}
@@ -6,16 +6,14 @@ Sortie : Storage/job_spec/<id>.json = {id, poste, valide, modele, date_generatio
 
 Le recruteur relit le fichier, le corrige, puis met "valide": true (sinon pas de matching).
 Un fichier existant n'est jamais réécrit : le supprimer pour le régénérer.
-
-Usage : python structurer_demandes.py
 """
 
-import json
 from datetime import datetime
 
 import config
-from consume_demandes import _ecrire
-from schemas import CONSIGNES_OFFRE, SCHEMA_OFFRE
+from commun.contrat import Resultat
+from commun.fichiers import ecrire_json, lire_json
+from commun.schemas import CONSIGNES_OFFRE, SCHEMA_OFFRE
 
 
 def exigences_depuis(data: dict) -> list[dict]:
@@ -31,19 +29,31 @@ def exigences_depuis(data: dict) -> list[dict]:
     return exigences
 
 
-def structurer() -> None:
-    config.creer_dossiers()
+def a_valider() -> list[str]:
+    """Demandes ouvertes dont les exigences attendent encore le recruteur."""
+    attente = []
+    for fichier in sorted(config.JOB_SPEC.glob("*.json")):
+        try:
+            if lire_json(config.JOB_DESC / fichier.name)["statut"] == "ouvert" \
+                    and lire_json(fichier).get("valide") is not True:
+                attente.append(fichier.stem)
+        except (OSError, ValueError, KeyError, AttributeError):  # fichier à corriger à la main
+            attente.append(fichier.stem)
+    return attente
+
+
+def executer(contexte, entrees) -> Resultat:
     a_faire = []
     for fichier in sorted(config.JOB_DESC.glob("*.json")):
-        demande = json.loads(fichier.read_text(encoding="utf-8"))
+        demande = lire_json(fichier)
         if demande["statut"] == "ouvert" and not (config.JOB_SPEC / fichier.name).exists():
             a_faire.append((fichier.name, demande))
     if not a_faire:
         print("[exigences] rien à faire")
-        return
+        return Resultat(en_attente=a_valider())
 
-    from nuextract import NuExtract  # import tardif : le modèle n'est chargé que s'il y a du travail
-    modele = NuExtract()
+    modele = contexte.nuextract()
+    produits, erreurs = [], []
 
     for nom, demande in a_faire:
         try:
@@ -54,9 +64,10 @@ def structurer() -> None:
                 raise ValueError("aucune exigence extraite")
         except Exception as e:  # une demande en échec ne bloque pas les suivantes
             print(f"[exigences] {demande['id']} : échec ({type(e).__name__}: {e})")
+            erreurs.append(f"{demande['id']} : {type(e).__name__}: {e}")
             continue
 
-        _ecrire(config.JOB_SPEC / nom, {
+        ecrire_json(config.JOB_SPEC / nom, {
             "id": demande["id"],
             "poste": demande["poste"],
             "valide": False,
@@ -64,9 +75,8 @@ def structurer() -> None:
             "date_generation": datetime.now().isoformat(timespec="seconds"),
             "exigences": exigences,
         })
+        produits.append(demande["id"])
         print(f"[exigences] {demande['id']} : {len(exigences)} exigences -> job_spec/{nom} "
               f"({stats['temps_s']} s). À relire, puis mettre \"valide\": true")
 
-
-if __name__ == "__main__":
-    structurer()
+    return Resultat.de(produits, erreurs, en_attente=a_valider())

@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-RACINE = Path(__file__).resolve().parent
+RACINE = Path(__file__).resolve().parent.parent   # le dossier APP_/ (le code est dans APP_/src/)
 STORAGE = RACINE / "Storage"
 
 INBOX = STORAGE / "inbox"                   # dépôt des PDF
@@ -23,6 +23,7 @@ JOB_SPEC = STORAGE / "job_spec"      # job_spec/<id>.json : exigences d'une dema
 VECTEURS = STORAGE / "vecteurs"      # un .npz par CV candidat, calculé une seule fois
 REFERENCE = STORAGE / "reference"    # CV (JSON) du groupe figé qui sert de comparaison (z-scores)
 MATCHING = STORAGE / "matching"      # matching/<id>/ : CV retenus + _resume.json
+JOURNAL = STORAGE / "journal"        # une ligne par lancement de main.py qui a fait quelque chose
 
 MODELE_EMBEDDING = "ibm-granite/granite-embedding-311m-multilingual-r2"
 T1 = 1.0        # satisfait : z du meilleur passage démontré >= T1   (PROVISOIRE, à calibrer)
@@ -48,5 +49,5 @@ PAGES = "all"        # "all", "1-2", "1,3"
 def creer_dossiers() -> None:
     for d in (INBOX, QUEUE, CANDIDATS, QUARANTAINE,
               DEMANDES, DEMANDES_ARCHIVE, DEMANDES_QUARANTAINE, JOB_DESC,
-              JOB_SPEC, VECTEURS, REFERENCE, MATCHING):
+              JOB_SPEC, VECTEURS, REFERENCE, MATCHING, JOURNAL):
         d.mkdir(parents=True, exist_ok=True)

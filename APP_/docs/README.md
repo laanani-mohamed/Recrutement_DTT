@@ -22,7 +22,7 @@ Cette **partie 1** couvre un seul besoin :
 ## 2. Vue d'ensemble
 
 ```
-        consume_inbox.py                      process_queue.py
+        cv_reception.py                       cv_extraction.py
  ┌───────┐   (étape 1)    ┌───────────────┐    (étape 2)     ┌─────────────────────────────┐
  │ inbox │ ─────────────► │ queue/<date>/ │ ───────────────► │ candidats/<date>/C…01.pdf   │  succès
  └───────┘  déplace les   └───────────────┘  lit dans l'ordre │                    C…01.json│
@@ -32,12 +32,12 @@ Cette **partie 1** couvre un seul besoin :
                                                                nom.pdf.erreur.txt
 ```
 
-Deux scripts indépendants, à lancer l'un après l'autre (à terme par une tâche planifiée) :
+Les deux étapes sont des modules appelés par l'orchestrateur, avec `python src/main.py cv` :
 
-| Étape | Script | Rôle |
+| Étape | Module | Rôle |
 |---|---|---|
-| 1 | [consume_inbox.py](../consume_inbox.py) | Déplace les PDF de `inbox` vers `queue/<date du jour>/`. |
-| 2 | [process_queue.py](../process_queue.py) | Traite la queue dans l'ordre : PDF → texte → modèle → JSON. |
+| 1 | [cv_reception.py](../src/etapes/cv_reception.py) | Déplace les PDF de `inbox` vers `queue/<date du jour>/`. |
+| 2 | [cv_extraction.py](../src/etapes/cv_extraction.py) | Traite la queue dans l'ordre : PDF → texte → modèle → JSON. |
 
 ## 3. Structure du dossier
 
@@ -48,16 +48,23 @@ APP_/
 │   ├── extraction_cv.md       partie 1 : extraction des CV, exemple pas à pas
 │   ├── extraction_demande.md  partie 2 : demandes de poste, exemple pas à pas
 │   └── MATCHING.md            partie 3 : conception du matching, exemple pas à pas, résultats des tests
-├── config.py            chemins et paramètres (modèle, contexte, pages, ...)
-├── schemas.py           SCHEMA_CV : le gabarit du JSON produit
-├── consume_inbox.py     étape 1 : inbox -> queue
-├── process_queue.py     étape 2 : queue -> candidats / quarantaine
-├── consume_demandes.py  partie 2 : demandes de poste -> job_desc
-├── nuextract.py         moteur : lecture du PDF + appel du modèle NuExtract
-├── structurer_demandes.py  partie 3.1 : job_desc -> job_spec (exigences à relire)
-├── passages.py          partie 3.0 : nettoyage et découpage d'un CV
-├── matching.py          partie 3.2 : vecteurs, statuts, score -> matching/<id>/
-├── test_matching.py     contrôle de la partie 3, sans modèle ni réseau
+├── src/
+│   ├── main.py               orchestrateur : le seul point d'entrée (§3 bis)
+│   ├── config.py             chemins et paramètres
+│   ├── commun/
+│   │   ├── contrat.py        Resultat et Contexte : ce que s'échangent l'orchestrateur et les étapes
+│   │   ├── fichiers.py       écriture sûre, fichier encore en copie
+│   │   ├── nuextract.py      moteur : lecture du PDF + appel du modèle NuExtract
+│   │   ├── passages.py       nettoyage et découpage d'un CV
+│   │   └── schemas.py        gabarits du CV et de l'offre
+│   └── etapes/
+│       ├── cv_reception.py        1. inbox -> queue
+│       ├── cv_extraction.py       2. queue -> candidats / quarantaine
+│       ├── demande_reception.py   3. demandes -> job_desc
+│       ├── demande_exigences.py   4. job_desc -> job_spec (exigences à relire)
+│       ├── vectorisation.py       5. candidats -> vecteurs
+│       └── matching.py            6. vecteurs + exigences -> matching/<id>/
+├── tests/test_pipeline.py    tout le pipeline, sans modèle ni réseau
 ├── requirements.txt     dépendances Python
 ├── .gitignore           exclut Storage/ (données personnelles)
 └── Storage/             créé automatiquement, jamais versionné
@@ -73,17 +80,49 @@ APP_/
     ├── job_spec/        exigences d'une demande, à relire (voir §10)
     ├── reference/       CV JSON du groupe de comparaison figé (à remplir une fois)
     ├── vecteurs/        vecteurs des CV, calculés une seule fois
+    ├── journal/         une ligne par lancement qui a fait quelque chose
     └── matching/        résultats : un dossier par demande
 ```
 
 > `Storage/` contient des CV, donc des **données personnelles**. Il est exclu de git
 > (`.gitignore`) et ne doit jamais être commité ni partagé.
 
+## 3 bis. L'orchestrateur (`src/main.py`)
+
+```
+inbox    ─► [1 cv_reception]      ─► [2 cv_extraction] ─► [5 vectorisation] ─────────┐
+                                                                                     ├─► [6 matching]
+demandes ─► [3 demande_reception] ─► [4 demande_exigences] ─► validation humaine ────┘
+```
+
+| Commande | Étapes | Si un lancement est déjà en cours |
+|---|---|---|
+| `python src/main.py` (ou `tout`) | 1 à 6 | attend son tour |
+| `python src/main.py cv` | 1, 2 | renonce |
+| `python src/main.py demandes` | 3, 4 | renonce |
+| `python src/main.py matching` | 5, 6 | attend son tour |
+
+- Chaque étape expose `executer(contexte, entrees)` et renvoie un `Resultat` (statut `ok`, `rien`, `echec` ou `ignoree`,
+  éléments produits, en attente, en erreur). L'orchestrateur transmet ces résultats aux étapes qui en dépendent.
+- **Les fichiers de `Storage/` restent la référence :** une étape relit tout son dossier d'entrée, pas seulement les nouveautés.
+- Un élément en échec ne bloque pas l'étape ; une étape **en panne** fait ignorer celles qui en dépendent, l'autre branche continue.
+- NuExtract est chargé une seule fois par lancement, puis libéré avant Granite.
+- Code de sortie : 1 si une étape est en panne.
+
+**Exemple de planification (non installée)** avec `cron`, en utilisant le chemin complet de Python :
+
+```
+*/15 * * * *  cd /chemin/APP_ && python src/main.py cv; python src/main.py demandes
+0 22 * * *    cd /chemin/APP_ && python src/main.py matching
+```
+
+Sur macOS, `launchd` est préférable : `cron` ne rattrape pas une tâche manquée pendant la veille.
+
 ## 4. Fonctionnement détaillé
 
 > Exemple complet pas à pas, avec les sorties réelles du code : **[extraction_cv.md](extraction_cv.md)**.
 
-### Étape 1 — `consume_inbox.py` (inbox → queue)
+### Étape 1 — `etapes/cv_reception.py` (inbox → queue)
 
 1. Liste les fichiers `*.pdf` de `Storage/inbox/`, du plus ancien au plus récent (date de modification).
 2. **Ignore** tout PDF modifié depuis moins de `STABILITE_S` secondes (5 s par défaut) : il est
@@ -94,7 +133,7 @@ APP_/
    - en cas de collision de nom dans la même seconde, un compteur est inséré.
 4. Affiche le nombre de fichiers déplacés.
 
-### Étape 2 — `process_queue.py` (queue → JSON)
+### Étape 2 — `etapes/cv_extraction.py` (queue → JSON)
 
 1. Liste tous les PDF de `Storage/queue/*/` triés par chemin : d'abord par date, puis par heure d'arrivée.
    Si la queue est vide, le script s'arrête **sans charger le modèle**.
@@ -146,7 +185,7 @@ dans `Storage/inbox/` et relancer les deux étapes.
 NuExtract est un modèle spécialisé dans l'extraction : on lui donne un **gabarit JSON** (les champs voulus
 et leur type) et un texte, il remplit le gabarit. Un champ introuvable vaut `null`, une liste vide vaut `[]`.
 
-### Le gabarit (`schemas.py`)
+### Le gabarit (`commun/schemas.py`)
 
 Types NuExtract utilisés : `verbatim-string` (texte recopié tel quel), `string` (reformulable), `email`.
 
@@ -187,8 +226,7 @@ cd APP_
 pip install -r requirements.txt        # llama-cpp-python, pymupdf, jinja2, huggingface_hub
 
 cp mon_cv.pdf Storage/inbox/           # déposer un ou plusieurs CV (le dossier est créé au premier lancement)
-python consume_inbox.py                # étape 1 : inbox -> queue
-python process_queue.py                # étape 2 : queue -> candidats (1er lancement : téléchargement du modèle)
+python src/main.py cv                  # étapes 1 et 2 (1er lancement : téléchargement du modèle)
 ```
 
 Résultat attendu dans la console, par exemple :
@@ -204,11 +242,11 @@ Résultat attendu dans la console, par exemple :
 
 - **Pas d'OCR :** un PDF scanné (image) est mis en quarantaine.
 - **Pas de détection de doublons :** le même CV déposé deux fois reçoit deux identifiants.
-- **Une seule instance à la fois :** le compteur d'identifiants n'est pas protégé contre deux
-  exécutions simultanées de `process_queue.py`.
+- **Une seule instance à la fois :** `main.py` pose un verrou (`Storage/.verrou`), qui ne fonctionne que sous
+  macOS et Linux.
 - **Ne jamais supprimer `compteur_id.txt`** : la numérotation repartirait à 1 et pourrait écraser
   d'anciens fichiers.
-- **Pas de planification :** les deux scripts se lancent à la main.
+- **Pas de planification installée :** `main.py` se lance à la main (exemple de planification au §3 bis).
 - **Qualité d'extraction non mesurée sur cette version :** la précision n'a pas encore été évaluée sur
   un jeu de CV de référence. L'ancien harnais est dans `APP/eval/` (`run_eval.py`, CV de référence dans
   `APP/eval/gold/`). Lors d'un test précédent dans `APP/`, NuExtract a échoué avec l'erreur
@@ -216,7 +254,7 @@ Résultat attendu dans la console, par exemple :
 - **Testé partiellement :** l'étape 1 a été exécutée sur un vrai PDF. L'étape 2 a été validée avec un
   faux modèle (numérotation, rangement par date, quarantaine), mais **pas encore avec NuExtract réel**.
 
-## 9. Partie 2 — Demandes de poste (`consume_demandes.py`)
+## 9. Partie 2 — Demandes de poste (`etapes/demande_reception.py`)
 
 > Exemple complet pas à pas, avec les sorties réelles du code : **[extraction_demande.md](extraction_demande.md)**.
 
@@ -288,7 +326,7 @@ Il n'y a pas d'historique des changements : seul l'état courant est conservé.
 
 ```bash
 cp ma_demande.json Storage/demandes/
-python consume_demandes.py
+python src/main.py demandes      # réception, puis préparation des exigences (NuExtract)
 # [demandes] REQ-2026-014 : créée (ouvert)
 # [demandes] ma_demande.json -> demandes_archive/2026-12-03
 ```
@@ -297,7 +335,7 @@ python consume_demandes.py
 
 ## 10. Partie 3 — Matching CV / demande
 
-> Le code existe et a été vérifié avec de **faux modèles** (`python test_matching.py`). Il n'a **pas encore été lancé
+> Le code existe et a été vérifié avec de **faux modèles** (`python tests/test_pipeline.py`). Il n'a **pas encore été lancé
 > avec NuExtract3 ni avec Granite**. Le détail (principe, exemple pas à pas, résultats des tests) est dans
 > **[MATCHING.md](MATCHING.md)**.
 
@@ -310,20 +348,21 @@ pip install -r requirements.txt            # ajoute numpy et sentence-transforme
 # une seule fois : le groupe de CV qui sert de point de comparaison (30 au minimum)
 mkdir -p Storage/reference && cp ../Benshmark/cv_json/*.json Storage/reference/
 
-python structurer_demandes.py              # 3.1 : job_desc -> job_spec
+python src/main.py demandes                # réception et exigences -> job_spec/
 # relire Storage/job_spec/<id>.json, corriger, puis mettre "valide": true
-python matching.py                         # 3.2 : Storage/matching/<id>/
+python src/main.py matching                # vectorisation des nouveaux CV, puis matching/<id>/
 ```
 
 Au premier lancement, les modèles absents du cache sont téléchargés par leurs bibliothèques.
-Pour l'interdire : `HF_HUB_OFFLINE=1 python matching.py` (le script s'arrête alors si le modèle manque).
+Pour l'interdire : `HF_HUB_OFFLINE=1 python src/main.py matching` (l'étape échoue alors si le modèle manque).
 
-| Script | Entrée | Sortie |
+| Étape | Entrée | Sortie |
 |---|---|---|
-| `structurer_demandes.py` | `job_desc/<id>.json` ouvert | `job_spec/<id>.json` : exigences `must_have` / `nice_to_have`, `mots_cles`, `valide` |
-| `matching.py` | `job_spec/` validés, `candidats/`, `reference/` | `matching/<id>/` : au plus 15 CV (PDF, JSON enrichi) et `_resume.json` |
+| `demande_exigences` | `job_desc/<id>.json` ouvert | `job_spec/<id>.json` : exigences `must_have` / `nice_to_have`, `mots_cles`, `valide` |
+| `vectorisation` | `candidats/`, `reference/` | `vecteurs/C….npz` : vecteurs, passages, modèle |
+| `matching` | `job_spec/` validés, `vecteurs/` | `matching/<id>/` : au plus 15 CV (PDF, JSON enrichi) et `_resume.json` |
 
-Réglages dans `config.py` : `T1`, `T2` (**provisoires**), `TOP_K`, `SCORE_MIN`, `MODELE_EMBEDDING`.
+Réglages dans `src/config.py` : `T1`, `T2` (**provisoires**), `TOP_K`, `SCORE_MIN`, `MODELE_EMBEDDING`.
 
 ### But
 
@@ -389,3 +428,4 @@ avant la mise en production.
 | 2026-12-07 | Benchmark à 100 CV et 5 offres : le matching utilisera Granite R2 311M à la place de multilingual-e5-small (verdict dans `MATCHING.md` §6). |
 | 2026-12-04 | Documentation de la partie 3 (matching) : conception, exemple pas à pas et résultats des tests (`docs/MATCHING.md`, §10). Aucun code de matching dans `APP_`. |
 | 2026-12-08 | Partie 3 codée : `structurer_demandes.py`, `passages.py`, `matching.py`, `test_matching.py`. Exigences limitées à `must_have` / `nice_to_have`. Vérifiée sans modèle. |
+| 2026-12-08 | Réorganisation : `src/main.py` (orchestrateur), `src/etapes/`, `src/commun/`, `tests/`. Nouvelle étape `vectorisation` ; le matching lit le stock de vecteurs. `config.py` pointe de nouveau sur `APP_/Storage`. Les anciens scripts sont remplacés par `python src/main.py …`. |

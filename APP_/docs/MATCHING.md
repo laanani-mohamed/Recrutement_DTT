@@ -87,7 +87,7 @@ Les seuils **t1 et t2** ne sont pas calibrés (étape 3.3). `config.py` contient
 
 ### Étape 0 : les deux entrées
 
-La demande, `Storage/job_desc/DEM-2026-017.json` (produite par `consume_demandes.py`) :
+La demande, `Storage/job_desc/DEM-2026-017.json` (produite par `demande_reception.py`) :
 
 ```json
 {
@@ -160,7 +160,7 @@ L'expérience d'Atlas Data a 3 phrases : elle devient deux passages (2 phrases, 
 
 ### Étape 4 : calculer les vecteurs (une seule fois par CV)
 
-Avec le modèle retenu (Granite R2 311M multilingue, voir §6), chaque passage et chaque exigence devient une liste de **768 nombres**, sans préfixe. Les vecteurs du CV sont sauvegardés (par exemple `C00000000012.npy`) : les demandes suivantes ne les recalculent pas.
+Avec le modèle retenu (Granite R2 311M multilingue, voir §6), chaque passage et chaque exigence devient une liste de **768 nombres**, sans préfixe. Les vecteurs du CV et le texte de ses passages sont sauvegardés dans `Storage/vecteurs/C00000000012.npz` : les demandes suivantes ne les recalculent pas.
 
 ### Étape 5 : similarité entre chaque exigence et chaque passage
 
@@ -441,12 +441,14 @@ Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement
 
 ## 9. Implémentation dans `APP_` (8 décembre 2026)
 
-| Étape | Fichier | Rôle |
+| Étape | Fichier (dans `src/`) | Rôle |
 |---|---|---|
-| 3.0 | `passages.py` | Retire identité, dates, balises et caractères invisibles ; découpe en passages typés. |
-| 3.1 | `structurer_demandes.py` | `job_desc/` → `job_spec/` avec NuExtract3 (`must_have` / `nice_to_have` seulement), `valide: false`. |
-| 3.2 | `matching.py` | Vecteurs Granite (cache), z-scores, statuts, mots-clés, score, `matching/<id>/`. |
-| contrôle | `test_matching.py` | Toute la chaîne avec de faux modèles. |
+| 3.0 | `commun/passages.py` | Retire identité, dates, balises et caractères invisibles ; découpe en passages typés. |
+| 3.1 | `etapes/demande_exigences.py` | `job_desc/` → `job_spec/` avec NuExtract3 (`must_have` / `nice_to_have` seulement), `valide: false`. |
+| 3.2 a | `etapes/vectorisation.py` | Vecteurs Granite de chaque CV, calculés une fois, rangés avec leurs passages ; purge des CV supprimés. |
+| 3.2 b | `etapes/matching.py` | Lit le stock : z-scores, statuts, mots-clés, score, `matching/<id>/`. |
+| orchestration | `main.py` | Enchaîne les étapes selon leurs dépendances (voir [README §3 bis](README.md)). |
+| contrôle | `../tests/test_pipeline.py` | Tout le pipeline avec de faux modèles. |
 
 **Choix faits à l'implémentation**
 
@@ -456,6 +458,8 @@ Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement
 - **Aucun passage, aucun statut :** un CV sans liste de compétences ne reçoit rien par le signal listé.
 - **Ex æquo :** nombre d'indispensables satisfaits, puis position moyenne pondérée (z démontré), puis identifiant. Non évalué.
 - **Dossier de résultats régénéré** à chaque exécution ; un dossier sans `_resume.json` n'est jamais effacé.
+- **Vectorisation séparée du matching :** elle peut tourner la nuit. Le matching la relance d'abord pour les retardataires, et ne rouvre le JSON et le PDF que des CV retenus.
+- **Changement de modèle :** tous les vecteurs sont recalculés ; deux modèles ne sont jamais mélangés.
 
 **Vérifié sans modèle :** découpage identique à celui du benchmark sur les 100 CV (hors passage « Langues ») ; statuts et scores identiques à ceux du notebook sur des vecteurs aléatoires ; demande envoyée à NuExtract identique à la variante testée.
 

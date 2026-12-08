@@ -1,25 +1,16 @@
-"""Étape 1 : déplace les PDF de Storage/inbox vers Storage/queue/<date>/.
-
-Usage : python consume_inbox.py
-"""
+"""Étape 1 : déplace les PDF de Storage/inbox vers Storage/queue/<date>/."""
 
 import shutil
-import time
 from datetime import datetime
 
 import config
+from commun.contrat import Resultat
+from commun.fichiers import est_stable
 
 
-def est_stable(fichier) -> bool:
-    """Faux si le fichier a été modifié très récemment (copie en cours)."""
-    return time.time() - fichier.stat().st_mtime >= config.STABILITE_S
-
-
-def consommer() -> int:
-    config.creer_dossiers()
-    maintenant = datetime.now()
-    dossier = config.QUEUE / maintenant.strftime("%Y-%m-%d")
-    deplaces = 0
+def executer(contexte, entrees) -> Resultat:
+    dossier = config.QUEUE / datetime.now().strftime("%Y-%m-%d")
+    deplaces = []
 
     for pdf in sorted(config.INBOX.glob("*.pdf"), key=lambda p: p.stat().st_mtime):
         if not est_stable(pdf):
@@ -34,11 +25,7 @@ def consommer() -> int:
             i += 1
         shutil.move(str(pdf), str(cible))
         print(f"[inbox] {pdf.name} -> {cible.relative_to(config.STORAGE)}")
-        deplaces += 1
+        deplaces.append(cible.name)
 
-    print(f"[inbox] {deplaces} fichier(s) déplacé(s)")
-    return deplaces
-
-
-if __name__ == "__main__":
-    consommer()
+    print(f"[inbox] {len(deplaces)} fichier(s) déplacé(s)")
+    return Resultat.de(deplaces)

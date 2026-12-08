@@ -1,4 +1,4 @@
-"""Partie 2 : consomme les demandes de poste déposées dans Storage/demandes.
+"""Étape 3 : consomme les demandes de poste déposées dans Storage/demandes.
 
 Entrée  : fichier .json = un objet ou une liste d'objets {id, description, statut, poste}
 Sortie  : Storage/job_desc/<id>.json = {id, poste, description, statut, date_reception, date_statut}
@@ -11,8 +11,6 @@ La description n'est jamais modifiée après la première réception.
 
 Fichier source : archivé dans demandes_archive/<date>/ si tout est valide, sinon déplacé dans
 demandes_quarantaine/<date>/ avec un .erreur.txt (les éléments valides du fichier sont tout de même appliqués).
-
-Usage : python consume_demandes.py
 """
 
 import json
@@ -22,7 +20,8 @@ import unicodedata
 from datetime import datetime
 
 import config
-from consume_inbox import est_stable
+from commun.contrat import Resultat
+from commun.fichiers import ecrire_json, est_stable
 
 
 def normaliser_statut(valeur) -> str | None:
@@ -70,18 +69,12 @@ def _valider(rec) -> tuple[dict | None, str | None]:
             "statut": statut}, None
 
 
-def _ecrire(chemin, etat: dict) -> None:
-    tmp = chemin.with_suffix(".json.tmp")  # .tmp puis renommage : jamais de fichier tronqué visible
-    tmp.write_text(json.dumps(etat, indent=2, ensure_ascii=False), encoding="utf-8")
-    tmp.replace(chemin)
-
-
 def appliquer(demande: dict, maintenant: str) -> str:
     """Crée ou met à jour job_desc/<id>.json. Renvoie une phrase décrivant ce qui a été fait."""
     cible = config.JOB_DESC / f"{_nom_fichier(demande['id'])}.json"
 
     if not cible.exists():
-        _ecrire(cible, {
+        ecrire_json(cible, {
             "id": demande["id"],
             "poste": demande["poste"],
             "description": demande["description"],
@@ -99,7 +92,7 @@ def appliquer(demande: dict, maintenant: str) -> str:
     ancien = etat["statut"]
     etat["statut"] = demande["statut"]
     etat["date_statut"] = maintenant
-    _ecrire(cible, etat)
+    ecrire_json(cible, etat)
     return f"statut {ancien} -> {demande['statut']}"
 
 
@@ -116,14 +109,14 @@ def _ranger(fichier, jour: str, erreurs: list[str]) -> None:
         print(f"[demandes] {fichier.name} -> demandes_archive/{jour}")
 
 
-def consommer() -> None:
-    config.creer_dossiers()
+def executer(contexte, entrees) -> Resultat:
     jour = f"{datetime.now():%Y-%m-%d}"
     # Ordre d'arrivée : si deux fichiers concernent le même id, le plus récent s'applique en dernier.
     fichiers = sorted(config.DEMANDES.glob("*.json"), key=lambda p: (p.stat().st_mtime, p.name))
     if not fichiers:
         print("[demandes] aucun fichier")
-        return
+        return Resultat()
+    produits, toutes_erreurs = [], []
 
     for fichier in fichiers:
         if not est_stable(fichier):
@@ -151,9 +144,10 @@ def consommer() -> None:
                 erreurs.append(f"élément {i} (id {demande['id']}) : {type(e).__name__}: {e}")
                 continue
             print(f"[demandes] {demande['id']} : {resultat}")
+            if resultat != "inchangée":
+                produits.append(demande["id"])
 
         _ranger(fichier, jour, erreurs)
+        toutes_erreurs += [f"{fichier.name} : {e}" for e in erreurs]
 
-
-if __name__ == "__main__":
-    consommer()
+    return Resultat.de(produits, toutes_erreurs)
