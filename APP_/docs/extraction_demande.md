@@ -31,6 +31,9 @@ dans `Storage/job_desc/`. Ces fichiers sont la matière première du futur match
 
 ### Entrée : un fichier `.json` déposé dans `Storage/demandes/`
 
+Tout autre type de fichier part dans `demandes_quarantaine/` avec la raison (les fichiers cachés ou temporaires sont
+laissés en place).
+
 Un objet **ou** une liste d'objets, avec 4 champs :
 
 ```json

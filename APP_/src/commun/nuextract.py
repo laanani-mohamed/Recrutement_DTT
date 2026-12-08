@@ -4,7 +4,6 @@ import json
 import re
 import time
 
-import fitz
 from huggingface_hub import hf_hub_download
 from jinja2.sandbox import ImmutableSandboxedEnvironment
 from llama_cpp import Llama, LlamaGrammar
@@ -13,33 +12,6 @@ import config
 
 _TYPES = {"verbatim-string", "string", "integer", "number", "date", "date-time",
           "time", "country", "currency", "email", "boolean"}
-
-
-# ---------------------------------------------------------------- PDF
-
-def parse_pages(spec, n_pages):
-    """'1' | '1-2' | '1,3,5-6' | 'all' -> liste de numéros de page (à partir de 1)."""
-    if str(spec).strip().lower() == "all":
-        return list(range(1, n_pages + 1))
-    pages = []
-    for part in str(spec).split(","):
-        part = part.strip()
-        if "-" in part:
-            a, b = map(int, part.split("-"))
-            pages.extend(range(a, b + 1))
-        elif part:
-            pages.append(int(part))
-    hors = [p for p in pages if not 1 <= p <= n_pages]
-    if hors:
-        raise ValueError(f"Pages {hors} hors limites (le PDF a {n_pages} pages)")
-    return pages
-
-
-def texte_pdf(pdf_path, pages="all"):
-    with fitz.open(pdf_path) as doc:
-        liste = parse_pages(pages, len(doc))
-        texte = "\n".join(doc[p - 1].get_text() for p in liste)
-        return texte, liste, len(doc)
 
 
 # ---------------------------------------------------------------- gabarit -> JSON Schema

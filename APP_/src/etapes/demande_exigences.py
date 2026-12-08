@@ -1,10 +1,10 @@
 """Étape 4 : transforme la description de chaque demande ouverte en exigences.
 
 Entrée : Storage/job_desc/<id>.json
-Sortie : Storage/job_spec/<id>.json = {id, poste, valide, modele, date_generation, exigences}
+Sortie : Storage/job_spec/<id>.json = {id, poste, modele, date_generation, exigences}
          exigences = [{id, categorie: must_have | nice_to_have, texte, mots_cles}]
 
-Le recruteur relit le fichier, le corrige, puis met "valide": true (sinon pas de matching).
+Le fichier sert directement au matching, sans validation humaine.
 Un fichier existant n'est jamais réécrit : le supprimer pour le régénérer.
 """
 
@@ -29,31 +29,21 @@ def exigences_depuis(data: dict) -> list[dict]:
     return exigences
 
 
-def a_valider() -> list[str]:
-    """Demandes ouvertes dont les exigences attendent encore le recruteur."""
-    attente = []
-    for fichier in sorted(config.JOB_SPEC.glob("*.json")):
-        try:
-            if lire_json(config.JOB_DESC / fichier.name)["statut"] == "ouvert" \
-                    and lire_json(fichier).get("valide") is not True:
-                attente.append(fichier.stem)
-        except (OSError, ValueError, KeyError, AttributeError):  # fichier à corriger à la main
-            attente.append(fichier.stem)
-    return attente
-
-
 def executer(contexte, entrees) -> Resultat:
-    a_faire = []
+    a_faire, produits, erreurs = [], [], []
     for fichier in sorted(config.JOB_DESC.glob("*.json")):
-        demande = lire_json(fichier)
-        if demande["statut"] == "ouvert" and not (config.JOB_SPEC / fichier.name).exists():
-            a_faire.append((fichier.name, demande))
+        try:
+            demande = lire_json(fichier)
+            if demande["statut"] == "ouvert" and not (config.JOB_SPEC / fichier.name).exists():
+                a_faire.append((fichier.name, {k: demande[k] for k in ("id", "poste", "description")}))
+        except (OSError, ValueError, KeyError, TypeError) as e:  # un fichier abîmé ne bloque pas les autres
+            print(f"[exigences] {fichier.name} ignoré : {type(e).__name__}: {e}")
+            erreurs.append(f"{fichier.name} : {type(e).__name__}: {e}")
     if not a_faire:
         print("[exigences] rien à faire")
-        return Resultat(en_attente=a_valider())
+        return Resultat.de(erreurs=erreurs)
 
     modele = contexte.nuextract()
-    produits, erreurs = [], []
 
     for nom, demande in a_faire:
         try:
@@ -70,13 +60,12 @@ def executer(contexte, entrees) -> Resultat:
         ecrire_json(config.JOB_SPEC / nom, {
             "id": demande["id"],
             "poste": demande["poste"],
-            "valide": False,
             "modele": config.FICHIER_MODELE,
             "date_generation": datetime.now().isoformat(timespec="seconds"),
             "exigences": exigences,
         })
         produits.append(demande["id"])
         print(f"[exigences] {demande['id']} : {len(exigences)} exigences -> job_spec/{nom} "
-              f"({stats['temps_s']} s). À relire, puis mettre \"valide\": true")
+              f"({stats['temps_s']} s)")
 
-    return Resultat.de(produits, erreurs, en_attente=a_valider())
+    return Resultat.de(produits, erreurs)

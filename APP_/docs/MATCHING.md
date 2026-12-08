@@ -131,7 +131,7 @@ Le CV, `Storage/candidats/2026-12-04/C00000000012.json` (produit par NuExtract) 
 
 ### Étape 1 : transformer la description en exigences (une seule fois par demande)
 
-NuExtract3 lit la description et en tire des phrases courtes, rangées en *indispensable* (`must_have`) ou *souhaitable* (`nice_to_have`). Résultat dans `Storage/job_spec/DEM-2026-017.json` (fichier modifiable à la main) :
+NuExtract3 lit la description et en tire des phrases courtes, rangées en *indispensable* (`must_have`) ou *souhaitable* (`nice_to_have`). Résultat dans `Storage/job_spec/DEM-2026-017.json` (utilisé sans validation) :
 
 | id | Catégorie | Exigence |
 |---|---|---|
@@ -444,7 +444,7 @@ Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement
 | Étape | Fichier (dans `src/`) | Rôle |
 |---|---|---|
 | 3.0 | `commun/passages.py` | Retire identité, dates, balises et caractères invisibles ; découpe en passages typés. |
-| 3.1 | `etapes/demande_exigences.py` | `job_desc/` → `job_spec/` avec NuExtract3 (`must_have` / `nice_to_have` seulement), `valide: false`. |
+| 3.1 | `etapes/demande_exigences.py` | `job_desc/` → `job_spec/` avec NuExtract3 (`must_have` / `nice_to_have` seulement). |
 | 3.2 a | `etapes/vectorisation.py` | Vecteurs Granite de chaque CV, calculés une fois, rangés avec leurs passages ; purge des CV supprimés. |
 | 3.2 b | `etapes/matching.py` | Lit le stock : z-scores, statuts, mots-clés, score, `matching/<id>/`. |
 | orchestration | `main.py` | Enchaîne les étapes selon leurs dépendances (voir [README §3 bis](README.md)). |
@@ -452,7 +452,7 @@ Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement
 
 **Choix faits à l'implémentation**
 
-- **Relecture obligatoire :** pas de matching tant que `valide` n'est pas à `true`. Un `job_spec` existant n'est jamais réécrit.
+- **Aucune validation humaine** (choix du 8 décembre 2026) : les exigences de NuExtract sont utilisées telles quelles. Ses défauts connus (missions ignorées, qualités personnelles découpées une à une) pèsent donc directement sur les scores, et la vérification par mots-clés est inactive tant que `mots_cles` reste vide. Un `job_spec` existant n'est jamais réécrit.
 - **Groupe de référence figé** (`Storage/reference/`, 30 CV au minimum) : la moyenne et l'écart-type viennent de ce groupe, pas des CV reçus. Le score d'un CV ne change donc pas quand d'autres CV arrivent.
 - **Passage « Langues »** ajouté (type listé). Il n'était pas dans le benchmark, et une exigence de langue ne peut atteindre que *partiel*, sauf si une expérience ou une formation la démontre.
 - **Aucun passage, aucun statut :** un CV sans liste de compétences ne reçoit rien par le signal listé.

@@ -51,17 +51,20 @@ APP_/
 ├── src/
 │   ├── main.py               orchestrateur : le seul point d'entrée (§3 bis)
 │   ├── config.py             chemins et paramètres
+│   ├── purge.py              efface un candidat partout (§3 ter)
 │   ├── commun/
 │   │   ├── contrat.py        Resultat et Contexte : ce que s'échangent l'orchestrateur et les étapes
 │   │   ├── fichiers.py       écriture sûre, fichier encore en copie
-│   │   ├── nuextract.py      moteur : lecture du PDF + appel du modèle NuExtract
+│   │   ├── identite.py       nom, e-mail, téléphone : doublons et purge
+│   │   ├── nuextract.py      moteur : appel du modèle NuExtract
 │   │   ├── passages.py       nettoyage et découpage d'un CV
+│   │   ├── pdf.py            texte du PDF, sans le texte invisible
 │   │   └── schemas.py        gabarits du CV et de l'offre
 │   └── etapes/
 │       ├── cv_reception.py        1. inbox -> queue
 │       ├── cv_extraction.py       2. queue -> candidats / quarantaine
 │       ├── demande_reception.py   3. demandes -> job_desc
-│       ├── demande_exigences.py   4. job_desc -> job_spec (exigences à relire)
+│       ├── demande_exigences.py   4. job_desc -> job_spec (exigences)
 │       ├── vectorisation.py       5. candidats -> vecteurs
 │       └── matching.py            6. vecteurs + exigences -> matching/<id>/
 ├── tests/test_pipeline.py    tout le pipeline, sans modèle ni réseau
@@ -77,22 +80,65 @@ APP_/
     ├── demandes_archive/      fichiers de demandes traités sans erreur, par date
     ├── demandes_quarantaine/  fichiers de demandes en erreur, par date
     ├── job_desc/        une demande = un JSON : état courant (voir §9)
-    ├── job_spec/        exigences d'une demande, à relire (voir §10)
+    ├── job_spec/        exigences d'une demande (voir §10)
     ├── reference/       CV JSON du groupe de comparaison figé (à remplir une fois)
     ├── vecteurs/        vecteurs des CV, calculés une seule fois
-    ├── journal/         une ligne par lancement qui a fait quelque chose
+    ├── doublons/        anciens CV remplacés par un plus récent de la même personne
+    ├── journal/         une ligne de compteurs par lancement qui a fait quelque chose
     └── matching/        résultats : un dossier par demande
 ```
 
 > `Storage/` contient des CV, donc des **données personnelles**. Il est exclu de git
 > (`.gitignore`) et ne doit jamais être commité ni partagé.
 
+## Les modules et leur rôle
+
+Tout le code est dans `src/`. Une seule commande à connaître : `python src/main.py`.
+
+### Pilotage
+
+| Module | Fonctionnalité |
+|---|---|
+| [main.py](../src/main.py) | **Orchestrateur.** Lance les étapes dans l'ordre de leurs dépendances (`tout`, `cv`, `demandes`, `matching`) et la purge ; transmet les résultats ; ignore les étapes qui dépendent d'une étape en panne ; verrou contre deux lancements ; journal. |
+| [config.py](../src/config.py) | Chemins des dossiers et réglages : modèles, `T1`, `T2`, `TOP_K`, `SCORE_MIN`, `MAX_ESSAIS`, `PAGES`. |
+
+### Les six étapes (`etapes/`)
+
+| # | Module | Fonctionnalité | Lit | Écrit |
+|---|---|---|---|---|
+| 1 | [cv_reception.py](../src/etapes/cv_reception.py) | Contrôle chaque fichier déposé ; met en file les PDF valides, les autres en quarantaine avec la raison. | `inbox/` | `queue/`, `quarantaine/` |
+| 2 | [cv_extraction.py](../src/etapes/cv_extraction.py) | Extrait un JSON par CV (NuExtract), attribue l'identifiant, gère les 2 essais après un plantage et remplace l'ancien CV d'une même personne. | `queue/` | `candidats/`, `doublons/`, `quarantaine/` |
+| 3 | [demande_reception.py](../src/etapes/demande_reception.py) | Valide les offres déposées, crée la demande ou change son statut. | `demandes/` | `job_desc/`, `demandes_archive/`, `demandes_quarantaine/` |
+| 4 | [demande_exigences.py](../src/etapes/demande_exigences.py) | Tire de la description les exigences `must_have` / `nice_to_have` (NuExtract). | `job_desc/` | `job_spec/` |
+| 5 | [vectorisation.py](../src/etapes/vectorisation.py) | Calcule une fois les vecteurs de chaque CV (Granite) ; supprime ceux des CV disparus. | `candidats/`, `reference/` | `vecteurs/`, `reference/vecteurs/` |
+| 6 | [matching.py](../src/etapes/matching.py) | Compare exigences et CV, attribue les statuts et le score, livre au plus 15 CV avec leurs preuves. | `job_spec/`, `vecteurs/` | `matching/<id>/` |
+
+### Effacement
+
+| Module | Fonctionnalité |
+|---|---|
+| [purge.py](../src/purge.py) | **Efface un candidat partout** (identifiant, e-mail, téléphone ou nom) : candidats, doublons, vecteurs, résultats, fichiers en attente ou en quarantaine, référence. Montre la liste avant ; n'efface qu'avec `--confirmer` (§3 ter). |
+
+### Modules partagés (`commun/`)
+
+| Module | Fonctionnalité |
+|---|---|
+| [contrat.py](../src/commun/contrat.py) | `Resultat` (ce que renvoie chaque étape) et `Contexte` (NuExtract chargé une seule fois). |
+| [fichiers.py](../src/commun/fichiers.py) | Écriture sûre d'un JSON, détection d'un fichier encore en copie, fichiers à ignorer. |
+| [pdf.py](../src/commun/pdf.py) | Lit le texte d'un PDF sans le texte invisible ; refuse un PDF protégé. |
+| [nuextract.py](../src/commun/nuextract.py) | Charge NuExtract et lui fait remplir un gabarit JSON. |
+| [schemas.py](../src/commun/schemas.py) | Gabarits du CV et de l'offre, consignes données au modèle. |
+| [passages.py](../src/commun/passages.py) | Retire identité et dates d'un CV et le découpe en passages. |
+| [identite.py](../src/commun/identite.py) | Compare des noms, e-mails et téléphones (doublons et purge). |
+
+Contrôle : [tests/test_pipeline.py](../tests/test_pipeline.py) vérifie tout le pipeline avec de faux modèles.
+
 ## 3 bis. L'orchestrateur (`src/main.py`)
 
 ```
 inbox    ─► [1 cv_reception]      ─► [2 cv_extraction] ─► [5 vectorisation] ─────────┐
                                                                                      ├─► [6 matching]
-demandes ─► [3 demande_reception] ─► [4 demande_exigences] ─► validation humaine ────┘
+demandes ─► [3 demande_reception] ─► [4 demande_exigences] ──────────────────────────┘
 ```
 
 | Commande | Étapes | Si un lancement est déjà en cours |
@@ -103,7 +149,7 @@ demandes ─► [3 demande_reception] ─► [4 demande_exigences] ─► valida
 | `python src/main.py matching` | 5, 6 | attend son tour |
 
 - Chaque étape expose `executer(contexte, entrees)` et renvoie un `Resultat` (statut `ok`, `rien`, `echec` ou `ignoree`,
-  éléments produits, en attente, en erreur). L'orchestrateur transmet ces résultats aux étapes qui en dépendent.
+  éléments produits et en erreur). L'orchestrateur transmet ces résultats aux étapes qui en dépendent.
 - **Les fichiers de `Storage/` restent la référence :** une étape relit tout son dossier d'entrée, pas seulement les nouveautés.
 - Un élément en échec ne bloque pas l'étape ; une étape **en panne** fait ignorer celles qui en dépendent, l'autre branche continue.
 - NuExtract est chargé une seule fois par lancement, puis libéré avant Granite.
@@ -118,11 +164,32 @@ demandes ─► [3 demande_reception] ─► [4 demande_exigences] ─► valida
 
 Sur macOS, `launchd` est préférable : `cron` ne rattrape pas une tâche manquée pendant la veille.
 
+## 3 ter. Effacer un candidat (`src/purge.py`)
+
+```bash
+python src/main.py purge C00000000012                       # liste ce qui serait effacé, sans rien toucher
+python src/main.py purge "prenom.nom@mail.com" --confirmer  # efface, définitivement
+```
+
+La cible est un identifiant, un e-mail, un téléphone ou un nom complet (au moins deux mots).
+
+- **Effacé :** le PDF, le JSON, les vecteurs, les copies dans `matching/` (offres ouvertes **et clôturées**), les lignes
+  des `_resume.json`, les fichiers encore dans `inbox/`, `queue/` et `quarantaine/`, la copie éventuelle dans `reference/`.
+- **Autres CV de la même personne :** retrouvés par l'e-mail ou le téléphone, pas par le seul nom (homonymes).
+- **Toujours lire la liste avant `--confirmer`**, surtout avec un nom.
+- **À vérifier à la main :** les PDF sans texte (scans) sont signalés, car ils ne peuvent pas être reconnus.
+- **Hors de portée :** les sauvegardes, les sorties de console redirigées dans un fichier et le dépôt git.
+- Le journal garde la date, les identifiants effacés et le nombre de fichiers, sans donnée d'identité.
+- Un effacement dans le groupe de référence peut changer légèrement les scores.
+
 ## 4. Fonctionnement détaillé
 
 > Exemple complet pas à pas, avec les sorties réelles du code : **[extraction_cv.md](extraction_cv.md)**.
 
 ### Étape 1 — `etapes/cv_reception.py` (inbox → queue)
+
+> Contrôle de validité : extension `.pdf` ou `.PDF`, fichier non vide, signature d'un PDF. Tout autre fichier part en
+> quarantaine avec la raison. Les fichiers cachés ou temporaires sont laissés en place ; un sous-dossier est signalé.
 
 1. Liste les fichiers `*.pdf` de `Storage/inbox/`, du plus ancien au plus récent (date de modification).
 2. **Ignore** tout PDF modifié depuis moins de `STABILITE_S` secondes (5 s par défaut) : il est
@@ -139,11 +206,13 @@ Sur macOS, `launchd` est préférable : `cron` ne rattrape pas une tâche manqu�
    Si la queue est vide, le script s'arrête **sans charger le modèle**.
 2. Charge le modèle NuExtract une seule fois (téléchargé au premier lancement, voir §6).
 3. Pour chaque PDF, dans l'ordre :
-   1. **Lecture du texte** avec PyMuPDF (`PAGES`, par défaut toutes les pages).
+   1. **Lecture du texte** avec PyMuPDF (`PAGES`, par défaut toutes les pages). Le texte invisible (blanc sur blanc,
+      transparent, minuscule, recouvert) est ignoré ; la couche OCR d'un scan est gardée.
    2. Si le PDF ne contient **aucun texte** (probablement un scan) → quarantaine.
    3. **Extraction** : le texte et le gabarit `SCHEMA_CV` sont donnés au modèle, qui renvoie un JSON.
    4. En cas d'erreur de n'importe quel type → quarantaine, et on passe au CV suivant
-      (**un CV en échec ne bloque jamais le reste de la queue**).
+      (**un CV en échec ne bloque jamais le reste de la queue**). Un arrêt brutal ne lève aucune erreur : chaque essai
+      est noté avant le traitement, et après 2 essais (`MAX_ESSAIS`) le CV part en quarantaine.
    5. En cas de succès :
       - un identifiant est attribué (voir §5) ;
       - le JSON est écrit en `.json.tmp` puis renommé, donc **jamais de JSON tronqué visible** ;
@@ -158,6 +227,11 @@ Sur macOS, `launchd` est préférable : `cron` ne rattrape pas une tâche manqu�
 | Réponse du modèle coupée | `Sortie coupée (max_tokens atteint) : JSON incomplet.` |
 | JSON invalide renvoyé par le modèle | erreur `JSONDecodeError` |
 | PDF corrompu ou illisible | erreur PyMuPDF |
+| Format autre que PDF (`.docx`, image…) | `Format non pris en charge : seuls les PDF sont traités.` |
+| Fichier de 0 octet | `Fichier vide.` |
+| Autre fichier renommé en `.pdf` | `Ce n'est pas un PDF (fichier renommé ou abîmé).` |
+| PDF protégé | `PDF protégé par un mot de passe.` |
+| Arrêt brutal pendant le traitement, 2 fois (`MAX_ESSAIS`) | `2 essais sans aboutir : arrêt brutal pendant le traitement (modèle ou mémoire).` |
 
 Pour retraiter un CV mis en quarantaine après correction du problème : replacer le PDF
 dans `Storage/inbox/` et relancer les deux étapes.
@@ -168,7 +242,8 @@ dans `Storage/inbox/` et relancer les deux étapes.
 - Le **JSON et le PDF d'un même CV portent exactement le même identifiant** :
   `candidats/2026-12-02/C00000000001.pdf` et `candidats/2026-12-02/C00000000001.json`.
 - L'identifiant n'est attribué **qu'en cas de succès** : pas de trou dans la numérotation à cause des échecs.
-- Le dernier numéro attribué est stocké dans `Storage/compteur_id.txt`.
+- Le dernier numéro attribué est stocké dans `Storage/compteur_id.txt`. S'il est vide ou perdu, la numérotation
+  reprend après le plus grand numéro présent sur le disque : aucun fichier n'est écrasé.
 - Le sous-dossier `<date>` de `candidats/` et de `quarantaine/` est la **date de dépôt dans la queue**
   (celle de l'étape 1), pas la date de traitement.
 
@@ -241,11 +316,10 @@ Résultat attendu dans la console, par exemple :
 ## 8. Limites connues (partie 1)
 
 - **Pas d'OCR :** un PDF scanné (image) est mis en quarantaine.
-- **Pas de détection de doublons :** le même CV déposé deux fois reçoit deux identifiants.
+- **Doublons :** reconnus après extraction par le même nom **et** le même e-mail ou téléphone ; le plus récent est gardé,
+  l'ancien va dans `doublons/`. Sans nom ni contact, ou si le modèle les lit mal, les deux CV restent.
 - **Une seule instance à la fois :** `main.py` pose un verrou (`Storage/.verrou`), qui ne fonctionne que sous
   macOS et Linux.
-- **Ne jamais supprimer `compteur_id.txt`** : la numérotation repartirait à 1 et pourrait écraser
-  d'anciens fichiers.
 - **Pas de planification installée :** `main.py` se lance à la main (exemple de planification au §3 bis).
 - **Qualité d'extraction non mesurée sur cette version :** la précision n'a pas encore été évaluée sur
   un jeu de CV de référence. L'ancien harnais est dans `APP/eval/` (`run_eval.py`, CV de référence dans
@@ -305,6 +379,8 @@ Il n'y a pas d'historique des changements : seul l'état courant est conservé.
 
 ### Traitement des fichiers
 
+0. Tout fichier qui n'est pas un `.json` (ou `.JSON`) part dans `demandes_quarantaine/` avec la raison ; les fichiers
+   cachés ou temporaires sont laissés en place.
 1. Les fichiers de `Storage/demandes/` sont pris du plus ancien au plus récent (si deux fichiers concernent
    le même id, le plus récent s'applique en dernier). Un fichier modifié depuis moins de 5 s est ignoré.
 2. Chaque élément est validé puis appliqué **indépendamment** : une demande invalide ne bloque pas les autres.
@@ -346,10 +422,9 @@ cd APP_
 pip install -r requirements.txt            # ajoute numpy et sentence-transformers
 
 # une seule fois : le groupe de CV qui sert de point de comparaison (30 au minimum)
-mkdir -p Storage/reference && cp ../Benshmark/cv_json/*.json Storage/reference/
+mkdir -p Storage/reference && cp ../notebook/Benshmark/cv_json/*.json Storage/reference/
 
-python src/main.py demandes                # réception et exigences -> job_spec/
-# relire Storage/job_spec/<id>.json, corriger, puis mettre "valide": true
+python src/main.py demandes                # réception et exigences -> job_spec/ (utilisées sans validation)
 python src/main.py matching                # vectorisation des nouveaux CV, puis matching/<id>/
 ```
 
@@ -358,9 +433,9 @@ Pour l'interdire : `HF_HUB_OFFLINE=1 python src/main.py matching` (l'étape éch
 
 | Étape | Entrée | Sortie |
 |---|---|---|
-| `demande_exigences` | `job_desc/<id>.json` ouvert | `job_spec/<id>.json` : exigences `must_have` / `nice_to_have`, `mots_cles`, `valide` |
+| `demande_exigences` | `job_desc/<id>.json` ouvert | `job_spec/<id>.json` : exigences `must_have` / `nice_to_have`, `mots_cles` |
 | `vectorisation` | `candidats/`, `reference/` | `vecteurs/C….npz` : vecteurs, passages, modèle |
-| `matching` | `job_spec/` validés, `vecteurs/` | `matching/<id>/` : au plus 15 CV (PDF, JSON enrichi) et `_resume.json` |
+| `matching` | `job_spec/`, `vecteurs/` | `matching/<id>/` : au plus 15 CV (PDF, JSON enrichi) et `_resume.json` |
 
 Réglages dans `src/config.py` : `T1`, `T2` (**provisoires**), `TOP_K`, `SCORE_MIN`, `MODELE_EMBEDDING`.
 
@@ -372,7 +447,7 @@ et une **preuve** (l'extrait du CV qui justifie le statut). Tout en local, sur C
 
 ### Principe en bref
 
-1. La description de la demande est transformée **une seule fois** par NuExtract3 en exigences (*indispensable* / *souhaitable*), puis relue par un recruteur.
+1. La description de la demande est transformée **une seule fois** par NuExtract3 en exigences (*indispensable* / *souhaitable*), utilisées telles quelles.
 2. Chaque CV est **assaini** (nom, email, téléphone et lieu retirés), **découpé en passages typés**
    (expérience, compétence, formation, profil) et chaque passage est transformé en **vecteur** par un modèle
    d'embeddings (une liste de nombres qui représente le sens du texte). Les vecteurs sont calculés **une seule
@@ -429,3 +504,5 @@ avant la mise en production.
 | 2026-12-04 | Documentation de la partie 3 (matching) : conception, exemple pas à pas et résultats des tests (`docs/MATCHING.md`, §10). Aucun code de matching dans `APP_`. |
 | 2026-12-08 | Partie 3 codée : `structurer_demandes.py`, `passages.py`, `matching.py`, `test_matching.py`. Exigences limitées à `must_have` / `nice_to_have`. Vérifiée sans modèle. |
 | 2026-12-08 | Réorganisation : `src/main.py` (orchestrateur), `src/etapes/`, `src/commun/`, `tests/`. Nouvelle étape `vectorisation` ; le matching lit le stock de vecteurs. `config.py` pointe de nouveau sur `APP_/Storage`. Les anciens scripts sont remplacés par `python src/main.py …`. |
+| 2026-12-08 | Corrections : 2 essais puis quarantaine après un arrêt brutal ; numérotation qui n'écrase jamais ; `.PDF` accepté et autres formats signalés ; une demande abîmée ne bloque plus les autres ; texte invisible ignoré ; commande `purge` ; **validation humaine des exigences retirée** ; journal réduit à des compteurs. |
+| 2026-12-08 | Tout fichier non valide (CV ou offre) part en quarantaine ; doublons : clé nom + e-mail ou téléphone, le plus récent est gardé (`doublons/`) ; description des modules ajoutée à ce document. |

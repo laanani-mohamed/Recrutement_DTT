@@ -5,10 +5,17 @@ import time
 
 import config
 
+TEMPORAIRES = {".tmp", ".part", ".crdownload"}
+
 
 def est_stable(fichier) -> bool:
     """Faux si le fichier a été modifié très récemment (copie en cours)."""
     return time.time() - fichier.stat().st_mtime >= config.STABILITE_S
+
+
+def a_ignorer(fichier) -> bool:
+    """Fichier caché (.DS_Store), fichier de travail d'Office ou copie en cours : ni traité, ni déplacé."""
+    return fichier.name.startswith((".", "~$")) or fichier.suffix.lower() in TEMPORAIRES
 
 
 def lire_json(chemin):

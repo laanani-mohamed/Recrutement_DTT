@@ -19,10 +19,11 @@ DEMANDES_QUARANTAINE = STORAGE / "demandes_quarantaine"  # fichier en erreur + <
 JOB_DESC = STORAGE / "job_desc"                          # job_desc/<id>.json : état courant de chaque demande
 
 # Partie 3 : matching
-JOB_SPEC = STORAGE / "job_spec"      # job_spec/<id>.json : exigences d'une demande, à relire ("valide": true)
+JOB_SPEC = STORAGE / "job_spec"      # job_spec/<id>.json : exigences d'une demande, utilisées telles quelles
 VECTEURS = STORAGE / "vecteurs"      # un .npz par CV candidat, calculé une seule fois
 REFERENCE = STORAGE / "reference"    # CV (JSON) du groupe figé qui sert de comparaison (z-scores)
 MATCHING = STORAGE / "matching"      # matching/<id>/ : CV retenus + _resume.json
+DOUBLONS = STORAGE / "doublons"      # anciens CV remplacés par un plus récent de la même personne
 JOURNAL = STORAGE / "journal"        # une ligne par lancement de main.py qui a fait quelque chose
 
 MODELE_EMBEDDING = "ibm-granite/granite-embedding-311m-multilingual-r2"
@@ -44,10 +45,11 @@ N_THREADS = os.cpu_count()
 USE_GRAMMAR = True  # True = JSON garanti mais parfois plus lent sur CPU
 MAX_TOKENS = 2048
 PAGES = "all"        # "all", "1-2", "1,3"
+MAX_ESSAIS = 2       # après tant d'arrêts brutaux sur un même CV : quarantaine
 
 
 def creer_dossiers() -> None:
     for d in (INBOX, QUEUE, CANDIDATS, QUARANTAINE,
               DEMANDES, DEMANDES_ARCHIVE, DEMANDES_QUARANTAINE, JOB_DESC,
-              JOB_SPEC, VECTEURS, REFERENCE, MATCHING, JOURNAL):
+              JOB_SPEC, VECTEURS, REFERENCE, MATCHING, JOURNAL, DOUBLONS):
         d.mkdir(parents=True, exist_ok=True)

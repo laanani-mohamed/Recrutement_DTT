@@ -267,6 +267,14 @@ numérotation. Pour retraiter un CV mis en quarantaine, on remet le PDF dans `St
 | Génération coupée par `MAX_TOKENS` | `Sortie coupée (max_tokens atteint) : JSON incomplet.` |
 | Réponse qui n'est pas du JSON lisible | `JSONDecodeError: …` |
 | PDF corrompu, pages demandées inexistantes | message de PyMuPDF ou `Pages [..] hors limites (le PDF a N pages)` |
+| Format autre que PDF (`.docx`, image…) | `Format non pris en charge : seuls les PDF sont traités.` |
+| Fichier de 0 octet | `Fichier vide.` |
+| Autre fichier renommé en `.pdf` | `Ce n'est pas un PDF (fichier renommé ou abîmé).` |
+| PDF protégé | `PDF protégé par un mot de passe.` |
+| Arrêt brutal pendant le traitement, 2 fois (`MAX_ESSAIS`) | `2 essais sans aboutir : arrêt brutal pendant le traitement (modèle ou mémoire).` |
+
+Le texte invisible du PDF (blanc sur blanc, transparent, minuscule, recouvert) est **ignoré** avant l'extraction, avec un
+message dans la console ; la couche OCR d'une page scannée est gardée (`src/commun/pdf.py`).
 
 ## 6. Paramètres (`config.py`)
 
@@ -293,11 +301,9 @@ numérotation. Pour retraiter un CV mis en quarantaine, on remet le PDF dans `St
   présentait ce défaut. Le modèle peut alors associer de mauvaises dates à de mauvaises expériences.
 - **Dates et valeurs libres** : seules les valeurs de choix fermé (`status_realisation`) sont contraintes ; le reste est
   du texte libre (voir étape 4).
-- **Pas de détection de doublons** : le même CV déposé deux fois reçoit deux identifiants.
+- **Doublons** : même nom et même e-mail ou téléphone → le plus récent est gardé, l'ancien va dans `Storage/doublons/`.
 - **Une seule instance à la fois** : le compteur d'identifiants n'est pas protégé contre deux exécutions simultanées.
-  Ne jamais supprimer `compteur_id.txt` (la numérotation repartirait à 1 et pourrait écraser d'anciens fichiers).
-- **Dépendance PyMuPDF** : `nuextract.py` utilise `import fitz` ; avec une version récente de PyMuPDF, ce nom est signalé
-  comme obsolète au profit de `import pymupdf` (simple avertissement observé à l'installation d'une version récente).
+  `main.py` pose un verrou. Un compteur vide ou perdu ne fait plus écraser de fichiers.
 - **Pas de planification installée** : `python src/main.py cv` se lance à la main.
 
 ## 8. Fichiers du code
@@ -307,6 +313,7 @@ numérotation. Pour retraiter un CV mis en quarantaine, on remet le PDF dans `St
 | [main.py](../src/main.py) | Orchestrateur : enchaîne les étapes (`python src/main.py cv`). |
 | [cv_reception.py](../src/etapes/cv_reception.py) | Étape 1 : inbox → `queue/<date>/`. |
 | [cv_extraction.py](../src/etapes/cv_extraction.py) | Étape 2 : lit la queue, appelle le modèle, attribue l'identifiant, range en `candidats/` ou `quarantaine/`. |
-| [nuextract.py](../src/commun/nuextract.py) | Lecture du PDF (PyMuPDF), chargement du modèle, conversion du gabarit en grammaire, génération. |
+| [pdf.py](../src/commun/pdf.py) | Lecture du texte du PDF (PyMuPDF), sans le texte invisible. |
+| [nuextract.py](../src/commun/nuextract.py) | Chargement du modèle, conversion du gabarit en grammaire, génération. |
 | [schemas.py](../src/commun/schemas.py) | `SCHEMA_CV` : le gabarit du JSON produit. |
 | [config.py](../src/config.py) | Chemins et paramètres. |

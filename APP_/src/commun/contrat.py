@@ -14,7 +14,6 @@ from dataclasses import dataclass, field
 class Resultat:
     statut: str = "rien"                              # "ok", "rien", "echec" ou "ignoree"
     produits: list = field(default_factory=list)      # ce que l'étape a créé ou modifié
-    en_attente: list = field(default_factory=list)    # à valider par un humain
     erreurs: list = field(default_factory=list)       # éléments en échec (les autres sont traités)
     message: str = ""
 

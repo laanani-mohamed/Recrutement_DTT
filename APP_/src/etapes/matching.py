@@ -1,6 +1,6 @@
-"""Étape 6 : classe les CV pour chaque demande ouverte dont les exigences sont validées.
+"""Étape 6 : classe les CV pour chaque demande ouverte qui a ses exigences.
 
-Entrées : Storage/job_spec/<id>.json ("valide": true) et Storage/job_desc/<id>.json (statut ouvert)
+Entrées : Storage/job_spec/<id>.json et Storage/job_desc/<id>.json (statut ouvert)
           Storage/vecteurs/            : le stock produit par l'étape « vectorisation »
           Storage/reference/vecteurs/  : groupe de CV figé, point de comparaison (z-scores)
 Sortie  : Storage/matching/<id>/ : au plus TOP_K CV (PDF + JSON enrichi) et _resume.json
@@ -109,7 +109,7 @@ def evaluer(exigences, lot, reference) -> list[dict]:
 # ---------------------------------------------------------------- entrées / sorties
 
 def lire_exigences(spec: dict) -> list[dict]:
-    """Contrôle le fichier job_spec, modifié à la main par le recruteur."""
+    """Contrôle le fichier job_spec avant de l'utiliser."""
     exigences = spec.get("exigences")
     if not isinstance(exigences, list) or not exigences:
         raise ValueError("liste d'exigences vide")
@@ -132,9 +132,6 @@ def demandes_a_traiter() -> tuple[list[tuple], list[str]]:
             if lire_json(config.JOB_DESC / fichier.name)["statut"] != "ouvert":
                 continue
             spec = lire_json(fichier)
-            if spec.get("valide") is not True:
-                print(f'[matching] {fichier.stem} : exigences pas encore validées ("valide": true)')
-                continue
             demandes.append((fichier.stem, spec, lire_exigences(spec)))
         except (OSError, ValueError, KeyError, AttributeError) as e:
             print(f"[matching] {fichier.stem} ignorée : {type(e).__name__}: {e}")
@@ -198,7 +195,7 @@ def ecrire(nom: str, spec: dict, resultats: list[dict], n_reference: int) -> lis
 def executer(contexte, entrees) -> Resultat:
     demandes, erreurs = demandes_a_traiter()
     if not demandes:
-        print("[matching] aucune demande ouverte et validée")
+        print("[matching] aucune demande ouverte avec des exigences")
         return Resultat.de(erreurs=erreurs)
     lot = charger_stock(config.VECTEURS)
     if not lot:
@@ -207,7 +204,7 @@ def executer(contexte, entrees) -> Resultat:
     reference = charger_stock(config.REFERENCE / "vecteurs")
     if len(reference) < REFERENCE_MIN:
         message = (f"groupe de référence insuffisant : {len(reference)} CV dans {config.REFERENCE} "
-                   f"(minimum {REFERENCE_MIN}). Y copier des CV au format JSON, par exemple ceux de Benshmark/cv_json/.")
+                   f"(minimum {REFERENCE_MIN}). Y copier des CV au format JSON, par exemple ceux de notebook/Benshmark/cv_json/.")
         print(f"[matching] {message}")
         return Resultat.de(erreurs=erreurs, message=message)
 

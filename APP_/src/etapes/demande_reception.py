@@ -9,6 +9,9 @@ Règles (la comparaison se fait sur l'id seul) :
   - id connu, statut différent        -> statut et date_statut mis à jour
 La description n'est jamais modifiée après la première réception.
 
+Tout fichier qui n'est pas un .json (ou .JSON) part aussi en quarantaine ; les fichiers cachés
+ou temporaires sont laissés en place.
+
 Fichier source : archivé dans demandes_archive/<date>/ si tout est valide, sinon déplacé dans
 demandes_quarantaine/<date>/ avec un .erreur.txt (les éléments valides du fichier sont tout de même appliqués).
 """
@@ -21,7 +24,7 @@ from datetime import datetime
 
 import config
 from commun.contrat import Resultat
-from commun.fichiers import ecrire_json, est_stable
+from commun.fichiers import a_ignorer, ecrire_json, est_stable
 
 
 def normaliser_statut(valeur) -> str | None:
@@ -112,7 +115,8 @@ def _ranger(fichier, jour: str, erreurs: list[str]) -> None:
 def executer(contexte, entrees) -> Resultat:
     jour = f"{datetime.now():%Y-%m-%d}"
     # Ordre d'arrivée : si deux fichiers concernent le même id, le plus récent s'applique en dernier.
-    fichiers = sorted(config.DEMANDES.glob("*.json"), key=lambda p: (p.stat().st_mtime, p.name))
+    fichiers = sorted((f for f in config.DEMANDES.iterdir() if f.is_file() and not a_ignorer(f)),
+                      key=lambda p: (p.stat().st_mtime, p.name))
     if not fichiers:
         print("[demandes] aucun fichier")
         return Resultat()
@@ -121,6 +125,12 @@ def executer(contexte, entrees) -> Resultat:
     for fichier in fichiers:
         if not est_stable(fichier):
             print(f"[demandes] {fichier.name} : encore en copie, ignoré")
+            continue
+
+        if fichier.suffix.lower() != ".json":
+            raison = "format non pris en charge : seuls les fichiers .json sont acceptés"
+            _ranger(fichier, jour, [raison])
+            toutes_erreurs.append(f"{fichier.name} : {raison}")
             continue
 
         erreurs: list[str] = []
