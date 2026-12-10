@@ -29,6 +29,11 @@ JOURNAL = STORAGE / "journal"        # une ligne par lancement de main.py qui a 
 MODELE_EMBEDDING = "ibm-granite/granite-embedding-311m-multilingual-r2"
 T1 = 1.0        # satisfait : z du meilleur passage démontré >= T1   (PROVISOIRE, à calibrer)
 T2 = 0.5        # partiel : z démontré ou listé >= T2                (PROVISOIRE, à calibrer)
+T_DOM_HAUT = 1.0   # domaine du diplôme : satisfait si z >= T_DOM_HAUT (PROVISOIRE)
+T_DOM_BAS = 0.5    # partiel si z >= T_DOM_BAS, sinon absent             (PROVISOIRE)
+T_PERT = 1.5       # une expérience compte pour les années exigées si elle cite un outil de l'offre ou si z >= T_PERT (PROVISOIRE)
+SEUIL_STAGE_MOIS = 6         # une expérience de 6 mois ou moins est un stage (années non comptées)
+SEUIL_LETTRES_CACHEES = 10   # plus de 10 lettres invisibles dans le PDF : CV signalé et ignoré
 TOP_K = 15      # nombre maximal de CV livrés par demande
 SCORE_MIN = 0   # un CV n'est retenu que si son score est strictement supérieur
 

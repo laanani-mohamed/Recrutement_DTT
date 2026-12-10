@@ -4,6 +4,7 @@ Entrées : Storage/candidats/<date>/C….json     et  Storage/reference/*.json
 Sorties : Storage/vecteurs/C….npz              et  Storage/reference/vecteurs/*.npz
           V (un vecteur par passage) + meta (passages, modèle, empreinte, CV d'origine)
 
+Un CV signalé (champ « alertes », texte caché) n'est pas vectorisé.
 Un CV n'est recalculé que si le texte de ses passages ou le modèle change.
 Un vecteur dont le CV n'existe plus (ou n'est plus lisible) est supprimé : il reste une donnée personnelle.
 """
@@ -53,7 +54,11 @@ def synchroniser(fichiers, stock):
 
     for chemin in fichiers:
         try:
-            passages = decouper(lire_json(chemin))
+            fiche = lire_json(chemin)
+            if fiche.get("alertes"):       # texte caché : jamais vectorisé (son vecteur éventuel est supprimé)
+                print(f"[vecteurs] {chemin.name} ignoré : {fiche['alertes']}")
+                continue
+            passages = decouper(fiche)
             if not passages:
                 raise ValueError("aucun texte exploitable")
         except (OSError, ValueError, AttributeError, TypeError) as e:  # un CV illisible ne bloque pas les autres

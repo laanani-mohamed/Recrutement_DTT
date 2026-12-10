@@ -433,11 +433,11 @@ Pour l'interdire : `HF_HUB_OFFLINE=1 python src/main.py matching` (l'étape éch
 
 | Étape | Entrée | Sortie |
 |---|---|---|
-| `demande_exigences` | `job_desc/<id>.json` ouvert | `job_spec/<id>.json` : exigences `must_have` / `nice_to_have`, `mots_cles` |
+| `demande_exigences` | `job_desc/<id>.json` ouvert | `job_spec/<id>.json` : exigences typées (`type`, `categorie`, `outils`, `annees_min`, `niveau_min`, `domaine`…) |
 | `vectorisation` | `candidats/`, `reference/` | `vecteurs/C….npz` : vecteurs, passages, modèle |
 | `matching` | `job_spec/`, `vecteurs/` | `matching/<id>/` : au plus 15 CV (PDF, JSON enrichi) et `_resume.json` |
 
-Réglages dans `src/config.py` : `T1`, `T2` (**provisoires**), `TOP_K`, `SCORE_MIN`, `MODELE_EMBEDDING`.
+Réglages dans `src/config.py` : `T1`, `T2`, `T_DOM_HAUT`, `T_DOM_BAS`, `T_PERT` (**provisoires**), `TOP_K`, `SCORE_MIN`, `MODELE_EMBEDDING`.
 
 ### But
 
@@ -447,7 +447,7 @@ et une **preuve** (l'extrait du CV qui justifie le statut). Tout en local, sur C
 
 ### Principe en bref
 
-1. La description de la demande est transformée **une seule fois** par NuExtract3 en exigences (*indispensable* / *souhaitable*), utilisées telles quelles.
+1. La description de la demande est transformée **une seule fois** par NuExtract3 en exigences **typées** (outil, années, diplôme, compétence, qualité ; *indispensable* / *souhaitable*), utilisées telles quelles.
 2. Chaque CV est **assaini** (nom, email, téléphone et lieu retirés), **découpé en passages typés**
    (expérience, compétence, formation, profil) et chaque passage est transformé en **vecteur** par un modèle
    d'embeddings (une liste de nombres qui représente le sens du texte). Les vecteurs sont calculés **une seule
@@ -456,8 +456,8 @@ et une **preuve** (l'extrait du CV qui justifie le statut). Tout en local, sur C
    passage **démontré** (expérience ou formation) et le meilleur passage **listé** (compétences).
 4. On situe chaque CV **par rapport aux autres CV** pour la même exigence (décision relative, pas de seuil absolu).
 5. Le **statut** dépend du type de passage : une preuve dans une expérience donne *satisfait*, une simple mention dans
-   la liste de compétences donne *partiel*. Les `mots_cles` ajoutés à une exigence par le recruteur (dbt, Airflow…)
-   sont **vérifiés** dans le texte du CV.
+   la liste de compétences donne *partiel*. Les outils sont cherchés **mot pour mot** ; les années, le diplôme
+   et les stages ont leurs propres règles (voir [MATCHING.md §9](MATCHING.md)).
 6. Le **score** est calculé en Python avec la formule du scoring actuel (indispensable ×3, souhaitable ×1 ;
    satisfait 1, partiel 0,5, absent 0).
 7. Résultats dans `Storage/matching/<id_demande>/` : copie du PDF, copie du JSON enrichi (`id_demande`,

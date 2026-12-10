@@ -6,22 +6,27 @@ Entrées : Storage/job_spec/<id>.json et Storage/job_desc/<id>.json (statut ouve
 Sortie  : Storage/matching/<id>/ : au plus TOP_K CV (PDF + JSON enrichi) et _resume.json
           Le dossier est régénéré à chaque exécution. Les CV d'origine ne sont jamais modifiés.
 
-Le JSON et le PDF d'un CV ne sont relus que s'il est retenu.
+Chaque type d'exigence a sa règle (voir docs/MATCHING.md §9) :
+  outil       mot pour mot : cité dans une expérience = satisfait, dans les compétences seulement = partiel
+  annees      mois réels (stages exclus) des expériences pertinentes ; au-delà de annees_max : « surqualifié », sans pénalité
+  diplome     niveau Bac+N lu dans le diplôme, puis domaine par similarité (deux seuils)
+  competence  similarité des passages, comme avant
+  qualite     non notée
 """
 
-import re
 import shutil
-from datetime import datetime
+from datetime import date, datetime
 
 import numpy as np
 
 import config
 from commun.contrat import Resultat
 from commun.fichiers import ecrire_json, lire_json
-from commun.passages import normaliser
+from commun.regles import contient_mot, niveau_diplome, periodes, texte_exp, union_mois
 from etapes import vectorisation
 
-POIDS = {"must_have": 3, "nice_to_have": 1}
+CATEGORIES = ("must_have", "nice_to_have")
+TYPES = ("outil", "annees", "diplome", "competence", "qualite")
 VALEUR = {"satisfait": 1.0, "partiel": 0.5, "absent": 0.0}
 DEMONTRE = ("experience", "formation")
 LISTE = ("competence", "langue")
@@ -65,41 +70,140 @@ def statut(zd, zl, a_demontre: bool, a_liste: bool):
     return "absent", None
 
 
-def contient(texte_cv: str, mot: str) -> bool:
-    """Mot-clé présent dans le CV : « spark » est trouvé dans « PySpark ».
-    ponytail: sous-chaîne simple (« java » est aussi trouvé dans « javascript ») ; mot entier pour « R », « C »."""
-    mot = normaliser(mot).strip()
-    if len(mot) <= 2:
-        return re.search(rf"(?<![a-z0-9]){re.escape(mot)}(?![a-z0-9+#])", texte_cv) is not None
-    return mot in texte_cv
+def poids(e: dict) -> int:
+    """Indispensable du profil : 3. Souhaitable ou mission : 1."""
+    return 1 if e["categorie"] == "nice_to_have" or e.get("origine") == "mission" else 3
 
 
-def evaluer(exigences, lot, reference) -> list[dict]:
-    """Score de chaque CV, trié du meilleur au moins bon."""
-    Q = vectorisation.encoder([e["texte"] for e in exigences])
-    Dref, _, Lref, _ = signaux(Q, reference)
-    D, iD, L, iL = signaux(Q, lot)
-    zD, zL = zscore(D, Dref), zscore(L, Lref)
-    poids = np.array([POIDS[e["categorie"]] for e in exigences], dtype=float)
+def cv_de(c: dict) -> dict:
+    """JSON d'un CV du stock, lu une seule fois."""
+    if "cv" not in c:
+        c["cv"] = lire_json(c["chemin"])
+    return c["cv"]
+
+
+def depot_de(c: dict) -> date:
+    try:
+        return date.fromisoformat(c["chemin"].parent.name)
+    except ValueError:
+        return date.today()
+
+
+def z_domaine(phrases, lot, reference):
+    """Pour chaque CV : (z, cosinus) du diplôme le plus proche du meilleur des domaines cités. None si aucun diplôme."""
+    def meilleur(c, q):
+        cos = [float(c["V"][i] @ q) for i, (t, _) in enumerate(c["passages"]) if t == "formation"]
+        return max(cos) if cos else None
+
+    sortie = {c["id"]: (None, None) for c in lot}
+    for q in vectorisation.encoder(list(phrases)):
+        ref = np.array([m for m in (meilleur(c, q) for c in reference) if m is not None])
+        for c in lot:
+            m = meilleur(c, q)
+            if m is not None:
+                z = (m - ref.mean()) / (ref.std() + 1e-9) if len(ref) else 0.0
+                if sortie[c["id"]][0] is None or z > sortie[c["id"]][0]:
+                    sortie[c["id"]] = (float(z), m)
+    return sortie
+
+
+def experiences_pertinentes(poste, outils, lot, reference) -> dict:
+    """{id du CV: {indice d'expérience}} : cite un outil de l'offre, ou ressemble au poste (z >= T_PERT).
+    ponytail: les expériences sont encodées à chaque lancement ; à mettre dans le stock au-delà de quelques milliers de CV."""
+    q = vectorisation.encoder([poste])[0]
+    ref = [texte_exp(x) for c in reference for x in cv_de(c).get("experience") or []]
+    cos_ref = vectorisation.encoder(ref) @ q if ref else np.zeros(1)
+    mu, sd = float(cos_ref.mean()), float(cos_ref.std()) + 1e-9
+    sortie = {}
+    for c in lot:
+        exps = cv_de(c).get("experience") or []
+        cos = vectorisation.encoder([texte_exp(x) for x in exps]) @ q if exps else []
+        sortie[c["id"]] = {k for k, x in enumerate(exps)
+                           if any(contient_mot(texte_exp(x), t) for t in outils) or (float(cos[k]) - mu) / sd >= config.T_PERT}
+    return sortie
+
+
+def evaluer_outil(e, cv):
+    """(statut, preuve) : cité dans une expérience = démontré, dans les compétences = listé, sinon absent."""
+    competences = " ".join(map(str, cv.get("competences") or []))
+    etats = []
+    for terme in e["outils"]:
+        if any(contient_mot(texte_exp(x), terme) for x in cv.get("experience") or []):
+            etats.append((terme, "démontré"))
+        elif contient_mot(competences, terme):
+            etats.append((terme, "listé"))
+        else:
+            etats.append((terme, "absent"))
+    if e["mode"] == "un_parmi":
+        s = "satisfait" if any(x == "démontré" for _, x in etats) else "partiel" if any(x == "listé" for _, x in etats) else "absent"
+    else:
+        s = "satisfait" if all(x == "démontré" for _, x in etats) else "partiel" if any(x != "absent" for _, x in etats) else "absent"
+    return s, f"{e['mode']} : " + ", ".join(f"{t} ({x})" for t, x in etats)
+
+
+def evaluer_annees(e, cv, depot, pertinentes):
+    """(statut, preuve, surqualifié) : mois réels des expériences pertinentes contre annees_min."""
+    ps, _ = periodes(cv, depot)
+    mois = union_mois([(d, f) for k, d, f, stage in ps if not stage and k in pertinentes])
+    minimum = (e.get("annees_min") or 0) * 12
+    s = "satisfait" if mois >= minimum else "partiel" if mois >= 0.75 * minimum else "absent"
+    trop = bool(e.get("annees_max") and mois > e["annees_max"] * 12)
+    return s, f"{mois // 12} ans {mois % 12} mois pertinents" + (" (surqualifié)" if trop else ""), trop
+
+
+def evaluer_diplome(e, cv, z):
+    """(statut, preuve) : niveau Bac+N d'abord, puis domaine (deux seuils) s'il est précisé."""
+    niveaux = [niveau_diplome(f.get("diplome"), f.get("status_realisation")) for f in cv.get("formation") or []]
+    niveau = max([n for n in niveaux if n is not None], default=None)
+    if niveau is None or (e.get("niveau_min") is not None and niveau < e["niveau_min"]):
+        return "absent", f"niveau {'inconnu' if niveau is None else f'Bac+{niveau}'}"
+    if not e.get("domaine"):
+        return "satisfait", f"niveau Bac+{niveau}"
+    s = "satisfait" if z is not None and z >= config.T_DOM_HAUT else "partiel" if z is not None and z >= config.T_DOM_BAS else "absent"
+    return s, f"niveau Bac+{niveau}, domaine z={'-' if z is None else f'{z:.2f}'}"
+
+
+def evaluer(exigences, lot, reference, poste="") -> list[dict]:
+    """Score de chaque CV, trié du meilleur au moins bon. Les exigences « qualite » ne sont pas notées."""
+    notees = [(j, e) for j, e in enumerate(exigences) if e.get("type") != "qualite"]
+    comp = [j for j, e in notees if e.get("type") not in ("outil", "annees", "diplome")]
+    if comp:
+        Q = vectorisation.encoder([exigences[j]["texte"] for j in comp])
+        Dref, _, Lref, _ = signaux(Q, reference)
+        D, iD, L, iL = signaux(Q, lot)
+        zD, zL = zscore(D, Dref), zscore(L, Lref)
+    domaines = {j: z_domaine(e["domaine"], lot, reference) for j, e in notees if e.get("type") == "diplome" and e.get("domaine")}
+    outils_offre = sorted({t for _, e in notees if e.get("type") == "outil" for t in e["outils"]})
+    pertinentes = (experiences_pertinentes(poste, outils_offre, lot, reference)
+                   if any(e.get("type") == "annees" for _, e in notees) else {})
+    somme_poids = float(sum(poids(e) for _, e in notees))
 
     resultats = []
     for n, c in enumerate(lot):
-        texte_cv = normaliser(" ".join(texte for _, texte in c["passages"]))
-        verdicts = []
-        for j, e in enumerate(exigences):
-            s, signal = statut(zD[n, j], zL[n, j], not np.isnan(D[n, j]), not np.isnan(L[n, j]))
-            mots = e.get("mots_cles") or []
-            if signal and mots and not any(contient(texte_cv, m) for m in mots):
-                s, signal = "absent", None
-            source, preuve = c["passages"][(iD if signal == "D" else iL)[n, j]] if signal else ("aucun", "")
+        cv, verdicts, trop = cv_de(c), [], False
+        for j, e in notees:
+            type_, source = e.get("type", "competence"), None
+            if type_ == "outil":
+                s, preuve = evaluer_outil(e, cv)
+            elif type_ == "annees":
+                s, preuve, surqualifie = evaluer_annees(e, cv, depot_de(c), pertinentes.get(c["id"], set()))
+                trop = trop or surqualifie
+            elif type_ == "diplome":
+                s, preuve = evaluer_diplome(e, cv, domaines[j][c["id"]][0] if j in domaines else None)
+            else:
+                k = comp.index(j)
+                s, signal = statut(zD[n, k], zL[n, k], not np.isnan(D[n, k]), not np.isnan(L[n, k]))
+                source, preuve = c["passages"][(iD if signal == "D" else iL)[n, k]] if signal else ("aucun", "")
             verdicts.append({"id": e.get("id", f"E{j + 1}"), "exigence": e["texte"], "categorie": e["categorie"],
-                             "statut": s, "preuve": preuve, "source": source})
+                             "type": type_, "statut": s, "preuve": preuve, "source": source or type_, "_poids": poids(e)})
+        departage = float(np.mean([zD[n, k] for k in range(len(comp))])) if comp else 0.0
         resultats.append({
             "cv": c,
-            "score": round(float(sum(p * VALEUR[v["statut"]] for p, v in zip(poids, verdicts)) * 100 / poids.sum()), 1),
+            "score": round(sum(v["_poids"] * VALEUR[v["statut"]] for v in verdicts) * 100 / somme_poids, 1),
             "must_satisfaits": sum(v["statut"] == "satisfait" and v["categorie"] == "must_have" for v in verdicts),
-            "departage": float((zD[n] * poids).sum() / poids.sum()),
-            "verdicts": verdicts,
+            "departage": departage,
+            "surqualifie": trop,
+            "verdicts": [{k: x for k, x in v.items() if k != "_poids"} for v in verdicts],
         })
     # Ex aequo : plus d'indispensables satisfaits, puis meilleure position moyenne, puis identifiant.
     resultats.sort(key=lambda r: (-r["score"], -r["must_satisfaits"], -r["departage"], r["cv"]["id"]))
@@ -114,13 +218,22 @@ def lire_exigences(spec: dict) -> list[dict]:
     if not isinstance(exigences, list) or not exigences:
         raise ValueError("liste d'exigences vide")
     for i, e in enumerate(exigences, 1):
-        if not isinstance(e, dict) or e.get("categorie") not in POIDS:
+        if not isinstance(e, dict) or e.get("categorie") not in CATEGORIES:
             raise ValueError(f"exigence {i} : categorie attendue must_have ou nice_to_have")
         if not isinstance(e.get("texte"), str) or not e["texte"].strip():
             raise ValueError(f"exigence {i} : texte vide")
-        mots = e.get("mots_cles") or []
-        if not isinstance(mots, list) or not all(isinstance(m, str) and m.strip() for m in mots):
-            raise ValueError(f'exigence {i} : mots_cles doit être une liste, par exemple ["Excel"]')
+        if e.setdefault("type", "competence") not in TYPES:
+            raise ValueError(f"exigence {i} : type attendu parmi {', '.join(TYPES)}")
+        for champ in ("outils", "domaine"):
+            v = e.setdefault(champ, [])
+            if not isinstance(v, list) or not all(isinstance(m, str) and m.strip() for m in v):
+                raise ValueError(f'exigence {i} : {champ} doit être une liste, par exemple ["Excel"]')
+        if e["type"] == "outil" and not e["outils"]:
+            raise ValueError(f"exigence {i} : type outil sans outils")
+        e.setdefault("mode", "tous")
+        e.setdefault("origine", "profil")
+    if all(e["type"] == "qualite" for e in exigences):
+        raise ValueError("aucune exigence notée (uniquement des qualités personnelles)")
     return exigences
 
 
@@ -170,20 +283,22 @@ def ecrire(nom: str, spec: dict, resultats: list[dict], n_reference: int) -> lis
         if pdf.exists():
             shutil.copy2(pdf, tmp / pdf.name)
         ecrire_json(tmp / f"{c['id']}.json", {"id_demande": spec.get("id", nom), **lire_json(c["chemin"]),
-                                              "matching": {"rang": rang, "score": r["score"], "verdicts": r["verdicts"]}})
+                                              "matching": {"rang": rang, "score": r["score"], "surqualifie": r["surqualifie"],
+                                                         "verdicts": r["verdicts"]}})
 
-    n_must = sum(e["categorie"] == "must_have" for e in spec["exigences"])
+    n_must = sum(e["categorie"] == "must_have" and e.get("type") != "qualite" for e in spec["exigences"])
     ecrire_json(tmp / "_resume.json", {
         "id_demande": spec.get("id", nom),
         "poste": spec.get("poste"),
         "date": datetime.now().isoformat(timespec="seconds"),
         "modele": config.MODELE_EMBEDDING,
-        "parametres": {"t1": config.T1, "t2": config.T2, "top_k": config.TOP_K, "score_min": config.SCORE_MIN},
+        "parametres": {"t1": config.T1, "t2": config.T2, "t_dom_haut": config.T_DOM_HAUT, "t_dom_bas": config.T_DOM_BAS,
+                       "t_pert": config.T_PERT, "top_k": config.TOP_K, "score_min": config.SCORE_MIN},
         "cv_reference": n_reference,
         "cv_evalues": len(resultats),
         "cv_retenus": len(retenus),
         "classement": [{"rang": i, "cv": r["cv"]["id"], "score": r["score"],
-                        "must_satisfaits": f"{r['must_satisfaits']}/{n_must}", "retenu": i <= len(retenus)}
+                        "must_satisfaits": f"{r['must_satisfaits']}/{n_must}", "surqualifie": r["surqualifie"], "retenu": i <= len(retenus)}
                        for i, r in enumerate(resultats, 1)],
     })
 
@@ -213,7 +328,7 @@ def executer(contexte, entrees) -> Resultat:
     produits = []
     for nom, spec, exigences in demandes:
         try:
-            retenus = ecrire(nom, spec, evaluer(exigences, lot, reference), len(reference))
+            retenus = ecrire(nom, spec, evaluer(exigences, lot, reference, spec.get("poste") or ""), len(reference))
         except (ValueError, OSError) as e:  # une demande en échec ne bloque pas les suivantes
             print(f"[matching] {nom} : échec ({type(e).__name__}: {e})")
             erreurs.append(f"{nom} : {type(e).__name__}: {e}")

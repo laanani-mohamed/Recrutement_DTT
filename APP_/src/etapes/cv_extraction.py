@@ -11,11 +11,13 @@ dans <nom>.pdf.essais AVANT le traitement ; après MAX_ESSAIS essais sans abouti
 """
 
 import shutil
+from datetime import date
 
 import config
 from commun.contrat import Resultat
 from commun.fichiers import ecrire_json, lire_json
 from commun.identite import meme_personne
+from commun.regles import synthese_experience
 from commun.schemas import SCHEMA_CV
 
 
@@ -60,6 +62,14 @@ def _en_quarantaine(pdf, raison: str) -> None:
     print(f"[queue] {pdf.name} -> quarantaine/{dossier.name} ({raison})")
 
 
+def _jour(pdf) -> date:
+    """Date de dépôt (nom du dossier de la queue) : sert de « présent » aux expériences en cours."""
+    try:
+        return date.fromisoformat(pdf.parent.name)
+    except ValueError:
+        return date.today()
+
+
 def _lire_fiche(chemin) -> dict:
     try:
         fiche = lire_json(chemin)
@@ -102,10 +112,12 @@ def executer(contexte, entrees) -> Resultat:
         try:
             texte, pages, n_pages, caches = texte_pdf(pdf, config.PAGES)
             if caches:
-                print(f"[queue] {pdf.name} : {caches} caractères invisibles ignorés")
+                print(f"[queue] {pdf.name} : {caches} lettres invisibles ignorées")
             if not texte.strip():
                 raise ValueError("Aucun texte extractible (PDF scanné ? un OCR est nécessaire).")
             data, stats = modele.extraire(texte, SCHEMA_CV)
+            data["synthese_experience"] = synthese_experience(data, _jour(pdf))
+            data["alertes"] = {"texte_cache": caches} if caches > config.SEUIL_LETTRES_CACHEES else {}
         except Exception as e:  # un CV en échec ne doit pas bloquer le reste de la queue
             _en_quarantaine(pdf, f"{type(e).__name__}: {e}")
             erreurs.append(f"{pdf.name} : {type(e).__name__}: {e}")
@@ -125,6 +137,8 @@ def executer(contexte, entrees) -> Resultat:
             remplaces += 1
         connus[dossier / f"{id_cv}.json"] = data
         produits.append(id_cv)
+        if data["alertes"]:
+            print(f"[queue] {id_cv} : texte caché ({caches} lettres) : CV signalé, il sera ignoré du matching")
         print(f"[queue] {pdf.name} -> candidats/{dossier.name}/{id_cv} | {stats['tokens_prompt']} tok entrée, "
               f"{stats['tokens_sortie']} tok sortie, {stats['temps_s']} s")
 

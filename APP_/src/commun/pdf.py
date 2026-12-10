@@ -45,7 +45,7 @@ def _contraste(image, zone) -> int:
 
 
 def _texte_visible(page) -> tuple[str, int]:
-    """(texte lisible de la page, nombre de caractères écartés)."""
+    """(texte lisible de la page, nombre de lettres écartées)."""
     image = page.get_pixmap(dpi=DPI)
     vers_image = page.rotation_matrix * pymupdf.Matrix(DPI / 72, DPI / 72)
     surface = abs(page.rect.get_area())
@@ -63,7 +63,7 @@ def _texte_visible(page) -> tuple[str, int]:
                 if lisible:
                     gardes.append(s["text"])
                 else:
-                    ecartes += len(s["text"].strip())
+                    ecartes += sum(ch.isalpha() for ch in s["text"])
             if "".join(gardes).strip():
                 lignes.append("".join(gardes))
     if not ecartes:
@@ -72,7 +72,7 @@ def _texte_visible(page) -> tuple[str, int]:
 
 
 def texte_pdf(pdf_path, pages="all"):
-    """Renvoie (texte lisible, pages lues, nombre de pages, caractères invisibles écartés)."""
+    """Renvoie (texte lisible, pages lues, nombre de pages, lettres invisibles écartées)."""
     with pymupdf.open(pdf_path) as doc:
         if doc.needs_pass:
             raise ValueError("PDF protégé par un mot de passe.")

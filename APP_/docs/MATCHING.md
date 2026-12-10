@@ -444,15 +444,16 @@ Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement
 | Étape | Fichier (dans `src/`) | Rôle |
 |---|---|---|
 | 3.0 | `commun/passages.py` | Retire identité, dates, balises et caractères invisibles ; découpe en passages typés. |
-| 3.1 | `etapes/demande_exigences.py` | `job_desc/` → `job_spec/` avec NuExtract3 (`must_have` / `nice_to_have` seulement). |
+| 3.1 | `etapes/demande_exigences.py` | `job_desc/` → `job_spec/` avec NuExtract3 : exigences **typées** (outil, années, diplôme, compétence, qualité). |
 | 3.2 a | `etapes/vectorisation.py` | Vecteurs Granite de chaque CV, calculés une fois, rangés avec leurs passages ; purge des CV supprimés. |
-| 3.2 b | `etapes/matching.py` | Lit le stock : z-scores, statuts, mots-clés, score, `matching/<id>/`. |
+| 3.2 b | `etapes/matching.py` | Une règle par type d'exigence, score, `matching/<id>/`. |
+| règles | `commun/regles.py` | Mois d'expérience, stages, niveau de diplôme, outil cité mot pour mot (fonctions pures). |
 | orchestration | `main.py` | Enchaîne les étapes selon leurs dépendances (voir [README §3 bis](README.md)). |
 | contrôle | `../tests/test_pipeline.py` | Tout le pipeline avec de faux modèles. |
 
 **Choix faits à l'implémentation**
 
-- **Aucune validation humaine** (choix du 8 décembre 2026) : les exigences de NuExtract sont utilisées telles quelles. Ses défauts connus (missions ignorées, qualités personnelles découpées une à une) pèsent donc directement sur les scores, et la vérification par mots-clés est inactive tant que `mots_cles` reste vide. Un `job_spec` existant n'est jamais réécrit.
+- **Aucune validation humaine** (choix du 8 décembre 2026) : les exigences de NuExtract sont utilisées telles quelles. Ses défauts éventuels pèsent donc directement sur les scores. Un `job_spec` existant n'est jamais réécrit : le supprimer pour le régénérer (obligatoire après le passage aux exigences typées du 9 décembre).
 - **Groupe de référence figé** (`Storage/reference/`, 30 CV au minimum) : la moyenne et l'écart-type viennent de ce groupe, pas des CV reçus. Le score d'un CV ne change donc pas quand d'autres CV arrivent.
 - **Passage « Langues »** ajouté (type listé). Il n'était pas dans le benchmark, et une exigence de langue ne peut atteindre que *partiel*, sauf si une expérience ou une formation la démontre.
 - **Aucun passage, aucun statut :** un CV sans liste de compétences ne reçoit rien par le signal listé.
@@ -465,3 +466,17 @@ Même numérotation que la [vue d'ensemble (§3)](#3-vue-densemble-du-traitement
 
 **Pas vérifié :** exécution avec NuExtract3 et Granite, temps et mémoire sur la machine cible, qualité avec les exigences produites par NuExtract (le benchmark du §6 utilisait des exigences structurées par l'assistant).
 
+### Règles par type d'exigence (9 décembre 2026, validées sur Colab, seuils provisoires)
+
+Chaque exigence du `job_spec` porte `type`, `origine` (profil ou mission), `categorie`, `outils`, `mode` (tous ou un_parmi), `annees_min`, `annees_max`, `niveau_min` et `domaine` (liste). Poids : indispensable du profil 3, souhaitable ou mission 1, qualité non notée.
+
+| Type | Règle |
+|---|---|
+| `outil` | Mot pour mot, sans alias. Cité dans une expérience : *démontré* ; dans les compétences seulement : *listé*. `un_parmi` : un seul outil suffit. Satisfait si démontré, partiel si listé, sinon absent. |
+| `annees` | Mois réels des expériences **pertinentes** (cite un outil de l'offre, ou z ≥ `T_PERT` de ressemblance au poste), périodes qui se chevauchent comptées une fois, stages (≤ 6 mois) exclus, « présent » = date de dépôt. Satisfait si ≥ `annees_min`, partiel si ≥ 75 %. Au-delà de `annees_max` : `surqualifie`, sans pénalité. |
+| `diplome` | Niveau Bac+N lu dans l'intitulé (Bac+2 DUT/BTS, Bac+3 licence, Bac+5 master ou ingénieur, Bac+8 doctorat ; « en cours » compte, « abandonné » non). Niveau insuffisant : absent. Sinon domaine : meilleur z parmi les domaines cités, satisfait ≥ `T_DOM_HAUT`, partiel ≥ `T_DOM_BAS`, sinon absent. |
+| `competence` | Similarité des passages et z-scores, comme avant (T1, T2). |
+
+**À l'extraction du CV :** `synthese_experience` (nombre d'expériences, réelles, stages, dates manquantes, mois réels et de stage) et `alertes` sont ajoutés au JSON. Plus de 10 lettres invisibles dans le PDF : `alertes.texte_cache`, le CV n'est pas vectorisé et n'apparaît pas dans le matching.
+
+**Limites connues :** le CDD de 5 mois compte comme stage ; les variantes (MySQL pour SQL, Node pour Node.js) ne sont pas reconnues ; le domaine du diplôme dépend du nombre de termes donnés par NuExtract ; `T_PERT`, `T_DOM_*` et le poids des missions ne sont pas calibrés.

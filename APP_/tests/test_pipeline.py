@@ -57,10 +57,14 @@ class FauxNuExtract:
 
     def extraire(self, texte, schema, max_tokens=None, instructions=None, temperature=0.2):
         stats = {"tokens_prompt": 1, "tokens_sortie": 1, "temps_s": 0}
-        if "must_have" in schema:
-            assert list(schema) == ["must_have", "nice_to_have"] and instructions and temperature == 0.0
-            return {"must_have": ["pipelines Python Airflow", " requêtes SQL entrepôt ", "requêtes SQL entrepôt", None],
-                    "nice_to_have": ["pipelines Python Airflow dbt"]}, stats
+        if "exigences" in schema:
+            assert instructions and temperature == 0.0
+            return {"exigences": [
+                {"type": "competence", "categorie": "must_have", "texte": "pipelines Python Airflow"},
+                {"type": "competence", "categorie": "must_have", "texte": " requêtes SQL entrepôt "},
+                {"type": "competence", "categorie": "must_have", "texte": "requêtes SQL entrepôt"},
+                {"type": "outil", "categorie": "nice_to_have", "texte": "dbt", "outils": ["dbt"]},
+                {"type": "qualite", "categorie": "must_have", "texte": "rigueur"}, {"texte": None}, "n'importe quoi"]}, stats
         if texte == "ERREUR":
             raise ValueError("boom")
         if texte.startswith("DOUBLON|"):
@@ -77,7 +81,7 @@ class NuExtractEnPanne:
 
 def faux_texte_pdf(chemin, pages="all"):
     texte = Path(chemin).read_text(encoding="utf-8").removeprefix(ENTETE_PDF)
-    return ("" if texte == "VIDE" else texte), [1], 1, 0
+    return ("" if texte == "VIDE" else texte), [1], 1, 50 if "TEXTECACHE" in texte else 0
 
 
 def installer_nuextract(classe):
@@ -242,10 +246,9 @@ def test_chaine_complete():
         spec_f = config.JOB_SPEC / "D1.json"
         spec = lire(spec_f)
         assert "valide" not in spec
-        assert [(e["categorie"], e["texte"]) for e in spec["exigences"]] == [
-            ("must_have", "pipelines Python Airflow"), ("must_have", "requêtes SQL entrepôt"),
-            ("nice_to_have", "pipelines Python Airflow dbt")]
-        spec["exigences"][2]["mots_cles"] = ["dbt"]
+        assert [(e["type"], e["categorie"], e["texte"]) for e in spec["exigences"]] == [
+            ("competence", "must_have", "pipelines Python Airflow"), ("competence", "must_have", "requêtes SQL entrepôt"),
+            ("outil", "nice_to_have", "dbt"), ("qualite", "must_have", "rigueur")]
         deposer(spec_f, spec)
         main.lancer("demandes")
         assert lire(spec_f) == spec, "un fichier existant n'est jamais réécrit"
@@ -266,6 +269,7 @@ def test_chaine_complete():
         a, b = lire(sortie / "C00000000001.json"), lire(sortie / "C00000000007.json")
         assert [v["statut"] for v in a["matching"]["verdicts"]] == ["satisfait", "satisfait", "absent"], a
         assert [v["statut"] for v in b["matching"]["verdicts"]] == ["partiel", "partiel", "absent"], b
+        assert [v["type"] for v in a["matching"]["verdicts"]] == ["competence", "competence", "outil"], "qualité non notée"
         assert a["matching"]["score"] == round(600 / 7, 1) and b["matching"]["score"] == round(300 / 7, 1)
         assert a["matching"]["verdicts"][0]["source"] == "experience" and "Airflow" in a["matching"]["verdicts"][0]["preuve"]
         assert a["id_demande"] == "D1" and a["nom_complet"] == "Prénom Fictif"      # le recruteur garde le CV complet
@@ -275,7 +279,7 @@ def test_chaine_complete():
         ENCODES.clear()
         config.TOP_K = 1
         main.lancer("matching")
-        assert ENCODES == [3], ENCODES
+        assert ENCODES == [2], ENCODES   # les deux compétences ; ni années ni diplôme à évaluer
         assert sorted(p.name for p in sortie.glob("*.json")) == ["C00000000001.json", "_resume.json"]
 
         # un CV supprimé disparaît du stock et du classement
@@ -507,15 +511,79 @@ def test_verrou():
             assert "en cours" in str(e)
 
 
+def test_texte_cache_ignore():
+    """Plus de 10 lettres invisibles : CV signalé dans son JSON, jamais vectorisé ; synthèse d'expérience écrite."""
+    installer_nuextract(FauxNuExtract)
+    with stockage():
+        deposer(config.INBOX / "a.pdf", "Pipelines Python. TEXTECACHE")
+        deposer(config.INBOX / "b.pdf", "Vente en magasin.")
+        main.lancer("cv")
+        main.lancer("matching")
+        fiches = {p.stem: lire(p) for p in config.CANDIDATS.glob("*/C*.json")}
+        assert fiches["C00000000001"]["alertes"] == {"texte_cache": 50} and fiches["C00000000002"]["alertes"] == {}
+        assert fiches["C00000000002"]["synthese_experience"]["dates_manquantes"] == 1
+        assert [p.stem for p in config.VECTEURS.glob("*.npz")] == ["C00000000002"]
+
+
 def test_regles():
-    assert matching.contient("pyspark et docker", "Spark") and not matching.contient("react, docker", "R")
+    from datetime import date
+    from commun.regles import contient_mot, niveau_diplome, synthese_experience, union_mois
+    assert contient_mot("Spark, Docker", "spark") and not contient_mot("pyspark", "Spark") and not contient_mot("react, docker", "R")
+    assert contient_mot("R, Python", "R") and contient_mot("API REST", "api rest") and not contient_mot("C++, Java", "C")
     for mauvais in ({"exigences": []}, {"exigences": [{"categorie": "x", "texte": "a"}]},
-                    {"exigences": [{"categorie": "must_have", "texte": "a", "mots_cles": "Excel"}]}):
+                    {"exigences": [{"categorie": "must_have", "texte": "a", "outils": "Excel"}]},
+                    {"exigences": [{"categorie": "must_have", "texte": "a", "type": "outil"}]},
+                    {"exigences": [{"categorie": "must_have", "texte": "a", "type": "qualite"}]}):
         try:
             matching.lire_exigences(mauvais)
             raise AssertionError(mauvais)
         except ValueError:
             pass
+    assert matching.lire_exigences({"exigences": [{"categorie": "must_have", "texte": "a"}]})[0]["type"] == "competence"
+
+    # mois : année seule, chevauchement compté une fois, présent = date de dépôt, stage <= 6 mois
+    assert union_mois([(0, 11), (6, 20), (30, 31)]) == 23
+    experiences = [{"date_debut_YYYY-MM": "2020-01", "date_fin_YYYY-MM_ou_present": "2020-06"},      # 6 mois : stage
+                   {"date_debut_YYYY-MM": "2021", "date_fin_YYYY-MM_ou_present": "2021"},          # année seule : 12 mois
+                   {"date_debut_YYYY-MM": "2022-01", "date_fin_YYYY-MM_ou_present": "présent"},    # jusqu'à mars 2023 : 15 mois
+                   {"date_debut_YYYY-MM": "bientôt", "date_fin_YYYY-MM_ou_present": None}]
+    assert synthese_experience({"experience": experiences}, date(2023, 3, 10)) == {
+        "nb_experiences": 4, "nb_reelles": 2, "nb_stages": 1, "dates_manquantes": 1, "mois_reels": 27, "mois_stages": 6}
+    assert [niveau_diplome(x) for x in ("Master RH", "Licence en droit", "BTS compta", "Bac+4 gestion", "DEUG", "Cours")] == [5, 3, 2, 4, 2, None]
+    assert niveau_diplome("Master", "abandonne") is None and niveau_diplome("Master", "en cours") == 5
+
+
+def test_regles_de_notation():
+    """Années pertinentes, surqualifié, diplôme (niveau puis domaine), outils : évaluer() de bout en bout."""
+    vectorisation.encoder = faux_encodeur
+
+    def fiche(poste, diplome, competences, debut, fin="2024-06"):
+        return {"competences": competences, "formation": [{"diplome": diplome, "etablissement": "École"}],
+                "experience": [{"poste": poste, "entreprise": "X", "synthèse": f"Travail de {poste}.",
+                                "date_debut_YYYY-MM": debut, "date_fin_YYYY-MM_ou_present": fin}]}
+
+    def vecteurs(i, f):
+        passages = decouper(f)
+        return {"id": i, "V": faux_encodeur([t for _, t in passages]), "passages": passages, "cv": f,
+                "chemin": Path("/s/candidats/2024-07-01") / f"{i}.json"}
+    reference = [vecteurs(f"R{i}", fiche(f"vendeur rayon {i}", "Bac", ["vente"], "2020-01")) for i in range(40)]
+    lot = [vecteurs("A", fiche("comptable", "Master en comptabilité", ["Excel"], "2018-01")),         # 6,5 ans : surqualifié
+           vecteurs("B", fiche("comptable", "Licence en comptabilité", ["Excel"], "2022-07")),        # 2 ans
+           vecteurs("C", fiche("vendeur", "BTS vente", ["comptabilité"], "2018-01")),                 # hors métier
+           vecteurs("D", fiche("comptable", "Master en comptabilité", [], "2024-01"))]                # 6 mois : stage
+    exigences = [{"id": "E1", "type": "annees", "categorie": "must_have", "texte": "1 à 3 ans en comptabilité", "annees_min": 1, "annees_max": 3, "outils": [], "domaine": []},
+                 {"id": "E2", "type": "diplome", "categorie": "must_have", "texte": "Bac+5 comptabilité", "niveau_min": 5, "domaine": ["comptabilité"], "outils": []},
+                 {"id": "E3", "type": "outil", "categorie": "nice_to_have", "texte": "Excel", "outils": ["Excel"], "mode": "tous", "domaine": []},
+                 {"id": "E4", "type": "qualite", "categorie": "must_have", "texte": "rigueur", "outils": [], "domaine": []}]
+    exigences = matching.lire_exigences({"exigences": exigences})
+    r = {x["cv"]["id"]: x for x in matching.evaluer(exigences, lot, reference, "comptable")}
+    statuts_ = {i: [v["statut"] for v in x["verdicts"]] for i, x in r.items()}
+    assert statuts_["A"] == ["satisfait", "satisfait", "partiel"] and r["A"]["surqualifie"], statuts_   # Excel listé seulement
+    assert statuts_["B"] == ["satisfait", "absent", "partiel"] and not r["B"]["surqualifie"], statuts_     # Bac+3 < Bac+5
+    assert statuts_["C"][0] == "absent" and statuts_["C"][1] == "absent", statuts_                        # hors métier : pas d'années
+    assert statuts_["D"][0] == "absent", "un stage ne compte pas dans les années"
+    assert len(r["A"]["verdicts"]) == 3, "la qualité n'est pas notée"
+    assert r["A"]["score"] == round((3 + 3 + 0.5) * 100 / 7, 1)
 
 
 if __name__ == "__main__":
