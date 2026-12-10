@@ -27,7 +27,7 @@ from etapes import vectorisation
 
 CATEGORIES = ("must_have", "nice_to_have")
 TYPES = ("outil", "annees", "diplome", "competence", "qualite")
-VALEUR = {"satisfait": 1.0, "partiel": 0.5, "absent": 0.0}
+VALEUR = {"satisfait": 1.0, "partiel": 0.5, "faible": 0.25, "absent": 0.0}
 DEMONTRE = ("experience", "formation")
 LISTE = ("competence", "langue")
 REFERENCE_MIN = 30   # en dessous, la moyenne et l'écart-type du groupe de référence ne veulent rien dire
@@ -146,7 +146,8 @@ def evaluer_annees(e, cv, depot, pertinentes):
     ps, _ = periodes(cv, depot)
     mois = union_mois([(d, f) for k, d, f, stage in ps if not stage and k in pertinentes])
     minimum = (e.get("annees_min") or 0) * 12
-    s = "satisfait" if mois >= minimum else "partiel" if mois >= 0.75 * minimum else "absent"
+    s = ("satisfait" if mois >= minimum else "partiel" if mois >= 0.75 * minimum
+         else "faible" if mois >= 0.25 * minimum else "absent")
     trop = bool(e.get("annees_max") and mois > e["annees_max"] * 12)
     return s, f"{mois // 12} ans {mois % 12} mois pertinents" + (" (surqualifié)" if trop else ""), trop
 

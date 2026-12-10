@@ -584,6 +584,12 @@ def test_regles_de_notation():
     assert statuts_["D"][0] == "absent", "un stage ne compte pas dans les années"
     assert len(r["A"]["verdicts"]) == 3, "la qualité n'est pas notée"
     assert r["A"]["score"] == round((3 + 3 + 0.5) * 100 / 7, 1)
+    from datetime import date
+    # Paliers des années, pour 4 ans demandés (48 mois)
+    for mois, attendu in ((48, "satisfait"), (36, "partiel"), (35, "faible"), (12, "faible"), (11, "absent")):
+        cv = fiche("comptable", "Bac", [], "2020-01", f"{2020 + (mois - 1) // 12}-{(mois - 1) % 12 + 1:02d}")
+        obtenu = matching.evaluer_annees({"annees_min": 4}, cv, date(2024, 7, 1), {0})
+        assert obtenu[0] == attendu, (mois, obtenu)
 
 
 if __name__ == "__main__":

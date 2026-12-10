@@ -473,7 +473,7 @@ Chaque exigence du `job_spec` porte `type`, `origine` (profil ou mission), `cate
 | Type | Règle |
 |---|---|
 | `outil` | Mot pour mot, sans alias. Cité dans une expérience : *démontré* ; dans les compétences seulement : *listé*. `un_parmi` : un seul outil suffit. Satisfait si démontré, partiel si listé, sinon absent. |
-| `annees` | Mois réels des expériences **pertinentes** (cite un outil de l'offre, ou z ≥ `T_PERT` de ressemblance au poste), périodes qui se chevauchent comptées une fois, stages (≤ 6 mois) exclus, « présent » = date de dépôt. Satisfait si ≥ `annees_min`, partiel si ≥ 75 %. Au-delà de `annees_max` : `surqualifie`, sans pénalité. |
+| `annees` | Mois réels des expériences **pertinentes** (cite un outil de l'offre, ou z ≥ `T_PERT` de ressemblance au poste), périodes qui se chevauchent comptées une fois, stages (≤ 6 mois) exclus, « présent » = date de dépôt. Satisfait si ≥ `annees_min`, partiel (0,5) si ≥ 75 %, faible (0,25) si ≥ 25 %, sinon absent. Au-delà de `annees_max` : `surqualifie`, sans pénalité. |
 | `diplome` | Niveau Bac+N lu dans l'intitulé (Bac+2 DUT/BTS, Bac+3 licence, Bac+5 master ou ingénieur, Bac+8 doctorat ; « en cours » compte, « abandonné » non). Niveau insuffisant : absent. Sinon domaine : meilleur z parmi les domaines cités, satisfait ≥ `T_DOM_HAUT`, partiel ≥ `T_DOM_BAS`, sinon absent. |
 | `competence` | Similarité des passages et z-scores, comme avant (T1, T2). |
 

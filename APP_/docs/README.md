@@ -459,7 +459,7 @@ et une **preuve** (l'extrait du CV qui justifie le statut). Tout en local, sur C
    la liste de compétences donne *partiel*. Les outils sont cherchés **mot pour mot** ; les années, le diplôme
    et les stages ont leurs propres règles (voir [MATCHING.md §9](MATCHING.md)).
 6. Le **score** est calculé en Python avec la formule du scoring actuel (indispensable ×3, souhaitable ×1 ;
-   satisfait 1, partiel 0,5, absent 0).
+   satisfait 1, partiel 0,5, absent 0 ; pour les années d'expérience, *faible* 0,25).
 7. Résultats dans `Storage/matching/<id_demande>/` : copie du PDF, copie du JSON enrichi (`id_demande`,
    score, rang, verdicts avec preuves) et `_resume.json`. Le JSON d'origine reste inchangé.
 
