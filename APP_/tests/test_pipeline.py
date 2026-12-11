@@ -585,6 +585,16 @@ def test_regles_de_notation():
     assert len(r["A"]["verdicts"]) == 3, "la qualité n'est pas notée"
     assert r["A"]["score"] == round((3 + 3 + 0.5) * 100 / 7, 1)
     from datetime import date
+    # Diplôme : niveau et domaine sur le même diplôme ; les mots de l'intitulé passent avant le modèle
+    def diplome(*intitules, domaine=("comptabilité", "finance", "gestion")):
+        cv = {"formation": [{"diplome": d, "etablissement": "École"} for d in intitules]}
+        return matching.evaluer_diplome({"niveau_min": 5, "domaine": list(domaine)}, cv, {})[0]
+    assert diplome("Master en marketing digital", "Licence en comptabilité") == "absent"
+    assert diplome("Licence en lettres", "Master en finance") == "satisfait"
+    assert diplome("Master in Computer Science") == "absent"
+    assert diplome("Master en informatique de gestion") == "absent"
+    assert diplome("Master in Computer Science", domaine=["informatique"]) == "satisfait"
+    assert diplome("Master en océanographie") == "absent"      # inconnu : jugé par le modèle (ici aucun score)
     # Paliers des années, pour 4 ans demandés (48 mois)
     for mois, attendu in ((48, "satisfait"), (36, "partiel"), (35, "faible"), (12, "faible"), (11, "absent")):
         cv = fiche("comptable", "Bac", [], "2020-01", f"{2020 + (mois - 1) // 12}-{(mois - 1) % 12 + 1:02d}")

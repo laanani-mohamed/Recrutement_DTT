@@ -84,6 +84,27 @@ def niveau_diplome(diplome, statut=None):
     return next((n for n, motif in NIVEAUX if re.search(motif, t)), None)
 
 
+# Mots qui signalent le domaine d'un diplôme. Un domaine non listé ici est jugé par le modèle d'embeddings.
+DOMAINES = {
+    "informatique": r"informatique|computer|software|logiciel|data science",
+    "comptabilité": r"comptab|accounting|\baudit",
+    "finance": r"financ|banque|banking",
+    "gestion": r"gestion|management",
+    "économie": r"economi",
+    "commerce et marketing": r"marketing|commerc|\bvente|communication",
+    "droit": r"\bdroit\b|juridique|\blaw\b",
+    "ressources humaines": r"ressources humaines|human resources",
+    "génie civil": r"genie civil|civil engineering",
+    "logistique": r"logistique|supply chain",
+}
+
+
+def domaines_de(texte) -> set:
+    """Domaines reconnus dans un intitulé. « Informatique de gestion » est de l'informatique, pas de la gestion."""
+    t = norm(texte or "").replace("informatique de gestion", "informatique")
+    return {nom for nom, motif in DOMAINES.items() if re.search(motif, t)}
+
+
 def contient_mot(texte, terme) -> bool:
     """Le terme figure mot pour mot (casse et accents ignorés) : « Spark » n'est pas trouvé dans « PySpark »."""
     m = norm(terme).strip()

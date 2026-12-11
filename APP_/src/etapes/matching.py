@@ -9,7 +9,7 @@ Sortie  : Storage/matching/<id>/ : au plus TOP_K CV (PDF + JSON enrichi) et _res
 Chaque type d'exigence a sa règle (voir docs/MATCHING.md §9) :
   outil       mot pour mot : cité dans une expérience = satisfait, dans les compétences seulement = partiel
   annees      mois réels (stages exclus) des expériences pertinentes ; au-delà de annees_max : « surqualifié », sans pénalité
-  diplome     niveau Bac+N lu dans le diplôme, puis domaine par similarité (deux seuils)
+  diplome     niveau Bac+N et domaine du même diplôme ; domaine par mots-clés, sinon par similarité (deux seuils)
   competence  similarité des passages, comme avant
   qualite     non notée
 """
@@ -22,7 +22,8 @@ import numpy as np
 import config
 from commun.contrat import Resultat
 from commun.fichiers import ecrire_json, lire_json
-from commun.regles import contient_mot, niveau_diplome, periodes, texte_exp, union_mois
+from commun.passages import decouper
+from commun.regles import contient_mot, domaines_de, niveau_diplome, periodes, texte_exp, union_mois
 from etapes import vectorisation
 
 CATEGORIES = ("must_have", "nice_to_have")
@@ -90,20 +91,17 @@ def depot_de(c: dict) -> date:
 
 
 def z_domaine(phrases, lot, reference):
-    """Pour chaque CV : (z, cosinus) du diplôme le plus proche du meilleur des domaines cités. None si aucun diplôme."""
-    def meilleur(c, q):
-        cos = [float(c["V"][i] @ q) for i, (t, _) in enumerate(c["passages"]) if t == "formation"]
-        return max(cos) if cos else None
+    """{id du CV: {passage de formation: z}} : chaque diplôme face au meilleur des domaines cités."""
+    def formations(c):
+        return [(i, texte) for i, (t, texte) in enumerate(c["passages"]) if t == "formation"]
 
-    sortie = {c["id"]: (None, None) for c in lot}
+    sortie = {c["id"]: {} for c in lot}
     for q in vectorisation.encoder(list(phrases)):
-        ref = np.array([m for m in (meilleur(c, q) for c in reference) if m is not None])
+        ref = np.array([max(float(c["V"][i] @ q) for i, _ in formations(c)) for c in reference if formations(c)])
         for c in lot:
-            m = meilleur(c, q)
-            if m is not None:
-                z = (m - ref.mean()) / (ref.std() + 1e-9) if len(ref) else 0.0
-                if sortie[c["id"]][0] is None or z > sortie[c["id"]][0]:
-                    sortie[c["id"]] = (float(z), m)
+            for i, texte in formations(c):
+                z = (float(c["V"][i] @ q) - ref.mean()) / (ref.std() + 1e-9) if len(ref) else 0.0
+                sortie[c["id"]][texte] = max(float(z), sortie[c["id"]].get(texte, float("-inf")))
     return sortie
 
 
@@ -152,16 +150,36 @@ def evaluer_annees(e, cv, depot, pertinentes):
     return s, f"{mois // 12} ans {mois % 12} mois pertinents" + (" (surqualifié)" if trop else ""), trop
 
 
+def evaluer_domaine(demandes, formation, cv, z):
+    """(statut, preuve) du domaine d'UN diplôme : les mots de l'intitulé d'abord, le modèle s'ils ne disent rien."""
+    voulus = [domaines_de(d) for d in demandes]
+    obtenus = domaines_de(formation.get("diplome"))
+    communs = obtenus & set().union(*voulus)
+    if communs:
+        return "satisfait", f"domaine reconnu : {', '.join(sorted(communs))}"
+    if obtenus and all(voulus):                    # les deux côtés sont reconnus et ne se recoupent pas
+        return "absent", f"autre domaine : {', '.join(sorted(obtenus))}"
+    passage = decouper({"nom_complet": cv.get("nom_complet"), "telephone": cv.get("telephone"), "formation": [formation]})
+    score = z.get(passage[0][1]) if passage else None
+    s = "satisfait" if score is not None and score >= config.T_DOM_HAUT else "partiel" if score is not None and score >= config.T_DOM_BAS else "absent"
+    return s, f"domaine z={'-' if score is None else f'{score:.2f}'}"
+
+
 def evaluer_diplome(e, cv, z):
-    """(statut, preuve) : niveau Bac+N d'abord, puis domaine (deux seuils) s'il est précisé."""
-    niveaux = [niveau_diplome(f.get("diplome"), f.get("status_realisation")) for f in cv.get("formation") or []]
-    niveau = max([n for n in niveaux if n is not None], default=None)
-    if niveau is None or (e.get("niveau_min") is not None and niveau < e["niveau_min"]):
+    """(statut, preuve) : le niveau Bac+N et le domaine doivent venir du MÊME diplôme ; on garde le meilleur."""
+    diplomes = [(niveau_diplome(f.get("diplome"), f.get("status_realisation")), f) for f in cv.get("formation") or []]
+    diplomes = [(n, f) for n, f in diplomes if n is not None]
+    suffisants = [(n, f) for n, f in diplomes if e.get("niveau_min") is None or n >= e["niveau_min"]]
+    if not suffisants:
+        niveau = max((n for n, _ in diplomes), default=None)
         return "absent", f"niveau {'inconnu' if niveau is None else f'Bac+{niveau}'}"
     if not e.get("domaine"):
-        return "satisfait", f"niveau Bac+{niveau}"
-    s = "satisfait" if z is not None and z >= config.T_DOM_HAUT else "partiel" if z is not None and z >= config.T_DOM_BAS else "absent"
-    return s, f"niveau Bac+{niveau}, domaine z={'-' if z is None else f'{z:.2f}'}"
+        return "satisfait", f"niveau Bac+{max(n for n, _ in suffisants)}"
+    essais = []
+    for n, f in suffisants:
+        s, preuve = evaluer_domaine(e["domaine"], f, cv, z)
+        essais.append((s, f"niveau Bac+{n}, {preuve}"))
+    return max(essais, key=lambda x: VALEUR[x[0]])
 
 
 def evaluer(exigences, lot, reference, poste="") -> list[dict]:
@@ -190,7 +208,7 @@ def evaluer(exigences, lot, reference, poste="") -> list[dict]:
                 s, preuve, surqualifie = evaluer_annees(e, cv, depot_de(c), pertinentes.get(c["id"], set()))
                 trop = trop or surqualifie
             elif type_ == "diplome":
-                s, preuve = evaluer_diplome(e, cv, domaines[j][c["id"]][0] if j in domaines else None)
+                s, preuve = evaluer_diplome(e, cv, domaines[j][c["id"]] if j in domaines else {})
             else:
                 k = comp.index(j)
                 s, signal = statut(zD[n, k], zL[n, k], not np.isnan(D[n, k]), not np.isnan(L[n, k]))
